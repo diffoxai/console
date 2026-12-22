@@ -1,0 +1,287 @@
+/* A page's head, and the home page's stage: the one dark, rich surface of a screen. It is the same in both themes. */
+.page-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+.page-sub { margin: 0; font-size: 15px; line-height: 22px; color: var(--ink-3); }
+.period { display: flex; gap: 2px; padding: 3px; border-radius: 11px; background: var(--selected); }
+.period a { width: 68px; height: 30px; display: grid; place-items: center; border-radius: 8px; font-size: 13px; color: var(--ink-2); }
+.period a[aria-current] { background: var(--seg-on); box-shadow: 0 0 0 1px var(--border); color: var(--ink); font-weight: 500; }
+.period a:active { transform: translateY(1px); }
+@media (pointer: coarse), (max-width: 720px) {
+  .period { width: 100%; }
+  .period a { width: auto; flex: 1; min-height: 44px; }
+}
+
+.stage {
+  display: flex; flex-wrap: wrap; gap: 24px 40px; padding: 32px clamp(20px, 3.6%, 40px); border-radius: var(--r-stage);
+  background: var(--stage); color: var(--stage-ink);
+  box-shadow: inset 0 0 0 1px rgba(244, 235, 217, .08);
+}
+/* the page's focus ring is the stage's own green, and would not be seen on it */
+.stage :focus-visible { outline-color: var(--stage-ink); }
+.stage.unread { font-size: 15px; line-height: 22px; }
+.stage.unread p { margin: 0; }
+.stage-lead { flex: 0 1 240px; min-width: 200px; }
+.stage-label { font-size: 15px; line-height: 22px; color: var(--stage-muted); }
+.stage-figure { margin-top: 4px; font-size: 96px; line-height: 92px; font-weight: 600; letter-spacing: -.05em; }
+.stage-figure small { margin-right: .05em; font-size: .5em; font-weight: 600; letter-spacing: -.02em; }
+.stage-lines { margin-top: 12px; font-size: 13px; line-height: 18px; color: var(--stage-muted); }
+.stage-lines p { margin: 0; text-wrap: balance; }
+.stage-lines p:first-child { font-size: 15px; line-height: 22px; color: var(--stage-ink); }
+/* the chart sits on the stage's floor, level with the last line beside it */
+.stage-side { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+.stage-side .chart { margin-top: auto; }
+.stage-stats {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; margin: 0; padding-bottom: 16px;
+  border-bottom: 1px solid rgba(244, 235, 217, .14);
+}
+.stage-stats dt { font-size: 13px; line-height: 18px; color: var(--stage-muted); }
+.stage-stats dd { margin: 2px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
+.stage-stats strong { font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -.02em; }
+.stage-stats span { font-size: 13px; line-height: 18px; color: var(--stage-muted); }
+.stage-key { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 13px; line-height: 22px; color: var(--stage-muted); }
+.stage-key span { display: inline-flex; align-items: center; gap: 7px; }
+.mark { flex: none; display: inline-block; width: 11px; height: 11px; border-radius: 3px; }
+.mark.fixed, .chart .fixed { background: var(--stage-ink); }
+.mark.same, .chart .same { background: var(--same); }
+.mark.critical, .chart .critical { background: var(--look); }
+
+/* A square's side is the smaller of what its stacks leave it (--most, from the page) and what its column leaves it
+   (the chart's own width over --n columns), never under 4px; its corner and its place in the stack follow its side. */
+.chart { margin: 0; container-type: inline-size; }
+.chart-up, .chart-down { position: relative; --sq: max(4px, min(var(--most), calc(100cqw / var(--n) - 3px))); }
+.chart-axis { height: 2px; border-radius: 1px; background: rgba(244, 235, 217, .2); }
+.chart .sq { position: absolute; width: var(--sq); height: var(--sq); border-radius: calc(var(--sq) * .3); transform: translateX(-50%); }
+.chart-up .sq { bottom: calc(var(--row) * (var(--sq) + 4px) + 4px); }
+.chart-down .sq { top: calc(var(--row) * (var(--sq) + 4px) + 10px); }
+.chart .tick { position: absolute; top: 4px; width: 2px; height: 2px; border-radius: 1px; background: rgba(244, 235, 217, .45); transform: translateX(-50%); }
+.chart .tick.off { background: none; }
+.chart-dates { position: relative; height: 18px; margin-top: 8px; font-size: 13px; line-height: 18px; color: var(--stage-muted); }
+.chart-dates span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.chart-dates .first { left: 0; transform: none; }
+.chart-dates .last { right: 0; transform: none; }
+
+/* A phone: the stage is one screen and not two. The figure and its lines share a row, and the three stats stay three. */
+@media (max-width: 720px) {
+  .stage { gap: 16px; padding: 24px 20px 20px; }
+  .stage-lead { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: end; flex-basis: 100%; }
+  .stage-label { grid-column: 1 / -1; }
+  .stage-figure { margin-top: 0; font-size: 64px; line-height: 60px; }
+  .stage-lines { margin: 0 0 2px; }
+  .stage-stats { column-gap: 14px; padding-bottom: 14px; }
+  .stage-stats dt { font-size: 12px; line-height: 16px; min-height: 32px; }
+  .stage-stats strong { font-size: 20px; line-height: 26px; }
+  .stage-stats span { flex-basis: 100%; font-size: 12px; line-height: 16px; }
+}
+
+/* The cards under the stage: paper, one radius and a hairline. */
+.two { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; margin-top: 24px; }
+.two .wide { flex: 7 1 560px; min-width: 0; }
+.two .narrow { flex: 5 1 380px; min-width: 0; }
+.two .stack { display: flex; flex-direction: column; gap: 24px; }
+/* a fact of the account's own work: its figure, what it is, and what it was counted over; the row is a door */
+.facts > li, .facts > li + li, .facts > li:first-child { border-top: 1px solid var(--rule); }
+.fact { display: grid; grid-template-columns: 84px minmax(0, 1fr) 16px; column-gap: 16px; align-items: center; min-height: 60px; padding: 0 12px; margin: 0 -12px; border-radius: var(--r-row); color: inherit; }
+.fact:hover { background: var(--hover); }
+.fact > .icon { color: var(--ink-3); }
+.fact-big { font-size: 24px; line-height: 30px; font-weight: 600; letter-spacing: -.025em; }
+.fact-label { display: block; font-size: 15px; line-height: 22px; font-weight: 500; }
+.fact-note { display: block; text-wrap: pretty; }
+.below { margin-top: 24px; }
+.card { padding: 24px 28px 10px; border-radius: var(--r-card); background: var(--surface); box-shadow: 0 0 0 1px var(--border); }
+.card-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; padding-bottom: 14px; }
+.card h2 { margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -.015em; }
+.card-empty { margin: 0; padding: 8px 0 16px; }
+.more { display: inline-flex; align-items: center; gap: 4px; }
+.more:hover { color: var(--ink); }
+/* a link that is a line of words says it is a link the way words do */
+.text-link { text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 3px; }
+.text-link:hover { color: var(--ink); text-decoration-color: currentColor; }
+.quiet-3 { font-size: 13px; line-height: 18px; color: var(--ink-3); }
+.mono { font-family: var(--mono); font-size: 12.5px; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows > li + li { border-top: 1px solid var(--rule); }
+.rows > li:first-child { border-top: 1px solid var(--rule); }
+.t { display: grid; align-items: center; column-gap: 16px; min-height: 52px; padding: 8px 12px; margin: 0 -12px; border-radius: var(--r-row); }
+a.t:hover { background: var(--hover); }
+/* A ROW'S ARROW SAYS THE ROW IS UNDER THE POINTER OR HOLDS THE FOCUS; it is not a column of arrows down the list.
+   Where nothing hovers (a touch screen) it is drawn all the time. */
+@media (hover: hover) {
+  .recent-meta > .icon, .pull-meta > .icon, .fact > .icon, .change-row > .icon { opacity: 0; transition: opacity .12s ease-out; }
+  .t:hover .icon, .t:focus-visible .icon, .fact:hover > .icon, .fact:focus-visible > .icon { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .recent-meta > .icon, .pull-meta > .icon, .fact > .icon, .change-row > .icon { transition: none; }
+}
+/* A review's row: its title takes the room there is, and what it found sits beside it in columns that line up down the
+   list. Where the card is too narrow for both, the columns drop under the title instead of squeezing it. */
+.recent-row { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.recent-row > .grow { flex: 1 1 300px; }
+.recent-meta { display: grid; grid-template-columns: 190px 190px 52px 14px; align-items: center; column-gap: 16px; }
+.recent-meta > .icon { color: var(--ink-3); }
+.row-title { display: block; font-size: 15px; line-height: 22px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row-sub { display: block; line-height: 18px; color: var(--ink-3); }
+.row-end, .row-date { font-size: 13px; line-height: 18px; color: var(--ink-2); }
+.row-date { text-align: right; color: var(--ink-3); white-space: nowrap; }
+.found { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 3px; font-size: 13px; line-height: 18px; }
+.found > span { margin-left: 6px; }
+.mark.big { width: 12px; height: 12px; }
+.mark.warn { background: var(--warn); }
+.mark.info { background: var(--info); }
+.card .mark.fixed, .where-bar .fixed { background: var(--fixed); }
+.mark.open, .where-bar .open { box-sizing: border-box; border: 1.5px dashed var(--ink-2); background: none; }
+.where > li { display: grid; grid-template-columns: minmax(0, 132px) minmax(0, 1fr) auto; align-items: center; column-gap: 14px; min-height: 40px; }
+.where > li, .where > li + li, .where > li:first-child { border-top: 0; }
+.where-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.where-bar { display: flex; gap: 2px; height: 8px; min-width: 8px; }
+.where-bar i { min-width: 3px; border-radius: 3px; }
+.where-bar .same { background: var(--same); }
+.where-count { font-size: 13px; color: var(--ink-2); white-space: nowrap; }
+.where-key { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 12px 0 8px; }
+.where-key span { display: inline-flex; align-items: center; gap: 7px; }
+
+@media (max-width: 720px) {
+  .card { padding: 20px 18px 8px; }
+  .recent-meta { grid-template-columns: minmax(0, 1fr) auto; row-gap: 2px; }
+  .recent-meta .row-end { grid-column: 1 / -1; grid-row: 2; }
+  .recent-meta > .icon { display: none; }
+}
+
+/* diffox speaking: the one surface that means so, and a finding drawn the one way it is drawn everywhere. */
+.says { padding: 24px 28px 10px; border-radius: var(--r-card); background: var(--says); box-shadow: 0 0 0 1px var(--border); }
+.says h2 { margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -.015em; }
+.lead { padding-bottom: 20px; }
+.lead-title { margin: 0 0 16px; font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -.02em; text-wrap: balance; }
+.lead-pulls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 14px 0 0; }
+.tag { display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 7px; background: var(--tile); color: var(--ink-2); }
+.finding-label { font-size: 13px; line-height: 18px; color: var(--ink-3); }
+.finding h3 { margin: 0; font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: -.01em; text-wrap: pretty; }
+/* under the sentence: how grave, what about and where, on one line. The class is a word beside its colour. */
+.finding-place { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 8px; font-size: 13px; line-height: 18px; color: var(--ink-2); }
+.sev { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; line-height: 18px; font-weight: 500; color: var(--ink); white-space: nowrap; }
+.code { list-style: none; margin: 6px 0 0; padding: 8px 0; border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); overflow-x: auto; line-height: 22px; }
+.code li { display: grid; grid-template-columns: 40px minmax(0, 1fr); white-space: pre; }
+.code li.flagged { background: var(--look-wash); }
+.code-n { padding-right: 12px; text-align: right; color: var(--ink-3); }
+.code li.flagged .code-n { color: var(--ink); }
+.code code { font: inherit; }
+.finding .button { margin-top: 14px; gap: 6px; font-size: 13px; }
+.notes > li.note { display: block; }
+.note-link { display: flex; align-items: flex-start; gap: 14px; min-height: 52px; padding: 10px 12px; margin: 0 -12px; border-radius: var(--r-row); color: inherit; }
+.note-link:hover { background: var(--hover); }
+/* the home page's notes are of two kinds: what kind and when are columns of their own, and the mark is the critical ones' */
+.note-link.kinds { display: grid; grid-template-columns: minmax(0, 1fr) var(--kind, 84px) 48px; column-gap: 16px; align-items: start; }
+/* a repository's notes say how grave each is, and the longest of those words ("Empfehlung") wants more room than a kind */
+.notes.grave { --kind: 104px; }
+.note-kind { position: relative; padding-left: 18px; font-size: 13px; line-height: 22px; color: var(--ink-2); white-space: nowrap; }
+.note-kind .mark { position: absolute; left: 0; top: 5.5px; }
+.lead-all { margin: 14px 0 0; }
+a.where-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+.row-title.wrap { white-space: normal; text-wrap: pretty; }
+.note .row-date { padding-top: 2px; }
+/* a file's name is one long word: it breaks where it must, so a note never makes the page wider than the screen */
+.note .row-sub { overflow-wrap: anywhere; }
+.says .rows > li, .says .rows > li + li, .says .rows > li:first-child { border-top-color: var(--border); }
+
+@media (max-width: 720px) {
+  .says { padding: 20px 18px 8px; }
+  .note-link.kinds { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; }
+  .note-link.kinds .row-date { grid-column: 2; grid-row: 1; }
+  .note-kind { grid-column: 1; grid-row: 2; padding-left: 0; line-height: 18px; }
+  .note-kind .mark { position: static; margin-right: 7px; vertical-align: -1px; }
+}
+
+/* The first day: nothing to chart yet, so the stage holds the next step, and beside it the path of getting started;
+   on a narrow screen the path falls under the step. */
+.stage.first { display: block; padding: 40px; }
+.first-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px 48px; }
+.first-next { flex: 1 1 420px; min-width: 0; }
+.first-head { margin: 8px 0 0; font-size: 44px; line-height: 48px; font-weight: 600; letter-spacing: -.035em; text-wrap: balance; }
+.first-lead { margin: 16px 0 0; max-width: 30em; font-size: 15px; line-height: 22px; color: var(--stage-muted); text-wrap: balance; }
+.first-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; }
+.first-command { display: inline-flex; align-items: center; gap: 4px; height: 44px; padding: 0 6px 0 16px; border-radius: 12px; box-shadow: inset 0 0 0 1px rgba(244, 235, 217, .35); font-size: 15px; }
+.first-command button { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--stage-muted); cursor: pointer; }
+.first-command button:hover { background: rgba(244, 235, 217, .12); color: var(--stage-ink); }
+.first-go { display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 18px; border-radius: 12px; background: var(--stage-ink); color: var(--stage); font-size: 15px; font-weight: 500; }
+.first-go:active { transform: translateY(1px); }
+/* the path of getting started: what is in place, what to do now, what runs and what waits, a mark and its words a line,
+   joined top to bottom. A line that leads somewhere is a link, and says so with its arrow. */
+.first-path { flex: 0 1 380px; min-width: 0; }
+.first-miles { list-style: none; margin: 14px 0 0; padding: 0; }
+.first-mile { position: relative; display: flex; align-items: flex-start; gap: 14px; padding: 10px 0; }
+.first-mile:not(:last-child)::after { content: ""; position: absolute; left: 11px; top: 40px; bottom: -6px; width: 2px; border-radius: 1px; background: rgba(244, 235, 217, .18); }
+.first-mile-link { flex: 1; min-width: 0; display: flex; align-items: flex-start; gap: 14px; margin: -6px -10px; padding: 6px 10px; border-radius: 10px; color: inherit; }
+.first-mile-link:hover { background: rgba(244, 235, 217, .08); }
+.first-mile-link > .icon { margin-left: auto; align-self: center; color: var(--stage-muted); }
+.first-mark { position: relative; flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; box-shadow: inset 0 0 0 2px rgba(244, 235, 217, .3); color: var(--stage); }
+.first-mark .icon { width: 14px; height: 14px; }
+.first-mark.done { background: var(--stage-ink); box-shadow: none; }
+.first-mark.now { box-shadow: inset 0 0 0 2px var(--stage-ink); }
+.first-mark.now::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--stage-ink); }
+.first-mark.running::after { content: ""; position: absolute; inset: 0; border: 2px solid transparent; border-top-color: var(--stage-ink); border-radius: 50%; animation: first-turn 1.1s linear infinite; }
+@keyframes first-turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .first-mark.running::after { animation: none; border-right-color: var(--stage-ink); } }
+.first-mile-words { display: flex; flex-direction: column; min-width: 0; }
+.first-mile-name { font-size: 13px; line-height: 18px; color: var(--stage-muted); }
+.first-mile-value { margin-top: 2px; font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: -.01em; color: var(--stage-ink); text-wrap: pretty; }
+.first-mile.waiting .first-mile-value { font-weight: 500; color: var(--stage-muted); }
+.first-mile-note { font-size: 13px; line-height: 18px; font-weight: 400; letter-spacing: 0; color: var(--stage-muted); }
+.first-step { display: flex; align-items: center; gap: 16px; padding: 16px 0; }
+.first-step > .icon { color: var(--ink-3); }
+.first-state { flex: 0 0 68px; }
+.first-step .row-sub { max-width: 58ch; text-wrap: pretty; }
+.first-step-go { font-size: 15px; font-weight: 500; white-space: nowrap; }
+.first-ask-sub { margin: -8px 0 12px; }
+@media (max-width: 720px) {
+  .stage.first { padding: 28px 20px; }
+  .first-path { flex-basis: 100%; }
+  .first-head { font-size: 32px; line-height: 36px; }
+  .first-step { flex-wrap: wrap; gap: 4px 12px; }
+  .first-state { flex-basis: 100%; }
+}
+
+/* THE PAGE WHILE IT LOADS has the shape of what is coming (`app/Shapes.tsx`): the stage, its cards and their rows,
+   translucent and with nothing in them, so what arrives takes their room and nothing jumps. A light passes over them;
+   they appear only after `--sk-delay`, so a read that answers at once never flashes one; and they are still for whoever
+   asked for less motion. */
+.sk { --sk-base: color-mix(in srgb, var(--ink) 6%, transparent); --sk-shine: color-mix(in srgb, var(--surface) 70%, transparent);
+      --sk-delay: 140ms; animation: sk-in .24s ease-out var(--sk-delay) both; }
+html[data-theme="dark"] .sk { --sk-base: color-mix(in srgb, var(--ink) 8%, transparent); --sk-shine: rgba(255, 255, 255, .06); }
+.sk i { position: relative; display: block; overflow: hidden; border-radius: 6px; background: var(--sk-base); }
+.sk i::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%);
+               background: linear-gradient(90deg, transparent, var(--sk-shine), transparent); animation: sk-sweep 1.6s ease-in-out infinite; }
+.sk-stage { display: flex; flex-wrap: wrap; gap: 24px 40px; min-height: 252px; padding: 32px clamp(20px, 3.6%, 40px); border-radius: var(--r-stage); background: var(--stage); }
+.sk-stage i { background: rgba(244, 235, 217, .11); }
+.sk-stage i::after { background: linear-gradient(90deg, transparent, rgba(244, 235, 217, .1), transparent); }
+.sk-lanes { display: flex; flex-direction: column; gap: 10px; }
+.sk-lane { height: 18px; border-radius: 4px; }
+.sk-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; border-top: 1px solid var(--rule); }
+.sk-row-main { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.sk-row-end { flex: none; width: 64px; }
+.sk-line.sub { height: 10px; }
+.sk-in .sk-row:first-child { border-top: 0; }
+.sk-tr { display: grid; gap: 24px; align-items: center; min-height: 48px; border-top: 1px solid var(--rule); }
+.sk-tr.head { min-height: 28px; border-top: 0; }
+.sk-tr.head i { height: 10px; }
+.sk-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+.sk-head .sk-line.big { height: 32px; }
+.sk-rail .sk { display: flex; flex-direction: column; gap: 18px; padding: 8px 18px; }
+.sk-find { height: 36px; border-radius: 10px; }
+.sk-talk { display: flex; flex-direction: column; gap: 16px; max-width: 760px; }
+.sk-bubble { height: 96px; width: 78%; border-radius: 16px; }
+.sk-bubble.mine { align-self: flex-end; width: 46%; height: 44px; }
+.sk-bubble.short { width: 34%; }
+.sk-bubble.tall { height: 180px; }
+.sk-lead { flex: 0 1 240px; min-width: 200px; display: flex; flex-direction: column; gap: 12px; }
+.sk-side { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.sk-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.sk-stats i { height: 40px; }
+.sk-line { height: 13px; }
+.sk-line.big { height: 22px; margin-bottom: 10px; }
+.sk-figure { width: 150px; height: 84px; border-radius: 12px; }
+.sk-chart { flex: 1; min-height: 96px; border-radius: 10px; }
+.sk-card { display: flex; flex-direction: column; gap: 14px; padding: 24px 28px; border-radius: var(--r-card); background: var(--surface); box-shadow: 0 0 0 1px var(--border); }
+.sk-card.tall { min-height: 420px; }
+.sk-block { height: 132px; border-radius: 8px; }
+.w30 { width: 30%; } .w40 { width: 40%; } .w50 { width: 50%; } .w60 { width: 60%; } .w70 { width: 70%; } .w80 { width: 80%; } .w90 { width: 90%; }
+@keyframes sk-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes sk-sweep { to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .sk { animation: none; } .sk i::after { animation: none; display: none; } }

@@ -1,0 +1,14 @@
+{
+  "body": {
+    "code": "unauthenticated",
+    "request_id": "0000000000000000",
+    "status": 401,
+    "title": "Unauthorized",
+    "type": "about:blank"
+  },
+  "headers": {
+    "content-type": "application/problem+json",
+    "www-authenticate": "Bearer"
+  },
+  "status": 401
+}

@@ -1,0 +1,30 @@
+/* The security screen: a table of checks on the stage, the open problems, and the chosen one beside them. */
+.wide-box { overflow-x: auto; }
+.matrix { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 13px; line-height: 18px; }
+.matrix thead th { padding: 0 16px 8px 0; text-align: left; font-weight: 400; color: var(--stage-muted); }
+.matrix tbody th, .matrix tbody td { height: 36px; padding: 0 16px 0 0; text-align: left; border-top: 1px solid rgba(244, 235, 217, .14); }
+.matrix tbody th { font-weight: 400; white-space: nowrap; color: var(--stage-ink); }
+.cell-squares { display: inline-flex; flex-wrap: wrap; gap: 4px; vertical-align: middle; }
+.cell-quiet { color: var(--stage-muted); }
+.stage .mark.warn { background: rgba(244, 235, 217, .55); }
+.matrix .mark.bar { vertical-align: middle; }
+
+.card-title { display: flex; align-items: baseline; gap: 12px; }
+.problem-row { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; align-items: start; column-gap: 14px; }
+.problem-row > .mark { margin-top: 6px; }
+.problem-row[aria-current] { background: var(--hover); }
+.problem-says { margin: 10px 0 0; font-size: 15px; line-height: 22px; color: var(--ink-2); text-wrap: pretty; }
+.problem-model { margin: 14px 0 0; display: grid; row-gap: 10px; }
+.problem-model dt { font-size: 13px; line-height: 18px; color: var(--ink-3); }
+.problem-model dd { margin: 2px 0 0; font-size: 15px; line-height: 22px; text-wrap: pretty; }
+.two > .card.wide { flex: 7 1 560px; min-width: 0; }
+.two > .card.narrow { flex: 5 1 380px; min-width: 0; padding-bottom: 28px; }
+
+/* what a reader can start for the repository the screen is narrowed to, and what was said of it */
+.security-acts, .security-pick { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 12px; margin: -8px 0 16px; }
+.security-acts .button { height: 36px; gap: 6px; }
+.security-acts .settings-said { margin-right: auto; }
+.security-ask { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.security-ask > span { flex: 1 1 260px; }
+.problem-close { margin-top: 16px; }
+.problem-close .notice { margin: 0 0 12px; }

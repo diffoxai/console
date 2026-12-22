@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "etag": "\"74234e98afe7498fb5daf1f3\"",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "provider": "anthropic",
+    "present": false,
+    "tail": null,
+    "set_at": null,
+    "set_by": null,
+    "vault_ready": true
+  }
+}

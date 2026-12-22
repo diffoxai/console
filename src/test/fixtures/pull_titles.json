@@ -1,0 +1,53 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "state": "ok",
+    "items": [
+      {
+        "repository": "acme/api",
+        "pr": 11,
+        "title": "Refuse a negative quantity at the cart's edge",
+        "url": "https://github.com/acme/api/pull/11"
+      },
+      {
+        "repository": "acme/web",
+        "pr": 12,
+        "title": "Basket badge stops flickering on a slow cart fetch",
+        "url": "https://github.com/acme/web/pull/12"
+      },
+      {
+        "repository": "acme/vault",
+        "pr": 13,
+        "title": "Move payment capture behind the idempotency key",
+        "url": "https://github.com/acme/vault/pull/13"
+      },
+      {
+        "repository": "acme/web",
+        "pr": 101,
+        "title": "Cache the tax table per region",
+        "url": "https://github.com/acme/web/pull/101"
+      },
+      {
+        "repository": "acme/api",
+        "pr": 102,
+        "title": "Keep the session alive across a cold start",
+        "url": "https://github.com/acme/api/pull/102"
+      },
+      {
+        "repository": "acme/web",
+        "pr": 103,
+        "title": "Drop the unused coupon column",
+        "url": "https://github.com/acme/web/pull/103"
+      }
+    ]
+  }
+}

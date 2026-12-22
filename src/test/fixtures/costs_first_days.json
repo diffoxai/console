@@ -1,0 +1,205 @@
+{
+  "body": {
+    "account": null,
+    "automatic": null,
+    "before": null,
+    "by_day": [
+      {
+        "at_least": [],
+        "day": "2026-12-04",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-05",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-06",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-07",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-08",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-09",
+        "questions": 0.0,
+        "reviews": 0.3,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-10",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-11",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      }
+    ],
+    "days": 7,
+    "dearest": [
+      {
+        "at_least": false,
+        "created_at": "2026-12-09T09:16:22Z",
+        "files": null,
+        "lines": null,
+        "pr": 1,
+        "product": "diffox",
+        "repository": {
+          "full_name": "octocat/site",
+          "repository_id": 11001
+        },
+        "review_id": "own-1",
+        "usd": 0.3
+      }
+    ],
+    "kinds": {
+      "questions": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "reviews": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.3
+      },
+      "scans": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "summaries": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      }
+    },
+    "login": null,
+    "on_key_since": "2026-12-09T09:16:22Z",
+    "people": [],
+    "products": {
+      "diffox": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.3
+      },
+      "ultra": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      }
+    },
+    "repositories": [
+      {
+        "questions": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "repository": {
+          "full_name": "octocat/site",
+          "repository_id": 11001
+        },
+        "reviews": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.3
+        },
+        "scans": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "summaries": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "total": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.3
+        }
+      }
+    ],
+    "repository": null,
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "since": "2026-12-04",
+    "total": {
+      "at_least": false,
+      "n": 1,
+      "usd": 0.3
+    },
+    "unnamed": {
+      "questions": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "reviews": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.3
+      },
+      "scans": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "summaries": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "total": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.3
+      }
+    },
+    "until": "2026-12-11"
+  },
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "status": 200
+}

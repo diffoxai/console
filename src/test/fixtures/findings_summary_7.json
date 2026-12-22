@@ -1,0 +1,77 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 7,
+    "pull_requests_reviewed": {
+      "current": 15,
+      "previous": 8
+    },
+    "findings_on_prs": {
+      "current": 10,
+      "previous": 16
+    },
+    "by_class": {
+      "blocking": 4,
+      "minor": 4,
+      "suggestion": 2
+    },
+    "critical_merged_unchanged": 1,
+    "fixed_before_merge": {
+      "numerator": 3,
+      "denominator": 5
+    },
+    "fixed_before_merge_previous": {
+      "numerator": 13,
+      "denominator": 16
+    },
+    "positive_reaction": {
+      "numerator": 1,
+      "denominator": 1
+    },
+    "by_category": [
+      {
+        "category": "security",
+        "caught": 9,
+        "changed": 3,
+        "unchanged": 2,
+        "unchanged_blocking": 1,
+        "open": 1
+      },
+      {
+        "category": "correctness",
+        "caught": 1,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 1
+      }
+    ],
+    "unchanged_by_reaction": {
+      "unread": {
+        "count": 1,
+        "blocking": 1
+      },
+      "down": {
+        "count": 0,
+        "blocking": 0
+      },
+      "up": {
+        "count": 1,
+        "blocking": 0
+      },
+      "none": {
+        "count": 0,
+        "blocking": 0
+      }
+    }
+  }
+}

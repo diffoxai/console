@@ -1,0 +1,15 @@
+{
+  "status": 503,
+  "headers": {
+    "content-type": "application/problem+json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "type": "about:blank",
+    "title": "Service Unavailable",
+    "status": 503,
+    "code": "vault_unavailable",
+    "request_id": "0000000000000000",
+    "detail": "this server cannot seal a key"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "beta/site"
+    ],
+    "repository": null,
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": null,
+      "read_since": null,
+      "read": [],
+      "never_read": [
+        {
+          "repository_id": 7315577,
+          "full_name": "beta/site"
+        }
+      ],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 3,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": {
+        "repository_id": 7315577,
+        "full_name": "beta/site"
+      }
+    },
+    "view": "people",
+    "people": {
+      "over": 3,
+      "automatic": 0,
+      "concentration": null,
+      "accounts": [
+        {
+          "login": "someone",
+          "changes": 2,
+          "additions": 6,
+          "deletions": 2,
+          "areas": [
+            "src"
+          ],
+          "kinds": {
+            "fix": 1,
+            "feat": 1,
+            "rest": 0
+          },
+          "page": false
+        },
+        {
+          "login": "person-3",
+          "changes": 1,
+          "additions": 3,
+          "deletions": 1,
+          "areas": [
+            "src"
+          ],
+          "kinds": {
+            "fix": 0,
+            "feat": 1,
+            "rest": 0
+          },
+          "page": true
+        }
+      ],
+      "daily": {
+        "days": [
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06"
+        ],
+        "accounts": [
+          {
+            "login": "someone",
+            "rest": false,
+            "by_day": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "login": "person-3",
+            "rest": false,
+            "by_day": [
+              0,
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

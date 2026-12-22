@@ -1,0 +1,173 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "repository": null,
+    "window": {
+      "days": 7,
+      "from": "2026-11-30",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 33,
+      "most": 33,
+      "cut": true
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "days": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "repositories": [
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "records": {
+          "current": 25,
+          "previous": null
+        },
+        "automatic": 1,
+        "changes": 24,
+        "accounts": 8,
+        "fix_share": {
+          "part": 13,
+          "whole": 24
+        },
+        "test_share": {
+          "part": 20,
+          "whole": 21
+        },
+        "kinds": {
+          "feat": 2,
+          "fix": 13,
+          "docs": 2,
+          "other": 7,
+          "auto": 1,
+          "unclassified": 0
+        },
+        "by_day": [
+          null,
+          null,
+          null,
+          null,
+          5,
+          17,
+          1
+        ],
+        "releases": {
+          "count": 4,
+          "newest": {
+            "tag": "v0.10",
+            "at": "2026-12-06T11:01:00Z"
+          }
+        },
+        "history": {
+          "read": true,
+          "since": "2026-09-07T12:00:00Z"
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "records": {
+          "current": 8,
+          "previous": null
+        },
+        "automatic": 4,
+        "changes": 4,
+        "accounts": 2,
+        "fix_share": {
+          "part": 0,
+          "whole": 4
+        },
+        "test_share": {
+          "part": 2,
+          "whole": 3
+        },
+        "kinds": {
+          "feat": 1,
+          "fix": 0,
+          "docs": 0,
+          "other": 3,
+          "auto": 4,
+          "unclassified": 0
+        },
+        "by_day": [
+          null,
+          null,
+          null,
+          null,
+          0,
+          6,
+          2
+        ],
+        "releases": {
+          "count": 2,
+          "newest": {
+            "tag": "v0.10",
+            "at": "2026-12-06T11:01:00Z"
+          }
+        },
+        "history": {
+          "read": true,
+          "since": "2026-09-07T12:00:00Z"
+        }
+      }
+    ],
+    "quiet": null,
+    "total": {
+      "records": {
+        "current": 33,
+        "previous": null
+      },
+      "automatic": 5,
+      "changes": 28,
+      "accounts": 10
+    }
+  }
+}

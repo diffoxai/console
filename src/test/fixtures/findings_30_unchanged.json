@@ -1,0 +1,272 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 30,
+    "items": [
+      {
+        "finding_ref": "a-15:10",
+        "severity": "minor",
+        "category": "security",
+        "file": "src/c.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/15#discussion_r7005",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 1,
+          "down": 0
+        },
+        "review_id": "a-15",
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 15,
+        "created_at": "2026-12-09T16:01:52Z"
+      },
+      {
+        "finding_ref": "a-api-first:3",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/pay.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/11#discussion_r7001",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": null,
+          "down": null
+        },
+        "review_id": "a-api-first",
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 11,
+        "created_at": "2026-12-07T20:01:52Z"
+      },
+      {
+        "finding_ref": "a-m26:46",
+        "severity": "minor",
+        "category": "reliability",
+        "file": "src/m26.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/vault/pull/126#discussion_r7178",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 0,
+          "down": 1
+        },
+        "review_id": "a-m26",
+        "repository": {
+          "repository_id": 503,
+          "full_name": "acme/vault"
+        },
+        "pr": 126,
+        "created_at": "2026-12-02T21:01:52Z"
+      },
+      {
+        "finding_ref": "a-m16:33",
+        "severity": "minor",
+        "category": "security",
+        "file": "src/m16.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/web/pull/116#discussion_r7148",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": null,
+          "down": null
+        },
+        "review_id": "a-m16",
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 116,
+        "created_at": "2026-11-30T21:01:52Z"
+      },
+      {
+        "finding_ref": "a-m6:21",
+        "severity": "minor",
+        "category": "security",
+        "file": "src/m6.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/106#discussion_r7118",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": null,
+          "down": null
+        },
+        "review_id": "a-m6",
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 106,
+        "created_at": "2026-11-28T21:01:52Z"
+      },
+      {
+        "finding_ref": "a-m27:48",
+        "severity": "blocking",
+        "category": "performance",
+        "file": "src/m27.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/127#discussion_r7181",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 0,
+          "down": 0
+        },
+        "review_id": "a-m27",
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 127,
+        "created_at": "2026-11-21T20:01:52Z"
+      },
+      {
+        "finding_ref": "a-m22:41",
+        "severity": "minor",
+        "category": "security",
+        "file": "src/m22.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/web/pull/122#discussion_r7166",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 1,
+          "down": 0
+        },
+        "review_id": "a-m22",
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 122,
+        "created_at": "2026-11-20T20:01:52Z"
+      },
+      {
+        "finding_ref": "a-m17:35",
+        "severity": "blocking",
+        "category": "correctness",
+        "file": "src/m17.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/vault/pull/117#discussion_r7151",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 2,
+          "down": 0
+        },
+        "review_id": "a-m17",
+        "repository": {
+          "repository_id": 503,
+          "full_name": "acme/vault"
+        },
+        "pr": 117,
+        "created_at": "2026-11-19T20:01:52Z"
+      },
+      {
+        "finding_ref": "a-m12:29",
+        "severity": "minor",
+        "category": "api",
+        "file": "src/m12.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/112#discussion_r7136",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 0,
+          "down": 0
+        },
+        "review_id": "a-m12",
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 112,
+        "created_at": "2026-11-18T20:01:52Z"
+      },
+      {
+        "finding_ref": "a-m7:23",
+        "severity": "blocking",
+        "category": "correctness",
+        "file": "src/m7.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/web/pull/107#discussion_r7121",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 2,
+          "down": 0
+        },
+        "review_id": "a-m7",
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 107,
+        "created_at": "2026-11-17T20:01:52Z"
+      }
+    ],
+    "page": 1,
+    "page_size": 10,
+    "total": 11,
+    "pages": 2,
+    "counts": {
+      "classes": {
+        "all": 11,
+        "blocking": 4,
+        "minor": 7,
+        "suggestion": 0
+      },
+      "outcomes": {
+        "all": 46,
+        "unchanged": 11,
+        "changed": 30,
+        "open": 2
+      },
+      "categories": [
+        {
+          "category": "security",
+          "count": 5
+        },
+        {
+          "category": "correctness",
+          "count": 2
+        },
+        {
+          "category": "reliability",
+          "count": 2
+        },
+        {
+          "category": "api",
+          "count": 1
+        },
+        {
+          "category": "performance",
+          "count": 1
+        }
+      ]
+    },
+    "repositories": [
+      "acme/api",
+      "acme/vault",
+      "acme/web"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "etag": "\"1d2c22810b87162cbf02c052\"",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "product": {
+      "value": null,
+      "offered": [
+        "ultra"
+      ],
+      "runs": "diffox"
+    },
+    "lang": {
+      "value": null,
+      "offered": [
+        "en",
+        "tr",
+        "de",
+        "fr",
+        "es",
+        "it"
+      ]
+    },
+    "change_notes": true,
+    "limits": {
+      "daily": {
+        "value": null,
+        "default": 500,
+        "used_today": 0
+      },
+      "weekly": {
+        "value": 200,
+        "default": null,
+        "used_this_week": 0
+      },
+      "per_pull_request": {
+        "value": 0,
+        "default": 5
+      }
+    },
+    "mention": "@diffox-ai",
+    "changed": [
+      "limits.per_pull_request"
+    ]
+  }
+}

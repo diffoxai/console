@@ -1,0 +1,40 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 30,
+    "items": [],
+    "page": 1,
+    "page_size": 10,
+    "total": 0,
+    "pages": 1,
+    "counts": {
+      "classes": {
+        "all": 0,
+        "blocking": 0,
+        "minor": 0,
+        "suggestion": 0
+      },
+      "outcomes": {
+        "all": 0,
+        "unchanged": 0,
+        "changed": 0,
+        "open": 0
+      },
+      "categories": []
+    },
+    "repositories": [
+      "acme/api",
+      "acme/vault",
+      "acme/web"
+    ]
+  }
+}

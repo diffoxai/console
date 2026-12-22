@@ -1,0 +1,179 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "beta/site"
+    ],
+    "figures": {
+      "secret": {
+        "state": "done",
+        "open": 1,
+        "repositories_with_open": [
+          "beta/site"
+        ],
+        "checked": 1
+      },
+      "dependency": {
+        "state": "done",
+        "open": 1,
+        "repositories_with_open": [
+          "beta/site"
+        ],
+        "checked": 1
+      },
+      "agent": {
+        "state": "done",
+        "open": 2,
+        "repositories_with_open": [
+          "beta/site"
+        ],
+        "checked": 1
+      },
+      "code": {
+        "state": "never"
+      }
+    },
+    "tabs": {
+      "all": 4,
+      "code": 0,
+      "secret": 1,
+      "dependency": 1,
+      "agent": 2
+    },
+    "problems": {
+      "items": [
+        {
+          "problem_id": "1590ee29098dea0c",
+          "kind": "secret",
+          "severity": "critical",
+          "title": {
+            "code": "secret",
+            "params": {
+              "rule": "stripe-live-key",
+              "issuer": "Stripe"
+            }
+          },
+          "place": {
+            "path": "src/pay.py",
+            "line": 2,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7315577,
+            "full_name": "beta/site"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        },
+        {
+          "problem_id": "ae230e786c64d9c7",
+          "kind": "agent",
+          "severity": "high",
+          "title": {
+            "code": "agent",
+            "params": {
+              "check": "W1_ai_on_pull_request_target"
+            }
+          },
+          "place": {
+            "path": ".github/workflows/claude.yml",
+            "line": 3,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7315577,
+            "full_name": "beta/site"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        },
+        {
+          "problem_id": "90a249429e2f3a6b",
+          "kind": "agent",
+          "severity": "high",
+          "title": {
+            "code": "agent",
+            "params": {
+              "check": "W3_ai_unsafe_agent_flag"
+            }
+          },
+          "place": {
+            "path": ".github/workflows/claude.yml",
+            "line": 11,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7315577,
+            "full_name": "beta/site"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        },
+        {
+          "problem_id": "4a08c449b3336a7f",
+          "kind": "dependency",
+          "severity": "high",
+          "title": {
+            "code": "dependency",
+            "params": {
+              "package": "pyasn1",
+              "version": "0.6.4",
+              "vulnerabilities": 4,
+              "fixed": "0.6.5"
+            }
+          },
+          "place": {
+            "path": "uv.lock",
+            "line": null,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7315577,
+            "full_name": "beta/site"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        }
+      ],
+      "page": 1,
+      "page_size": 25,
+      "total": 4,
+      "pages": 1
+    },
+    "repositories": [
+      {
+        "repository": {
+          "repository_id": 7315577,
+          "full_name": "beta/site"
+        },
+        "last_checked_at": "2026-12-09T22:15:36Z",
+        "code": {
+          "state": "never"
+        },
+        "rules": {
+          "secret": {
+            "state": "open",
+            "open": 1,
+            "worst": "critical"
+          },
+          "dependency": {
+            "state": "open",
+            "open": 1,
+            "worst": "high"
+          },
+          "agent": {
+            "state": "open",
+            "open": 2,
+            "worst": "high"
+          }
+        }
+      }
+    ]
+  }
+}

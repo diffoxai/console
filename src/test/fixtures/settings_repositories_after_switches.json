@@ -1,0 +1,83 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "etag": "\"ae54ad44e943a951e208416a\"",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "list_state": "complete",
+    "add_repository_url": "https://github.com/organizations/acme/settings/installations/21",
+    "items": [
+      {
+        "repository": {
+          "id": 501,
+          "full_name": "acme/api"
+        },
+        "accessible": true,
+        "last_review_at": "2026-12-08T23:16:30Z",
+        "stored": {
+          "mode": "manual",
+          "product": null,
+          "code_scan": true,
+          "skip_branches": [
+            "staging"
+          ]
+        },
+        "effective": {
+          "reviews_automatically": false,
+          "product": "diffox",
+          "product_source": "account",
+          "code_scan": true
+        },
+        "code_scan_offered": true
+      },
+      {
+        "repository": {
+          "id": 502,
+          "full_name": "acme/web"
+        },
+        "accessible": true,
+        "last_review_at": "2026-12-07T23:16:30Z",
+        "stored": {
+          "mode": "manual",
+          "product": null,
+          "code_scan": true,
+          "skip_branches": [
+            "staging",
+            "release/*"
+          ]
+        },
+        "effective": {
+          "reviews_automatically": false,
+          "product": "diffox",
+          "product_source": "account",
+          "code_scan": true
+        },
+        "code_scan_offered": true
+      },
+      {
+        "repository": {
+          "id": 503,
+          "full_name": "acme/vault"
+        },
+        "accessible": false,
+        "last_review_at": "2026-12-06T23:16:30Z",
+        "stored": {
+          "mode": null,
+          "product": null,
+          "code_scan": false,
+          "skip_branches": []
+        },
+        "effective": {
+          "reviews_automatically": true,
+          "product": "diffox",
+          "product_source": "account",
+          "code_scan": false
+        },
+        "code_scan_offered": true
+      }
+    ]
+  }
+}

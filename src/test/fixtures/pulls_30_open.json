@@ -1,0 +1,99 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 30,
+    "items": [
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 12,
+        "review_id": "a-web",
+        "reviews": 1,
+        "first_review_at": "2026-12-09T19:12:39Z",
+        "last_review_at": "2026-12-09T19:12:39Z",
+        "merged_at": null,
+        "closed_at": null,
+        "ending": "open",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 1
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 15,
+        "review_id": "a-19-stopped",
+        "reviews": 3,
+        "first_review_at": "2026-12-08T19:12:39Z",
+        "last_review_at": "2026-12-09T17:12:39Z",
+        "merged_at": null,
+        "closed_at": null,
+        "ending": "open",
+        "partial": true,
+        "findings": {
+          "blocking": 0,
+          "minor": 0,
+          "suggestion": 0,
+          "total": 0
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 503,
+          "full_name": "acme/vault"
+        },
+        "pr": 123,
+        "review_id": "a-m23",
+        "reviews": 1,
+        "first_review_at": "2026-12-07T18:12:39Z",
+        "last_review_at": "2026-12-07T18:12:39Z",
+        "merged_at": null,
+        "closed_at": null,
+        "ending": "open",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 1
+        },
+        "at_merge": null
+      }
+    ],
+    "page": 1,
+    "page_size": 10,
+    "total": 3,
+    "pages": 1,
+    "tabs": {
+      "all": 39,
+      "open": 3,
+      "critical": 16,
+      "unchanged": 11,
+      "partial": 1
+    },
+    "repositories": [
+      "acme/api",
+      "acme/vault",
+      "acme/web"
+    ]
+  }
+}

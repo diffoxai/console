@@ -1,0 +1,62 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "problem_id": "5ae7b6f9de5ac17e",
+    "kind": "code",
+    "severity": "high",
+    "title": {
+      "text": "SQL built from input",
+      "lang": "en"
+    },
+    "place": {
+      "path": "src/app.py",
+      "line": 10,
+      "end_line": 11
+    },
+    "repository": {
+      "repository_id": 7277112,
+      "full_name": "acme/api"
+    },
+    "seen_at": "2026-12-09T22:15:36Z",
+    "commit": "cccccccccccccccccccccccccccccccccccccccc",
+    "blob_url": "https://github.com/acme/api/blob/cccccccccccccccccccccccccccccccccccccccc/src/app.py#L10-L11",
+    "code": {
+      "cwe": "CWE-89",
+      "excerpt": [
+        {
+          "line": 9,
+          "text": "before",
+          "hit": false
+        },
+        {
+          "line": 10,
+          "text": "first line",
+          "hit": true
+        },
+        {
+          "line": 11,
+          "text": "second line",
+          "hit": true
+        }
+      ],
+      "model": {
+        "attack_path": "the way in, in words",
+        "impact": "what it costs, in words",
+        "fix": "what to change, in words",
+        "lang": "en"
+      },
+      "first_seen_at": "2026-12-09T22:15:36Z",
+      "state": "found",
+      "fingerprint": "0963527c7f4f1942a5ddf7a437998647"
+    }
+  }
+}

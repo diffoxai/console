@@ -1,0 +1,73 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "window": {
+      "days": 30
+    },
+    "ever_reviewed": false,
+    "first_day": {
+      "repositories": 2,
+      "installed_at": "2026-12-08T00:27:55Z",
+      "first_review": "waiting",
+      "waits_for": "pull_request",
+      "security": {
+        "done": 1,
+        "of": 2,
+        "running": false
+      },
+      "automatic": {
+        "own": 2,
+        "of": 2
+      },
+      "steps": [
+        {
+          "code": "open_pull_request",
+          "state": "next"
+        },
+        {
+          "code": "first_security_check",
+          "state": "waiting"
+        },
+        {
+          "code": "scan_code",
+          "state": "optional"
+        },
+        {
+          "code": "which_repositories",
+          "state": "optional"
+        }
+      ]
+    },
+    "notes": null,
+    "ask": {
+      "repositories": [
+        {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        }
+      ],
+      "scan_hint": false,
+      "suggestions": [
+        "what_it_does",
+        "newcomer"
+      ]
+    },
+    "backfill": {
+      "suggested": null
+    }
+  }
+}

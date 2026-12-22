@@ -1,0 +1,97 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "state": "ok",
+    "items": [
+      {
+        "finding_ref": "a-x1:3",
+        "path": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "excerpt": {
+          "start": 6,
+          "lines": [
+            "def refund(order: Order, amount: Decimal) -> Refund:",
+            "    charge = stripe.Charge.retrieve(order.charge_id)",
+            "    return stripe.Refund.create(charge=charge.id, amount=int(amount))",
+            "",
+            ""
+          ],
+          "flagged": {
+            "from": 8,
+            "to": 8
+          }
+        }
+      },
+      {
+        "finding_ref": "a-x8:11",
+        "path": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "excerpt": {
+          "start": 6,
+          "lines": [
+            "def refund(order: Order, amount: Decimal) -> Refund:",
+            "    charge = stripe.Charge.retrieve(order.charge_id)",
+            "    return stripe.Refund.create(charge=charge.id, amount=int(amount))",
+            "",
+            ""
+          ],
+          "flagged": {
+            "from": 8,
+            "to": 8
+          }
+        }
+      },
+      {
+        "finding_ref": "a-x13:15",
+        "path": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "excerpt": {
+          "start": 6,
+          "lines": [
+            "def refund(order: Order, amount: Decimal) -> Refund:",
+            "    charge = stripe.Charge.retrieve(order.charge_id)",
+            "    return stripe.Refund.create(charge=charge.id, amount=int(amount))",
+            "",
+            ""
+          ],
+          "flagged": {
+            "from": 8,
+            "to": 8
+          }
+        }
+      },
+      {
+        "finding_ref": "a-x17:19",
+        "path": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "excerpt": {
+          "start": 6,
+          "lines": [
+            "def refund(order: Order, amount: Decimal) -> Refund:",
+            "    charge = stripe.Charge.retrieve(order.charge_id)",
+            "    return stripe.Refund.create(charge=charge.id, amount=int(amount))",
+            "",
+            ""
+          ],
+          "flagged": {
+            "from": 8,
+            "to": 8
+          }
+        }
+      }
+    ]
+  }
+}

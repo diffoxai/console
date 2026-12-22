@@ -1,0 +1,32 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 30,
+    "items": [],
+    "page": 1,
+    "page_size": 10,
+    "total": 0,
+    "pages": 1,
+    "tabs": {
+      "all": 0,
+      "open": 0,
+      "critical": 0,
+      "unchanged": 0,
+      "partial": 0
+    },
+    "repositories": [
+      "acme/api",
+      "acme/vault",
+      "acme/web"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "items": [
+      {
+        "finding_ref": "a-15:10",
+        "severity": "minor",
+        "category": "security",
+        "file": "src/c.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/15#discussion_r7005",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 2,
+          "down": 0
+        }
+      },
+      {
+        "finding_ref": "a-15:11",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/d.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/15#discussion_r7006",
+        "outcome": "changed",
+        "reactions": {
+          "up": 0,
+          "down": 0
+        }
+      }
+    ]
+  }
+}

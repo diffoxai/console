@@ -1,0 +1,219 @@
+*, *::before, *::after { box-sizing: border-box; }
+/* NO WHITE AT THE EDGES OF A FAST SCROLL: the page scrolls and the rail stands still, darker than
+   it, so the rubber band at the top and the bottom of a page would open a strip of bare canvas over and under the rail. The
+   page does not bounce, and the canvas is the page's own colour in either theme. */
+html {
+  color-scheme: light; scrollbar-color: var(--border-strong) transparent;
+  background: var(--page); overscroll-behavior-y: none;
+}
+html[data-theme="dark"] { color-scheme: dark; }
+body {
+  margin: 0; min-height: 100vh; background: var(--page); color: var(--ink);
+  font: 14px/20px var(--sans); font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased;
+}
+h1 { margin: 0 0 8px; font-size: 20px; line-height: 28px; font-weight: 600; }
+p { margin: 0 0 12px; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+::selection { background: rgba(236, 108, 42, .26); }
+input, textarea { caret-color: var(--look); }
+.quiet { color: var(--ink-2); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); border: 0; padding: 0; margin: -1px; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center; height: 32px; padding: 0 12px;
+  border: 1px solid var(--border-strong); border-radius: 8px; background: var(--raised); color: var(--ink);
+  font: inherit; font-weight: 500; cursor: pointer; transition: background-color .12s ease-out, transform .12s ease-out;
+}
+.button:hover { background: var(--hover); }
+/* a press is felt, and a control that is off says so three ways: it is dimmed, the pointer refuses, and it is disabled */
+.button:active, .seg button:active { transform: translateY(1px); }
+.button:disabled, .button[aria-disabled="true"] { opacity: .55; cursor: not-allowed; }
+@media (prefers-reduced-motion: reduce) { .button { transition: none; } }
+.button.primary { height: 40px; padding: 0 16px; border-color: transparent; background: var(--accent); color: var(--accent-ink); }
+.button.primary:hover { background: var(--accent-hover); }
+
+.notice {
+  max-width: 560px; margin: 0 0 16px; padding: 18px 22px; border: 1px solid var(--border-strong); border-radius: 12px;
+  background: var(--notice); color: var(--ink); font-size: 15px; line-height: 22px;
+}
+.notice p { margin: 0 0 12px; }
+
+/* The door: the screens outside an account's frame (sign-in, the accounts, a page that is not there). */
+.door { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+.door-card {
+  width: min(100%, 400px); padding: 28px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
+}
+.brand { margin: 0 0 16px; font-weight: 600; font-size: 16px; letter-spacing: -.01em; }
+/* THE ACCOUNTS TO CHOOSE FROM, in the sign-in's frame: one row an account, the whole row the way in. */
+.accounts { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.account-row {
+  display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--surface); transition: border-color .14s ease, box-shadow .14s ease;
+}
+.account-row:hover { border-color: var(--ink-3); box-shadow: 0 1px 2px rgba(0, 0, 0, .06); }
+.account-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.account-row .tile { background: var(--accent); color: var(--accent-ink); }
+.account-says { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.account-login { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; font-size: 15px; }
+.account-meta { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-3); font-size: 13px; }
+.account-state {
+  flex: none; padding: 2px 8px; border-radius: 999px; background: var(--hover); color: var(--ink-2); font-size: 12px;
+  white-space: nowrap;
+}
+.account-go { flex: none; display: grid; color: var(--ink-3); transition: transform .14s ease, color .14s ease; }
+.account-row:hover .account-go { transform: translateX(3px); color: var(--ink); }
+.accounts-another {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 20px; color: var(--ink-2); font-size: 14px;
+}
+.accounts-another:hover { color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { .account-row, .account-go { transition: none; } }
+
+/* The frame: the menu down the side, the screen in the rest. */
+.app { display: flex; min-height: 100vh; }
+.rail {
+  flex: 0 0 var(--side-w); position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column;
+  padding: 18px 0 0; border-right: 1px solid var(--border); background: var(--rail);
+}
+.rail-top {
+  display: flex; align-items: center; justify-content: space-between; height: 32px; margin-bottom: 14px; padding: 0 12px 0 20px;
+}
+.rail .brand { display: flex; align-items: center; gap: 9px; margin: 0; font-size: 17px; line-height: 24px; letter-spacing: -.02em; }
+.rail .brand img { border-radius: 7px; }
+.rail-body { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.nav { display: flex; flex-direction: column; gap: 2px; margin: 0 12px; }
+.row { display: flex; align-items: center; gap: 12px; height: 34px; padding: 0 10px; border-radius: 9px; }
+.row:hover { background: var(--hover); }
+.row.active { background: var(--selected); font-weight: 500; }
+.nav-sep { height: 1px; margin: 8px 10px; border: 0; background: var(--border); }
+.icon { flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.icon-button {
+  width: 32px; height: 32px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 9px;
+  background: none; color: var(--ink-3); cursor: pointer;
+}
+.icon-button:hover { background: var(--hover); }
+.rail-toggle { display: none; }
+.grow { flex: 1; min-width: 0; }
+.content { flex: 1; min-width: 0; padding: 36px clamp(16px, 2.8vw, 40px) 56px; }
+.content-in { max-width: 1160px; margin: 0 auto; }
+.content h1 { margin: 0 0 6px; font-size: 34px; line-height: 40px; letter-spacing: -.03em; }
+
+/* The chip at the menu's foot (which account, who is signed in) and the menu it opens. */
+.foot { position: relative; margin-top: auto; padding: 8px 8px 12px; border-top: 1px solid var(--border); }
+.foot-anchor { position: relative; }
+.foot-release { display: block; margin: 6px 10px 0; font-size: 12px; line-height: 16px; color: var(--ink-3); text-decoration: none; font-variant-numeric: tabular-nums; }
+.foot-release:hover { color: var(--ink-2); text-decoration: underline; }
+.chip, .menu-row {
+  display: flex; align-items: center; gap: 10px; width: 100%; border: 0; border-radius: 9px; background: none;
+  color: var(--ink); font: inherit; text-align: left; cursor: pointer;
+}
+.chip { height: 48px; padding: 0 10px 0 8px; }
+.chip:hover, .chip[aria-expanded="true"], .menu-row:hover { background: var(--hover); }
+.chip > .icon, .menu-row > .icon { color: var(--ink-3); }
+.tile {
+  flex: none; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 7px; background: var(--tile);
+  font-size: 12px; font-weight: 600;
+}
+.tile.on { background: var(--accent); color: var(--accent-ink); }
+.tile.big { width: 32px; height: 32px; border-radius: 9px; font-size: 14px; }
+.menu-name, .menu-sub { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.menu-name { font-weight: 500; }
+.menu-name.plain { font-weight: 400; }
+.menu-sub { font-size: 12.5px; line-height: 16px; color: var(--ink-3); }
+.menu {
+  position: absolute; left: 0; bottom: calc(100% + 4px); z-index: 2; width: 280px; padding: 8px; border-radius: 16px;
+  background: var(--surface); box-shadow: 0 0 0 1px var(--border), var(--shadow-menu);
+}
+.menu-label { margin: 0; padding: 6px 10px; font-size: 12px; line-height: 16px; font-weight: 500; color: var(--ink-3); }
+.menu-list { list-style: none; margin: 0; padding: 0; }
+.menu-row { min-height: 34px; padding: 0 10px; }
+.menu-row.tall { min-height: 44px; }
+.menu-row.quiet { gap: 6px; color: var(--ink-2); font-size: 13px; }
+.menu hr { height: 1px; margin: 6px 4px; border: 0; background: var(--border); }
+.menu-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 40px; padding: 0 10px; }
+/* the menu's own select: the page's (`.select`), at the height of the theme's row beside it */
+.select.menu-select { height: 32px; font-size: 13px; }
+.seg { display: flex; gap: 2px; padding: 2px; border-radius: 9px; background: var(--selected); }
+.seg button {
+  height: 28px; padding: 0 10px; border: 0; border-radius: 7px; background: none; color: var(--ink-2);
+  font: inherit; font-size: 13px; cursor: pointer;
+}
+.seg button[aria-pressed="true"] { background: var(--seg-on); box-shadow: 0 0 0 1px var(--border); color: var(--ink); font-weight: 500; }
+
+/* A FINGER'S SIZE wherever a finger is what presses: a touch screen of any width, and a narrow one. A field is pressed
+   as often as a button is, so it is one too. */
+@media (pointer: coarse), (max-width: 720px) {
+  .button, .seg button, select, input.field { min-height: 44px; }
+}
+
+/* A narrow screen: the menu folds under its own top row, and opens from the button there. */
+@media (max-width: 720px) {
+  .app { flex-direction: column; }
+  .rail { position: static; flex: none; height: auto; padding: 12px 0 0; border-right: 0; border-bottom: 1px solid var(--border); }
+  .rail-top { margin-bottom: 12px; }
+  .rail-toggle { display: grid; }
+  .rail-body { display: none; }
+  .rail[data-open] .rail-body { display: flex; }
+  .foot { margin-top: 12px; }
+  .menu { position: static; width: auto; margin-bottom: 8px; box-shadow: 0 0 0 1px var(--border); }
+  .content { padding-top: 24px; }
+}
+
+/* THE SIGN-IN: the green stage that says what diffox is, and the door beside it. One column on a narrow screen. */
+.entry { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); background: var(--page); }
+.entry-stage {
+  position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 40px;
+  padding: 40px 48px; overflow: hidden; background: var(--stage); color: var(--stage-ink);
+}
+.entry-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 18px; letter-spacing: -.02em; }
+.entry-brand img { border-radius: 8px; }
+/* the row is as tall as the mark, and the button stands over its edges: the words under it stay where they are at any height of the button */
+.entry-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 28px; }
+.entry-top :focus-visible { outline-color: var(--stage-ink); }
+.entry-home { display: flex; border-radius: 8px; }
+.button.entry-back { gap: 6px; height: 34px; padding: 0 14px 0 10px; border-color: transparent; background: rgba(244, 235, 217, .12); color: var(--stage-ink); font-size: 14px; }
+.button.entry-back:hover { background: rgba(244, 235, 217, .2); }
+.entry-line { max-width: 480px; margin: 0; font-size: clamp(28px, 3.1vw, 40px); line-height: 1.12; font-weight: 600; letter-spacing: -.03em; }
+.entry-sub { max-width: 420px; margin: 16px 0 0; color: var(--stage-muted); font-size: 16px; line-height: 1.5; }
+.entry-squares { display: flex; flex-direction: column-reverse; gap: 6px; }
+.entry-squares div { display: flex; gap: 6px; }
+.entry-squares i { width: 18px; height: 18px; border-radius: 5px; background: var(--stage-ink); opacity: .9; }
+.entry-squares i.look { background: var(--look); opacity: 1; }
+.entry-main { display: flex; flex-direction: column; justify-content: space-between; padding: 40px 48px 28px; }
+.entry-door { width: min(100%, 380px); margin: auto; }
+.entry-door h1 { margin: 0 0 10px; font-size: 30px; line-height: 36px; letter-spacing: -.03em; }
+.entry-door .lead { margin: 0 0 28px; color: var(--ink-2); font-size: 15px; line-height: 22px; }
+.entry-door .notice { margin-bottom: 20px; }
+.button.primary.github { width: 100%; height: 46px; gap: 10px; border-radius: 10px; font-size: 15px; }
+.icon-mark { flex: none; }
+.entry-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-top: 32px; }
+.select.entry-select { height: 32px; font-size: 13px; }
+.entry-links { display: flex; gap: 16px; color: var(--ink-3); font-size: 13px; }
+.entry-links a:hover { color: var(--ink); }
+@media (max-width: 860px) {
+  .entry { grid-template-columns: 1fr; }
+  .entry-stage { gap: 24px; padding: 24px 24px 28px; }
+  .entry-line { font-size: 26px; line-height: 1.15; }
+  .entry-sub { font-size: 15px; }
+  .entry-squares { display: none; }
+  .entry-main { padding: 32px 24px 24px; }
+  .entry-door { margin: 0 auto; }
+}
+
+/* A READ THE WHOLE SCREEN WAITS ON: the fox, breathing, and the words under it. Still for whoever asked for less motion. */
+.wait { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 14px; background: var(--page); color: var(--ink-3); }
+.wait img { border-radius: 10px; animation: wait-breathe 1.6s ease-in-out infinite; }
+.wait p { margin: 0; font-size: 13px; }
+@keyframes wait-breathe { 0%, 100% { opacity: .5; transform: scale(.94); } 50% { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .wait img { animation: none; } }
+
+/* A read that failed, and a screen that broke: one card, said as what it is, with the ways on from it. */
+.door-card.stopped { width: min(100%, 440px); padding: 28px; border-radius: var(--r-card); }
+.door-card.stopped .entry-brand { margin-bottom: 20px; font-size: 16px; }
+.door-card.stopped h1 { font-size: 22px; letter-spacing: -.02em; }
+.door-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.door-acts .button { height: 38px; padding: 0 16px; }
+.crash-screen { display: grid; place-items: start center; padding: 48px 24px; }
+.crash-detail { margin-top: 20px; color: var(--ink-3); font-size: 12px; }
+.crash-detail summary { cursor: pointer; }
+.crash-detail pre { margin: 8px 0 0; padding: 10px 12px; overflow-x: auto; border-radius: 8px; background: var(--hover); color: var(--ink-2); white-space: pre-wrap; word-break: break-word; }

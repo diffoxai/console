@@ -1,0 +1,554 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "repository": {
+      "repository_id": 7482342,
+      "full_name": "acme/web"
+    },
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 150,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "releases": {
+      "items": [
+        {
+          "tag": "v0.10",
+          "sha": "71b1131296570ba9244450f855ff8ed8a8f6bfc1",
+          "pr": null,
+          "at": "2026-12-06T11:01:00Z",
+          "day": "2026-12-06",
+          "whole": true,
+          "records": 15,
+          "changes": 14,
+          "fixes": 7,
+          "newest": [
+            {
+              "sha": "71b1131296570ba9244450f855ff8ed8a8f6bfc1",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1433,
+              "headline": "fix(ci): skip the empty share dialog on slow networks",
+              "at": "2026-12-06T11:00:00Z",
+              "author": "person-12",
+              "kind": "fix"
+            },
+            {
+              "sha": "0a6c639fe728a15da0b66c3ec81161ba87b3da1f",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1421,
+              "headline": "test(repo): send the hidden export job on small screens",
+              "at": "2026-12-05T16:00:00Z",
+              "author": "person-1",
+              "kind": "other"
+            },
+            {
+              "sha": "68699111229894b98b20fe0e111c15832ea5ebb5",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1416,
+              "headline": "fix(mifagavi): clamp the draft page footer after a restart",
+              "at": "2026-12-05T15:20:25Z",
+              "author": "person-9",
+              "kind": "fix"
+            }
+          ]
+        },
+        {
+          "tag": "v0.9",
+          "sha": "a2f51c1a96cc5dc7fc82b7cd1ff193b1930ea5f8",
+          "pr": null,
+          "at": "2026-12-05T06:27:32Z",
+          "day": "2026-12-05",
+          "whole": true,
+          "records": 15,
+          "changes": 14,
+          "fixes": 7,
+          "newest": [
+            {
+              "sha": "a2f51c1a96cc5dc7fc82b7cd1ff193b1930ea5f8",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1335,
+              "headline": "fix(api): tidy the unread password rules on slow networks in dark mode",
+              "at": "2026-12-05T06:26:32Z",
+              "author": "person-7",
+              "kind": "fix"
+            },
+            {
+              "sha": "9fc29792184155facde5da495e0023f278aba3d2",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1334,
+              "headline": "fix(ifo): extend the long photo grid on slow networks on the first visit",
+              "at": "2026-12-05T05:31:39Z",
+              "author": "person-7",
+              "kind": "fix"
+            },
+            {
+              "sha": "08c1e1465a20db109a0d0090291a669c193dfd81",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1366,
+              "headline": "docs(repo): read the invite link after sign-in after sign-in across tabs",
+              "at": "2026-12-05T05:11:32Z",
+              "author": "person-6",
+              "kind": "docs"
+            }
+          ]
+        },
+        {
+          "tag": "v0.8",
+          "sha": "731187c1084369812d37c21d1080b8de1d2a6d6e",
+          "pr": null,
+          "at": "2026-12-03T09:43:15Z",
+          "day": "2026-12-03",
+          "whole": true,
+          "records": 15,
+          "changes": 10,
+          "fixes": 3,
+          "newest": [
+            {
+              "sha": "731187c1084369812d37c21d1080b8de1d2a6d6e",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1399,
+              "headline": "fix(zakesopi): cache the long export job per workspace for guests",
+              "at": "2026-12-03T09:42:15Z",
+              "author": "person-14",
+              "kind": "fix"
+            },
+            {
+              "sha": "20cb8f43f9786dd5ac3ea102c9c60bbf7f34688d",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1346,
+              "headline": "test(mifagavi): check the profile card",
+              "at": "2026-12-03T09:30:52Z",
+              "author": "person-12",
+              "kind": "other"
+            },
+            {
+              "sha": "c66332202620051caa831ebee207a3546f7f4eac",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1321,
+              "headline": "feat(api): reword the short search index behind a flag",
+              "at": "2026-12-03T06:51:29Z",
+              "author": "person-11",
+              "kind": "feat"
+            }
+          ]
+        },
+        {
+          "tag": "v0.7",
+          "sha": "41e4d5650b0f95071294e0ca2f03365fae4dd72f",
+          "pr": null,
+          "at": "2026-12-01T06:51:38Z",
+          "day": "2026-12-01",
+          "whole": true,
+          "records": 15,
+          "changes": 14,
+          "fixes": 8,
+          "newest": [
+            {
+              "sha": "41e4d5650b0f95071294e0ca2f03365fae4dd72f",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1333,
+              "headline": "feat(repo): sort the photo grid",
+              "at": "2026-12-01T06:50:38Z",
+              "author": "person-14",
+              "kind": "feat"
+            },
+            {
+              "sha": "b6e705ff5b0b93167ac54914f45235cd9d048cb8",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1313,
+              "headline": "feat(agozu,guka,me,zakesopi,itamomeverege): move the weekly tag cloud",
+              "at": "2026-11-30T19:11:26Z",
+              "author": "person-7",
+              "kind": "feat"
+            },
+            {
+              "sha": "fa1a31b7feeaa8ce738d2ca4f7f15c64b19cb1db",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1322,
+              "headline": "fix(guka,me): split the remote cookie notice behind a flag",
+              "at": "2026-11-30T19:05:10Z",
+              "author": "person-11",
+              "kind": "fix"
+            }
+          ]
+        },
+        {
+          "tag": "v0.6",
+          "sha": "1089c36cf8a8a7e1d7d1d8ff57d20173fc6139c7",
+          "pr": null,
+          "at": "2026-11-28T10:39:17Z",
+          "day": "2026-11-28",
+          "whole": true,
+          "records": 15,
+          "changes": 14,
+          "fixes": 7,
+          "newest": [
+            {
+              "sha": "e6212e4a9d4234cc2445262bc3bf0df3e7c013ca",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1307,
+              "headline": "fix(guka): skip the map tiles with a fallback",
+              "at": "2026-11-28T08:25:41Z",
+              "author": "person-1",
+              "kind": "fix"
+            },
+            {
+              "sha": "0e401106a16d912e44cc0f66dd0d1b890b52c96e",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1344,
+              "headline": "chore(repo): clamp the slug field per workspace",
+              "at": "2026-11-28T06:26:17Z",
+              "author": "person-1",
+              "kind": "other"
+            },
+            {
+              "sha": "aa28c1a7979cb10af24d1ce85a81f3198206bf10",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1329,
+              "headline": "fix(ifo): draw the private share dialog",
+              "at": "2026-11-28T06:17:01Z",
+              "author": "person-5",
+              "kind": "fix"
+            }
+          ]
+        },
+        {
+          "tag": "v0.5",
+          "sha": "f7c0e149e6b70be5984a3b5399f84ef201175bd7",
+          "pr": null,
+          "at": "2026-11-27T05:28:26Z",
+          "day": "2026-11-27",
+          "whole": true,
+          "records": 15,
+          "changes": 14,
+          "fixes": 10,
+          "newest": [
+            {
+              "sha": "28293fd1a79d3e6cc48ff128216e577b87d3072d",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1308,
+              "headline": "ci(mifagavi): check the private preview image",
+              "at": "2026-11-26T19:57:44Z",
+              "author": "person-12",
+              "kind": "other"
+            },
+            {
+              "sha": "b26aa55b5a5ced1355544ef22ee529661e561a7e",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1309,
+              "headline": "fix(rebinin): name the hidden invite link behind a flag for long names",
+              "at": "2026-11-26T15:12:51Z",
+              "author": "person-7",
+              "kind": "fix"
+            },
+            {
+              "sha": "d7e33baec93599e708f79ec98cdc7cae06c43d6c",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1306,
+              "headline": "fix(guka): link the export job",
+              "at": "2026-11-26T14:02:26Z",
+              "author": "person-12",
+              "kind": "fix"
+            }
+          ]
+        },
+        {
+          "tag": "v0.4",
+          "sha": "eb0e575e544681f131735795b5bf623692d4bf89",
+          "pr": null,
+          "at": "2026-11-25T09:35:57Z",
+          "day": "2026-11-25",
+          "whole": true,
+          "records": 15,
+          "changes": 12,
+          "fixes": 4,
+          "newest": [
+            {
+              "sha": "a923bd5872e0f7969fca53e2a37ebe45abc37c50",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1281,
+              "headline": "chore(eslint): tidy the nightly member list before saving",
+              "at": "2026-11-24T18:36:39Z",
+              "author": "person-1",
+              "kind": "other"
+            },
+            {
+              "sha": "ca3043f2885658644ef5026874e873c2c5eb6a46",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1266,
+              "headline": "chore(rebinin): retry the public member list on small screens",
+              "at": "2026-11-24T10:30:55Z",
+              "author": "person-1",
+              "kind": "other"
+            },
+            {
+              "sha": "80238b2856f9ef7d8c646136bb60ea6606f0f91c",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1274,
+              "headline": "test(agozu): keep the short profile card",
+              "at": "2026-11-24T09:26:24Z",
+              "author": "person-12",
+              "kind": "other"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3",
+          "sha": "034cbaa042e91e0ad3fd27d73d05432accedcff5",
+          "pr": null,
+          "at": "2026-11-22T12:39:09Z",
+          "day": "2026-11-22",
+          "whole": true,
+          "records": 15,
+          "changes": 14,
+          "fixes": 9,
+          "newest": [
+            {
+              "sha": "034cbaa042e91e0ad3fd27d73d05432accedcff5",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1259,
+              "headline": "fix(agozu): draw the cookie notice for long names",
+              "at": "2026-11-22T12:38:09Z",
+              "author": "person-12",
+              "kind": "fix"
+            },
+            {
+              "sha": "14c0a0f7c58671ad4ad90cacbc36cc11b8536e85",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1264,
+              "headline": "ci(ci): check the pending preview image",
+              "at": "2026-11-21T12:19:11Z",
+              "author": "person-1",
+              "kind": "other"
+            },
+            {
+              "sha": "c39af1a1b290370d78ca16dc8b05a3b64adff6b1",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1252,
+              "headline": "fix(api,upoton): store the short theme loader",
+              "at": "2026-11-21T12:01:53Z",
+              "author": "person-12",
+              "kind": "fix"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2",
+          "sha": "43c46039f9b58e2fa9c1eb8fff1268ae187f7dc4",
+          "pr": null,
+          "at": "2026-11-20T11:57:56Z",
+          "day": "2026-11-20",
+          "whole": true,
+          "records": 15,
+          "changes": 15,
+          "fixes": 11,
+          "newest": [
+            {
+              "sha": "43c46039f9b58e2fa9c1eb8fff1268ae187f7dc4",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1241,
+              "headline": "fix(agozu): extend the short job runner",
+              "at": "2026-11-20T11:56:56Z",
+              "author": "person-12",
+              "kind": "fix"
+            },
+            {
+              "sha": "a8bb764f9b5a660779c1614454ab6ea9742d73ff",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1240,
+              "headline": "fix(api): hide the optional password rules",
+              "at": "2026-11-20T11:46:38Z",
+              "author": "person-12",
+              "kind": "fix"
+            },
+            {
+              "sha": "d0a491be72d5c963afe1e0d341d5ac14c161b82e",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1246,
+              "headline": "feat(repo,db): mark the long team page after a restart",
+              "at": "2026-11-20T08:10:19Z",
+              "author": "person-1",
+              "kind": "feat"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1",
+          "sha": "56a6970797f16b618c27f8ad1962aec2e056f6ba",
+          "pr": null,
+          "at": "2026-11-19T06:44:04Z",
+          "day": "2026-11-19",
+          "whole": false,
+          "records": 15,
+          "changes": 13,
+          "fixes": 6,
+          "newest": [
+            {
+              "sha": "56a6970797f16b618c27f8ad1962aec2e056f6ba",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1173,
+              "headline": "feat(api): rename the recent sidebar menu behind a flag",
+              "at": "2026-11-19T06:43:04Z",
+              "author": "person-9",
+              "kind": "feat"
+            },
+            {
+              "sha": "a2e120c11a822f5b8dff32344068ff15aff9fcee",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1220,
+              "headline": "test(guka): read the signed profile card behind a flag",
+              "at": "2026-11-18T18:15:59Z",
+              "author": "person-12",
+              "kind": "other"
+            },
+            {
+              "sha": "eee3759495bcca5f7f0faf63705389ab87acd201",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1216,
+              "headline": "fix(ifo): name the group picker in the weekly digest",
+              "at": "2026-11-18T18:11:41Z",
+              "author": "person-8",
+              "kind": "fix"
+            }
+          ]
+        }
+      ],
+      "total": 10
+    },
+    "waiting": {
+      "records": 0,
+      "changes": 0,
+      "fixes": 0,
+      "newest": []
+    }
+  }
+}

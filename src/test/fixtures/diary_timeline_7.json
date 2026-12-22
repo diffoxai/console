@@ -1,0 +1,1883 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "repository": null,
+    "window": {
+      "days": 7,
+      "from": "2026-09-08",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 251,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "filters": {
+      "kinds": [],
+      "who": null,
+      "area": null,
+      "q": null,
+      "rule": null,
+      "path": null,
+      "day": null
+    },
+    "days_drawn": {
+      "from": "2026-09-08",
+      "to": "2026-12-06"
+    },
+    "facets": {
+      "accounts": [
+        {
+          "login": "person-10",
+          "changes": 75
+        },
+        {
+          "login": "person-12",
+          "changes": 33
+        },
+        {
+          "login": "person-1",
+          "changes": 32
+        },
+        {
+          "login": "dependabot[bot]",
+          "changes": 25
+        },
+        {
+          "login": "person-11",
+          "changes": 19
+        },
+        {
+          "login": "person-7",
+          "changes": 15
+        },
+        {
+          "login": "renovate[bot]",
+          "changes": 13
+        },
+        {
+          "login": "person-9",
+          "changes": 10
+        },
+        {
+          "login": "person-2",
+          "changes": 7
+        },
+        {
+          "login": "person-14",
+          "changes": 6
+        },
+        {
+          "login": "person-3",
+          "changes": 3
+        },
+        {
+          "login": "person-6",
+          "changes": 3
+        },
+        {
+          "login": "release-please[bot]",
+          "changes": 3
+        },
+        {
+          "login": "person-4",
+          "changes": 2
+        },
+        {
+          "login": "person-5",
+          "changes": 1
+        },
+        {
+          "login": "person-8",
+          "changes": 1
+        },
+        {
+          "login": "person-13",
+          "changes": 1
+        },
+        {
+          "login": "someone",
+          "changes": 1
+        },
+        {
+          "login": "person-15",
+          "changes": 1
+        }
+      ],
+      "areas": [
+        {
+          "area": "tests",
+          "changes": 168
+        },
+        {
+          "area": "config",
+          "changes": 129
+        },
+        {
+          "area": "docs",
+          "changes": 75
+        },
+        {
+          "area": "mipefivakim",
+          "changes": 43
+        },
+        {
+          "area": "zunat",
+          "changes": 43
+        },
+        {
+          "area": "mimafo",
+          "changes": 39
+        },
+        {
+          "area": "api",
+          "changes": 31
+        },
+        {
+          "area": "fekazi",
+          "changes": 25
+        },
+        {
+          "area": "guka",
+          "changes": 25
+        },
+        {
+          "area": "db",
+          "changes": 25
+        },
+        {
+          "area": "agozu",
+          "changes": 23
+        },
+        {
+          "area": "ilepopo",
+          "changes": 22
+        },
+        {
+          "area": "ifo",
+          "changes": 21
+        },
+        {
+          "area": "pofetaf",
+          "changes": 15
+        },
+        {
+          "area": "rebinin",
+          "changes": 14
+        },
+        {
+          "area": "usovuruzab",
+          "changes": 13
+        },
+        {
+          "area": "mifagavi",
+          "changes": 13
+        },
+        {
+          "area": "me",
+          "changes": 12
+        },
+        {
+          "area": "gogun",
+          "changes": 11
+        },
+        {
+          "area": "imos",
+          "changes": 10
+        },
+        {
+          "area": "zakesopi",
+          "changes": 9
+        },
+        {
+          "area": "upoton",
+          "changes": 9
+        },
+        {
+          "area": "/",
+          "changes": 8
+        },
+        {
+          "area": "lib",
+          "changes": 5
+        },
+        {
+          "area": "pefobuv",
+          "changes": 5
+        },
+        {
+          "area": "ui",
+          "changes": 5
+        },
+        {
+          "area": "ben",
+          "changes": 4
+        },
+        {
+          "area": "itamomeverege",
+          "changes": 4
+        },
+        {
+          "area": "db-edozef",
+          "changes": 3
+        },
+        {
+          "area": "env",
+          "changes": 3
+        },
+        {
+          "area": "irirenomi",
+          "changes": 2
+        },
+        {
+          "area": "lusuvu-resol",
+          "changes": 2
+        },
+        {
+          "area": "ite",
+          "changes": 2
+        },
+        {
+          "area": "bobosatova",
+          "changes": 2
+        },
+        {
+          "area": "oravibemaf_oveba",
+          "changes": 1
+        },
+        {
+          "area": "abogifagesa",
+          "changes": 1
+        },
+        {
+          "area": "rutu",
+          "changes": 1
+        },
+        {
+          "area": "public",
+          "changes": 1
+        },
+        {
+          "area": "loderiki-apesita",
+          "changes": 1
+        },
+        {
+          "area": "src",
+          "changes": 1
+        }
+      ]
+    },
+    "matches": 67,
+    "lanes": [
+      {
+        "login": "person-1",
+        "rest": false
+      },
+      {
+        "login": "person-7",
+        "rest": false
+      },
+      {
+        "login": "dependabot[bot]",
+        "rest": false
+      },
+      {
+        "login": "person-10",
+        "rest": false
+      },
+      {
+        "login": "person-12",
+        "rest": false
+      },
+      {
+        "login": "renovate[bot]",
+        "rest": false
+      },
+      {
+        "login": null,
+        "rest": true
+      }
+    ],
+    "dots": [
+      {
+        "sha": "00000000000000000000000000000000000000c1",
+        "repository_id": 7277112,
+        "at": "2026-12-06T11:30:00Z",
+        "day": "2026-12-06",
+        "lane": 6,
+        "kind": "feat",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "a723f59a5acd5d8c559ed549900cdc508ad6d93a",
+        "repository_id": 7277112,
+        "at": "2026-12-06T11:00:00Z",
+        "day": "2026-12-06",
+        "lane": 3,
+        "kind": "other",
+        "files_changed": 30,
+        "attention": [
+          "agent"
+        ]
+      },
+      {
+        "sha": "71b1131296570ba9244450f855ff8ed8a8f6bfc1",
+        "repository_id": 7482342,
+        "at": "2026-12-06T11:00:00Z",
+        "day": "2026-12-06",
+        "lane": 4,
+        "kind": "fix",
+        "files_changed": 4,
+        "attention": []
+      },
+      {
+        "sha": "70b525f43ed3cd140956f763817adc94da7d8ed4",
+        "repository_id": 7482342,
+        "at": "2026-12-05T18:01:38Z",
+        "day": "2026-12-05",
+        "lane": 6,
+        "kind": "auto",
+        "files_changed": 36,
+        "attention": []
+      },
+      {
+        "sha": "0a6c639fe728a15da0b66c3ec81161ba87b3da1f",
+        "repository_id": 7482342,
+        "at": "2026-12-05T16:00:00Z",
+        "day": "2026-12-05",
+        "lane": 0,
+        "kind": "other",
+        "files_changed": 8,
+        "attention": []
+      },
+      {
+        "sha": "b917f9d22cb64a9c75164f38b7f84253031b9b61",
+        "repository_id": 7277112,
+        "at": "2026-12-05T15:40:09Z",
+        "day": "2026-12-05",
+        "lane": 3,
+        "kind": "other",
+        "files_changed": 32,
+        "attention": [
+          "schema"
+        ]
+      },
+      {
+        "sha": "68699111229894b98b20fe0e111c15832ea5ebb5",
+        "repository_id": 7482342,
+        "at": "2026-12-05T15:20:25Z",
+        "day": "2026-12-05",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "00f89ed46b8805afb66ebbff3dfe56363c5a5421",
+        "repository_id": 7482342,
+        "at": "2026-12-05T14:09:05Z",
+        "day": "2026-12-05",
+        "lane": 1,
+        "kind": "fix",
+        "files_changed": 38,
+        "attention": []
+      },
+      {
+        "sha": "cdddfe2ebc6dfdfefd624db2f006c60f87c211dd",
+        "repository_id": 7482342,
+        "at": "2026-12-05T13:49:57Z",
+        "day": "2026-12-05",
+        "lane": 6,
+        "kind": "feat",
+        "files_changed": 7,
+        "attention": []
+      },
+      {
+        "sha": "e87e924e78f73bce508e344a70be11c71131da20",
+        "repository_id": 7277112,
+        "at": "2026-12-05T13:36:30Z",
+        "day": "2026-12-05",
+        "lane": 2,
+        "kind": "auto",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "005df11353294ac86c91399eb22e0c237a7431cc",
+        "repository_id": 7277112,
+        "at": "2026-12-05T13:33:07Z",
+        "day": "2026-12-05",
+        "lane": 2,
+        "kind": "auto",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "3cfb6e296619aab5bdfdefec6adc616d07c2532a",
+        "repository_id": 7277112,
+        "at": "2026-12-05T13:32:39Z",
+        "day": "2026-12-05",
+        "lane": 2,
+        "kind": "auto",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "bdc037a5627bb4a890504a23828507b9dfd0ca65",
+        "repository_id": 7277112,
+        "at": "2026-12-05T13:31:52Z",
+        "day": "2026-12-05",
+        "lane": 2,
+        "kind": "auto",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "fb55f947a24560b4617789328ee9cac2864213e7",
+        "repository_id": 7482342,
+        "at": "2026-12-05T13:28:23Z",
+        "day": "2026-12-05",
+        "lane": 1,
+        "kind": "other",
+        "files_changed": 12,
+        "attention": []
+      },
+      {
+        "sha": "1595cb034fc57450b048f5bb621bd80b6c808c13",
+        "repository_id": 7482342,
+        "at": "2026-12-05T13:23:29Z",
+        "day": "2026-12-05",
+        "lane": 1,
+        "kind": "fix",
+        "files_changed": 15,
+        "attention": []
+      },
+      {
+        "sha": "9efa24b4f030b60369f30faa488bd4ea9f569758",
+        "repository_id": 7482342,
+        "at": "2026-12-05T13:04:13Z",
+        "day": "2026-12-05",
+        "lane": 0,
+        "kind": "other",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "2d35f813d5ebfbf63264bda134cf4e747f5382bd",
+        "repository_id": 7277112,
+        "at": "2026-12-05T13:04:05Z",
+        "day": "2026-12-05",
+        "lane": 3,
+        "kind": "other",
+        "files_changed": 60,
+        "attention": [
+          "agent",
+          "schema"
+        ]
+      },
+      {
+        "sha": "ae41b3430988512cdb1e12bf2896c02e855e8ef3",
+        "repository_id": 7482342,
+        "at": "2026-12-05T12:49:42Z",
+        "day": "2026-12-05",
+        "lane": 0,
+        "kind": "docs",
+        "files_changed": 6,
+        "attention": [
+          "agent"
+        ]
+      },
+      {
+        "sha": "f9140112ea095ff2fe0b679c60b249734dfe47b2",
+        "repository_id": 7482342,
+        "at": "2026-12-05T11:41:36Z",
+        "day": "2026-12-05",
+        "lane": 0,
+        "kind": "other",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "77ec283e2fe9901335c264b61f71bad3d9526fbb",
+        "repository_id": 7482342,
+        "at": "2026-12-05T09:35:12Z",
+        "day": "2026-12-05",
+        "lane": 1,
+        "kind": "fix",
+        "files_changed": 34,
+        "attention": []
+      },
+      {
+        "sha": "52dcbfebdb5545abbeb4a31dc95a7cc53f128a7d",
+        "repository_id": 7482342,
+        "at": "2026-12-05T07:30:27Z",
+        "day": "2026-12-05",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "31ec5cbf9a01d9ade36e50a305b9cce915c8cdfd",
+        "repository_id": 7482342,
+        "at": "2026-12-05T06:38:53Z",
+        "day": "2026-12-05",
+        "lane": 1,
+        "kind": "other",
+        "files_changed": 4,
+        "attention": [
+          "schema"
+        ]
+      },
+      {
+        "sha": "3ca238f79e7588a5882c87d7a5608be6c40acebc",
+        "repository_id": 7482342,
+        "at": "2026-12-05T06:33:10Z",
+        "day": "2026-12-05",
+        "lane": 1,
+        "kind": "fix",
+        "files_changed": 17,
+        "attention": []
+      },
+      {
+        "sha": "a2f51c1a96cc5dc7fc82b7cd1ff193b1930ea5f8",
+        "repository_id": 7482342,
+        "at": "2026-12-05T06:26:32Z",
+        "day": "2026-12-05",
+        "lane": 1,
+        "kind": "fix",
+        "files_changed": 11,
+        "attention": [
+          "agent"
+        ]
+      },
+      {
+        "sha": "9fc29792184155facde5da495e0023f278aba3d2",
+        "repository_id": 7482342,
+        "at": "2026-12-05T05:31:39Z",
+        "day": "2026-12-05",
+        "lane": 1,
+        "kind": "fix",
+        "files_changed": 4,
+        "attention": []
+      },
+      {
+        "sha": "08c1e1465a20db109a0d0090291a669c193dfd81",
+        "repository_id": 7482342,
+        "at": "2026-12-05T05:11:32Z",
+        "day": "2026-12-05",
+        "lane": 6,
+        "kind": "docs",
+        "files_changed": 30,
+        "attention": [
+          "agent"
+        ]
+      },
+      {
+        "sha": "dbe95f42ba2c36124359c970a08b3382061a23ed",
+        "repository_id": 7482342,
+        "at": "2026-12-04T20:17:18Z",
+        "day": "2026-12-04",
+        "lane": 6,
+        "kind": "feat",
+        "files_changed": 103,
+        "attention": [
+          "deploy"
+        ]
+      },
+      {
+        "sha": "906e84ea8fea3dfafbddae578f449f1f06e3ab4d",
+        "repository_id": 7482342,
+        "at": "2026-12-04T16:49:27Z",
+        "day": "2026-12-04",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "8fd63c6154725956cd1b2de36ed87e432c3a4fd9",
+        "repository_id": 7482342,
+        "at": "2026-12-04T06:31:15Z",
+        "day": "2026-12-04",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 3,
+        "attention": []
+      },
+      {
+        "sha": "285aaff1df9c3fdb7043126344e34ef2d2a9863a",
+        "repository_id": 7482342,
+        "at": "2026-12-04T06:26:33Z",
+        "day": "2026-12-04",
+        "lane": 4,
+        "kind": "fix",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "9ccea20cfe1cf3ee8cf178cc2d19f932617a146c",
+        "repository_id": 7482342,
+        "at": "2026-12-04T05:57:10Z",
+        "day": "2026-12-04",
+        "lane": 4,
+        "kind": "other",
+        "files_changed": 5,
+        "attention": []
+      },
+      {
+        "sha": "3a347ec59eed0283dcf2e7b1d1474d62a27323ff",
+        "repository_id": 7482342,
+        "at": "2026-12-03T14:49:30Z",
+        "day": "2026-12-03",
+        "lane": 4,
+        "kind": "other",
+        "files_changed": 7,
+        "attention": []
+      },
+      {
+        "sha": "f5cd9e17f2761fabace0e0e66a67c51f5ef5fd8a",
+        "repository_id": 7482342,
+        "at": "2026-12-03T13:30:16Z",
+        "day": "2026-12-03",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 34,
+        "attention": []
+      },
+      {
+        "sha": "1262f154d8c86c9a85e1f46ff129fd2e7d1ee8ab",
+        "repository_id": 7482342,
+        "at": "2026-12-03T10:58:36Z",
+        "day": "2026-12-03",
+        "lane": 6,
+        "kind": "feat",
+        "files_changed": 12,
+        "attention": []
+      },
+      {
+        "sha": "8bef13ba1508c0a30609a0df6795590adc626a29",
+        "repository_id": 7482342,
+        "at": "2026-12-03T10:52:01Z",
+        "day": "2026-12-03",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "22af120742adb60f45dadc49f84ccf8f9eee7eeb",
+        "repository_id": 7482342,
+        "at": "2026-12-03T10:46:57Z",
+        "day": "2026-12-03",
+        "lane": 6,
+        "kind": "docs",
+        "files_changed": 4,
+        "attention": []
+      },
+      {
+        "sha": "e0d8cd187a50ee0fa7d820668396c889347b38f7",
+        "repository_id": 7482342,
+        "at": "2026-12-03T10:02:17Z",
+        "day": "2026-12-03",
+        "lane": 5,
+        "kind": "auto",
+        "files_changed": 4,
+        "attention": []
+      },
+      {
+        "sha": "0bc7053a2720cbabc666a80c7fa2cc2f02f60f3f",
+        "repository_id": 7482342,
+        "at": "2026-12-03T09:49:15Z",
+        "day": "2026-12-03",
+        "lane": 4,
+        "kind": "other",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "731187c1084369812d37c21d1080b8de1d2a6d6e",
+        "repository_id": 7482342,
+        "at": "2026-12-03T09:42:15Z",
+        "day": "2026-12-03",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "20cb8f43f9786dd5ac3ea102c9c60bbf7f34688d",
+        "repository_id": 7482342,
+        "at": "2026-12-03T09:30:52Z",
+        "day": "2026-12-03",
+        "lane": 4,
+        "kind": "other",
+        "files_changed": 6,
+        "attention": []
+      },
+      {
+        "sha": "c66332202620051caa831ebee207a3546f7f4eac",
+        "repository_id": 7482342,
+        "at": "2026-12-03T06:51:29Z",
+        "day": "2026-12-03",
+        "lane": 6,
+        "kind": "feat",
+        "files_changed": 15,
+        "attention": []
+      },
+      {
+        "sha": "ae8f11abda65e6a3b46aeb20c2249a3d93969750",
+        "repository_id": 7482342,
+        "at": "2026-12-03T06:38:46Z",
+        "day": "2026-12-03",
+        "lane": 0,
+        "kind": "other",
+        "files_changed": 10,
+        "attention": [
+          "agent"
+        ]
+      },
+      {
+        "sha": "fe2139c5ce97387fc745d9200be9fad1e751ce0b",
+        "repository_id": 7482342,
+        "at": "2026-12-03T06:30:32Z",
+        "day": "2026-12-03",
+        "lane": 6,
+        "kind": "feat",
+        "files_changed": 3,
+        "attention": []
+      },
+      {
+        "sha": "4c68ac05c22ded8932f0ea1ab00c65839409cfa7",
+        "repository_id": 7482342,
+        "at": "2026-12-03T06:01:25Z",
+        "day": "2026-12-03",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 19,
+        "attention": []
+      },
+      {
+        "sha": "a47178f76fb85ef239739cfddd609bc854c8186a",
+        "repository_id": 7482342,
+        "at": "2026-12-03T05:51:54Z",
+        "day": "2026-12-03",
+        "lane": 6,
+        "kind": "other",
+        "files_changed": 16,
+        "attention": []
+      },
+      {
+        "sha": "40ba29e5782fd9463ff3b91c76e04217be5a7ae3",
+        "repository_id": 7277112,
+        "at": "2026-12-02T18:49:09Z",
+        "day": "2026-12-02",
+        "lane": 2,
+        "kind": "auto",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "ce29fa9a2b1ac358bb15219a4b3b12f0cd41aee0",
+        "repository_id": 7277112,
+        "at": "2026-12-02T18:48:55Z",
+        "day": "2026-12-02",
+        "lane": 2,
+        "kind": "auto",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "0f3e64f737347f460974de0455a49038db2222c4",
+        "repository_id": 7277112,
+        "at": "2026-12-02T18:48:50Z",
+        "day": "2026-12-02",
+        "lane": 2,
+        "kind": "auto",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "61e7103ab50009b9d79e788c3f2c4dff6d7008d4",
+        "repository_id": 7277112,
+        "at": "2026-12-02T18:46:48Z",
+        "day": "2026-12-02",
+        "lane": 3,
+        "kind": "other",
+        "files_changed": 7,
+        "attention": []
+      },
+      {
+        "sha": "77d8c818281e552a9d39ac5afd330efd2d128f73",
+        "repository_id": 7482342,
+        "at": "2026-12-02T16:00:22Z",
+        "day": "2026-12-02",
+        "lane": 0,
+        "kind": "feat",
+        "files_changed": 58,
+        "attention": [
+          "agent"
+        ]
+      },
+      {
+        "sha": "49d70d7aa7060ab98bcd6934608982799d95c15a",
+        "repository_id": 7277112,
+        "at": "2026-12-02T14:05:55Z",
+        "day": "2026-12-02",
+        "lane": 3,
+        "kind": "other",
+        "files_changed": 26,
+        "attention": []
+      },
+      {
+        "sha": "4672ce6c27aca27f46fd5ce532ecda239baa3b30",
+        "repository_id": 7277112,
+        "at": "2026-12-02T06:19:44Z",
+        "day": "2026-12-02",
+        "lane": 3,
+        "kind": "other",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "3de9fd557718872fd917210f8c8355d3da4331e7",
+        "repository_id": 7482342,
+        "at": "2026-12-02T06:03:27Z",
+        "day": "2026-12-02",
+        "lane": 5,
+        "kind": "auto",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "346b454527b8a7624d4d05eae4ab0e1e32a147fe",
+        "repository_id": 7482342,
+        "at": "2026-12-02T05:49:48Z",
+        "day": "2026-12-02",
+        "lane": 5,
+        "kind": "auto",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "c039913df4471435835ca8c872cf0017001a8d22",
+        "repository_id": 7482342,
+        "at": "2026-12-02T05:33:21Z",
+        "day": "2026-12-02",
+        "lane": 5,
+        "kind": "auto",
+        "files_changed": 4,
+        "attention": []
+      },
+      {
+        "sha": "bf87317e52ace26a1d44c4de7e81ec557a3896f6",
+        "repository_id": 7482342,
+        "at": "2026-12-02T05:24:03Z",
+        "day": "2026-12-02",
+        "lane": 5,
+        "kind": "auto",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "c9b48b1ce5669aeb30b729d4d376b1a3aebe1a13",
+        "repository_id": 7482342,
+        "at": "2026-12-01T15:44:48Z",
+        "day": "2026-12-01",
+        "lane": 5,
+        "kind": "auto",
+        "files_changed": 1,
+        "attention": []
+      },
+      {
+        "sha": "7e546558e3f9be3de6b9d71ea07b0ed1139a99b5",
+        "repository_id": 7482342,
+        "at": "2026-12-01T15:19:49Z",
+        "day": "2026-12-01",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "a309443b50d3f211cf76bf9d2a43a7469051e557",
+        "repository_id": 7482342,
+        "at": "2026-12-01T11:37:53Z",
+        "day": "2026-12-01",
+        "lane": 0,
+        "kind": "feat",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "41e4d5650b0f95071294e0ca2f03365fae4dd72f",
+        "repository_id": 7482342,
+        "at": "2026-12-01T06:50:38Z",
+        "day": "2026-12-01",
+        "lane": 6,
+        "kind": "feat",
+        "files_changed": 3,
+        "attention": [
+          "agent"
+        ]
+      },
+      {
+        "sha": "b6e705ff5b0b93167ac54914f45235cd9d048cb8",
+        "repository_id": 7482342,
+        "at": "2026-11-30T19:11:26Z",
+        "day": "2026-11-30",
+        "lane": 1,
+        "kind": "feat",
+        "files_changed": 37,
+        "attention": [
+          "deploy"
+        ]
+      },
+      {
+        "sha": "fa1a31b7feeaa8ce738d2ca4f7f15c64b19cb1db",
+        "repository_id": 7482342,
+        "at": "2026-11-30T19:05:10Z",
+        "day": "2026-11-30",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 19,
+        "attention": []
+      },
+      {
+        "sha": "cb432174cdd91f59ecea07d2d9a55680c9570e9c",
+        "repository_id": 7482342,
+        "at": "2026-11-30T18:44:08Z",
+        "day": "2026-11-30",
+        "lane": 6,
+        "kind": "fix",
+        "files_changed": 6,
+        "attention": []
+      },
+      {
+        "sha": "182b0db422910ac648924f5a03e17f00f7ed423e",
+        "repository_id": 7277112,
+        "at": "2026-11-30T17:26:08Z",
+        "day": "2026-11-30",
+        "lane": 3,
+        "kind": "other",
+        "files_changed": 2,
+        "attention": []
+      },
+      {
+        "sha": "24036d51459cb9064bb6c505391bbb20ca73ba59",
+        "repository_id": 7482342,
+        "at": "2026-11-30T11:42:39Z",
+        "day": "2026-11-30",
+        "lane": 0,
+        "kind": "feat",
+        "files_changed": 2,
+        "attention": [
+          "agent"
+        ]
+      },
+      {
+        "sha": "290a6a39f32f414a41cbff099161afa1a9402227",
+        "repository_id": 7482342,
+        "at": "2026-11-30T11:28:58Z",
+        "day": "2026-11-30",
+        "lane": 0,
+        "kind": "feat",
+        "files_changed": 5,
+        "attention": []
+      },
+      {
+        "sha": "08fea9967bb9ee1467366fb749af406d313e8351",
+        "repository_id": 7482342,
+        "at": "2026-11-30T11:12:22Z",
+        "day": "2026-11-30",
+        "lane": 0,
+        "kind": "feat",
+        "files_changed": 10,
+        "attention": [
+          "agent"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.10",
+        "sha": "a723f59a5acd5d8c559ed549900cdc508ad6d93a",
+        "pr": null,
+        "at": "2026-12-06T11:01:00Z",
+        "day": "2026-12-06"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.10",
+        "sha": "71b1131296570ba9244450f855ff8ed8a8f6bfc1",
+        "pr": null,
+        "at": "2026-12-06T11:01:00Z",
+        "day": "2026-12-06"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.9",
+        "sha": "a2f51c1a96cc5dc7fc82b7cd1ff193b1930ea5f8",
+        "pr": null,
+        "at": "2026-12-05T06:27:32Z",
+        "day": "2026-12-05"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.8",
+        "sha": "731187c1084369812d37c21d1080b8de1d2a6d6e",
+        "pr": null,
+        "at": "2026-12-03T09:43:15Z",
+        "day": "2026-12-03"
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.9",
+        "sha": "61e7103ab50009b9d79e788c3f2c4dff6d7008d4",
+        "pr": null,
+        "at": "2026-12-02T18:47:48Z",
+        "day": "2026-12-02"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.7",
+        "sha": "41e4d5650b0f95071294e0ca2f03365fae4dd72f",
+        "pr": null,
+        "at": "2026-12-01T06:51:38Z",
+        "day": "2026-12-01"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.6",
+        "sha": "1089c36cf8a8a7e1d7d1d8ff57d20173fc6139c7",
+        "pr": null,
+        "at": "2026-11-28T10:39:17Z",
+        "day": "2026-11-28"
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.8",
+        "sha": "deb56698fd7da257f1313919ab12d18dae4e6097",
+        "pr": null,
+        "at": "2026-11-27T17:10:55Z",
+        "day": "2026-11-27"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.5",
+        "sha": "f7c0e149e6b70be5984a3b5399f84ef201175bd7",
+        "pr": null,
+        "at": "2026-11-27T05:28:26Z",
+        "day": "2026-11-27"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.4",
+        "sha": "eb0e575e544681f131735795b5bf623692d4bf89",
+        "pr": null,
+        "at": "2026-11-25T09:35:57Z",
+        "day": "2026-11-25"
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.7",
+        "sha": "2ae17145267401a9df574be78958bea36d26d13e",
+        "pr": null,
+        "at": "2026-11-22T20:35:26Z",
+        "day": "2026-11-22"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.3",
+        "sha": "034cbaa042e91e0ad3fd27d73d05432accedcff5",
+        "pr": null,
+        "at": "2026-11-22T12:39:09Z",
+        "day": "2026-11-22"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.2",
+        "sha": "43c46039f9b58e2fa9c1eb8fff1268ae187f7dc4",
+        "pr": null,
+        "at": "2026-11-20T11:57:56Z",
+        "day": "2026-11-20"
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "tag": "v0.1",
+        "sha": "56a6970797f16b618c27f8ad1962aec2e056f6ba",
+        "pr": null,
+        "at": "2026-11-19T06:44:04Z",
+        "day": "2026-11-19"
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.6",
+        "sha": "68f2290391cb0aaf53c3256e0fa8c53760b2c307",
+        "pr": null,
+        "at": "2026-11-18T12:21:29Z",
+        "day": "2026-11-18"
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.5",
+        "sha": "8556066fa35862ace27b812d2d545e20520a5eb8",
+        "pr": null,
+        "at": "2026-11-14T10:41:56Z",
+        "day": "2026-11-14"
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.4",
+        "sha": "163f91a5865ef49733a443e4e66cef4534f9a725",
+        "pr": null,
+        "at": "2026-11-04T10:08:32Z",
+        "day": "2026-11-04"
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.3",
+        "sha": "4c9d93d7cf93ddaa9461da7ccb74227af0b211ac",
+        "pr": null,
+        "at": "2026-10-26T06:28:03Z",
+        "day": "2026-10-26"
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.2",
+        "sha": "a5bca090b869eef82a6f710387affc3602a7a7ed",
+        "pr": null,
+        "at": "2026-10-15T13:37:28Z",
+        "day": "2026-10-15"
+      },
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "tag": "v0.1",
+        "sha": "2fa1dabfb4b0e48b9c4f5e38ac603ed6ad3d1bed",
+        "pr": null,
+        "at": "2026-10-07T10:15:48Z",
+        "day": "2026-10-07"
+      }
+    ],
+    "selected_day": "2026-12-06",
+    "list": {
+      "of": "all",
+      "items": [
+        {
+          "sha": "00000000000000000000000000000000000000c1",
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "pr": 193,
+          "headline": "a reviewed change",
+          "at": "2026-12-06T11:30:00Z",
+          "author": "someone",
+          "kind": "feat",
+          "summary": null,
+          "title": "a reviewed change",
+          "utc_offset_minutes": null,
+          "files_changed": 1,
+          "additions": 3,
+          "deletions": 1,
+          "areas": [
+            "src"
+          ],
+          "review": {
+            "review_id": "rv-diary-1",
+            "finding_count": 2
+          }
+        },
+        {
+          "sha": "a723f59a5acd5d8c559ed549900cdc508ad6d93a",
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "pr": 1390,
+          "headline": "Hide the remote query builder",
+          "at": "2026-12-06T11:00:00Z",
+          "author": "person-10",
+          "kind": "other",
+          "summary": null,
+          "title": "Hide the remote query builder",
+          "utc_offset_minutes": null,
+          "files_changed": 30,
+          "additions": 2729,
+          "deletions": 1,
+          "areas": [
+            "tests",
+            "fekazi",
+            "docs",
+            "gogun"
+          ],
+          "review": null
+        },
+        {
+          "sha": "71b1131296570ba9244450f855ff8ed8a8f6bfc1",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1433,
+          "headline": "fix(ci): skip the empty share dialog on slow networks",
+          "at": "2026-12-06T11:00:00Z",
+          "author": "person-12",
+          "kind": "fix",
+          "summary": null,
+          "title": "fix(ci): skip the empty share dialog on slow networks",
+          "utc_offset_minutes": null,
+          "files_changed": 4,
+          "additions": 37,
+          "deletions": 15,
+          "areas": [
+            "docs",
+            "config"
+          ],
+          "review": null
+        },
+        {
+          "sha": "70b525f43ed3cd140956f763817adc94da7d8ed4",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1374,
+          "headline": "chore: release main",
+          "at": "2026-12-05T18:01:38Z",
+          "author": "release-please[bot]",
+          "kind": "auto",
+          "summary": null,
+          "title": "chore: release main",
+          "utc_offset_minutes": null,
+          "files_changed": 36,
+          "additions": 368,
+          "deletions": 36,
+          "areas": [
+            "config",
+            "docs"
+          ],
+          "review": null
+        },
+        {
+          "sha": "0a6c639fe728a15da0b66c3ec81161ba87b3da1f",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1421,
+          "headline": "test(repo): send the hidden export job on small screens",
+          "at": "2026-12-05T16:00:00Z",
+          "author": "person-1",
+          "kind": "other",
+          "summary": null,
+          "title": "test(repo): send the hidden export job on small screens",
+          "utc_offset_minutes": null,
+          "files_changed": 8,
+          "additions": 35,
+          "deletions": 20,
+          "areas": [
+            "rebinin",
+            "config"
+          ],
+          "review": null
+        },
+        {
+          "sha": "b917f9d22cb64a9c75164f38b7f84253031b9b61",
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "pr": 1391,
+          "headline": "Clamp the archived release notes",
+          "at": "2026-12-05T15:40:09Z",
+          "author": "person-10",
+          "kind": "other",
+          "summary": null,
+          "title": "Clamp the archived release notes",
+          "utc_offset_minutes": null,
+          "files_changed": 32,
+          "additions": 339,
+          "deletions": 19,
+          "areas": [
+            "config",
+            "fekazi",
+            "zunat",
+            "tests",
+            "db",
+            "mipefivakim",
+            "mimafo"
+          ],
+          "review": null
+        },
+        {
+          "sha": "68699111229894b98b20fe0e111c15832ea5ebb5",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1416,
+          "headline": "fix(mifagavi): clamp the draft page footer after a restart",
+          "at": "2026-12-05T15:20:25Z",
+          "author": "person-9",
+          "kind": "fix",
+          "summary": null,
+          "title": "fix(mifagavi): clamp the draft page footer after a restart",
+          "utc_offset_minutes": null,
+          "files_changed": 2,
+          "additions": 205,
+          "deletions": 0,
+          "areas": [
+            "mifagavi",
+            "tests"
+          ],
+          "review": null
+        },
+        {
+          "sha": "00f89ed46b8805afb66ebbff3dfe56363c5a5421",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1340,
+          "headline": "fix(api,guka,upoton): split the event feed for every region after a restart",
+          "at": "2026-12-05T14:09:05Z",
+          "author": "person-7",
+          "kind": "fix",
+          "summary": null,
+          "title": "fix(api,guka,upoton): split the event feed for every region after a restart",
+          "utc_offset_minutes": null,
+          "files_changed": 38,
+          "additions": 765,
+          "deletions": 56,
+          "areas": [
+            "tests",
+            "agozu",
+            "ifo",
+            "config",
+            "api",
+            "guka",
+            "docs",
+            "env",
+            "upoton"
+          ],
+          "review": null
+        },
+        {
+          "sha": "cdddfe2ebc6dfdfefd624db2f006c60f87c211dd",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1384,
+          "headline": "feat(zakesopi): group the hidden draft list",
+          "at": "2026-12-05T13:49:57Z",
+          "author": "person-6",
+          "kind": "feat",
+          "summary": null,
+          "title": "feat(zakesopi): group the hidden draft list",
+          "utc_offset_minutes": null,
+          "files_changed": 7,
+          "additions": 410,
+          "deletions": 74,
+          "areas": [
+            "zakesopi",
+            "tests",
+            "docs"
+          ],
+          "review": null
+        },
+        {
+          "sha": "e87e924e78f73bce508e344a70be11c71131da20",
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "pr": 1384,
+          "headline": "Bump ivomikusa from 2.4.1 to 2.4.3",
+          "at": "2026-12-05T13:36:30Z",
+          "author": "dependabot[bot]",
+          "kind": "auto",
+          "summary": null,
+          "title": "Bump ivomikusa from 2.4.1 to 2.4.3",
+          "utc_offset_minutes": null,
+          "files_changed": 1,
+          "additions": 1,
+          "deletions": 1,
+          "areas": [
+            "config"
+          ],
+          "review": null
+        },
+        {
+          "sha": "005df11353294ac86c91399eb22e0c237a7431cc",
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "pr": 1387,
+          "headline": "Bump edovemep from 1.26.0 to 1.26.1",
+          "at": "2026-12-05T13:33:07Z",
+          "author": "dependabot[bot]",
+          "kind": "auto",
+          "summary": null,
+          "title": "Bump edovemep from 1.26.0 to 1.26.1",
+          "utc_offset_minutes": null,
+          "files_changed": 1,
+          "additions": 2,
+          "deletions": 2,
+          "areas": [
+            "config"
+          ],
+          "review": null
+        },
+        {
+          "sha": "3cfb6e296619aab5bdfdefec6adc616d07c2532a",
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "pr": 1388,
+          "headline": "Bump ugaforusapo-resal from 4.6.0 to 4.7.0",
+          "at": "2026-12-05T13:32:39Z",
+          "author": "dependabot[bot]",
+          "kind": "auto",
+          "summary": null,
+          "title": "Bump ugaforusapo-resal from 4.6.0 to 4.7.0",
+          "utc_offset_minutes": null,
+          "files_changed": 1,
+          "additions": 3,
+          "deletions": 3,
+          "areas": [
+            "config"
+          ],
+          "review": null
+        },
+        {
+          "sha": "bdc037a5627bb4a890504a23828507b9dfd0ca65",
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "pr": 1389,
+          "headline": "Bump resal from `910ca18` to `c0c0ca7`",
+          "at": "2026-12-05T13:31:52Z",
+          "author": "dependabot[bot]",
+          "kind": "auto",
+          "summary": null,
+          "title": "Bump resal from `910ca18` to `c0c0ca7`",
+          "utc_offset_minutes": null,
+          "files_changed": 1,
+          "additions": 3,
+          "deletions": 3,
+          "areas": [
+            "config"
+          ],
+          "review": null
+        },
+        {
+          "sha": "fb55f947a24560b4617789328ee9cac2864213e7",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1342,
+          "headline": "perf(api): label the billing page on slow networks",
+          "at": "2026-12-05T13:28:23Z",
+          "author": "person-7",
+          "kind": "other",
+          "summary": null,
+          "title": "perf(api): label the billing page on slow networks",
+          "utc_offset_minutes": null,
+          "files_changed": 12,
+          "additions": 1091,
+          "deletions": 180,
+          "areas": [
+            "api",
+            "tests",
+            "docs"
+          ],
+          "review": null
+        },
+        {
+          "sha": "1595cb034fc57450b048f5bb621bd80b6c808c13",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1343,
+          "headline": "fix(me,ifo): store the shared import wizard per workspace after a restart",
+          "at": "2026-12-05T13:23:29Z",
+          "author": "person-7",
+          "kind": "fix",
+          "summary": null,
+          "title": "fix(me,ifo): store the shared import wizard per workspace after a restart",
+          "utc_offset_minutes": null,
+          "files_changed": 15,
+          "additions": 960,
+          "deletions": 25,
+          "areas": [
+            "tests",
+            "ifo",
+            "me",
+            "docs",
+            "upoton"
+          ],
+          "review": null
+        },
+        {
+          "sha": "9efa24b4f030b60369f30faa488bd4ea9f569758",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1422,
+          "headline": "test(ifo): split the sidebar menu in the admin view in the side panel",
+          "at": "2026-12-05T13:04:13Z",
+          "author": "person-1",
+          "kind": "other",
+          "summary": null,
+          "title": "test(ifo): split the sidebar menu in the admin view in the side panel",
+          "utc_offset_minutes": null,
+          "files_changed": 2,
+          "additions": 11,
+          "deletions": 4,
+          "areas": [
+            "tests",
+            "ifo"
+          ],
+          "review": null
+        },
+        {
+          "sha": "2d35f813d5ebfbf63264bda134cf4e747f5382bd",
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "pr": 1378,
+          "headline": "Group the reply box",
+          "at": "2026-12-05T13:04:05Z",
+          "author": "person-10",
+          "kind": "other",
+          "summary": null,
+          "title": "Group the reply box",
+          "utc_offset_minutes": null,
+          "files_changed": 60,
+          "additions": 2479,
+          "deletions": 2561,
+          "areas": [
+            "fekazi",
+            "zunat",
+            "tests",
+            "mipefivakim",
+            "docs",
+            "mimafo",
+            "db",
+            "gogun",
+            "usovuruzab",
+            "config"
+          ],
+          "review": null
+        },
+        {
+          "sha": "ae41b3430988512cdb1e12bf2896c02e855e8ef3",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1409,
+          "headline": "docs(repo): sort the time zone field",
+          "at": "2026-12-05T12:49:42Z",
+          "author": "person-1",
+          "kind": "docs",
+          "summary": null,
+          "title": "docs(repo): sort the time zone field",
+          "utc_offset_minutes": null,
+          "files_changed": 6,
+          "additions": 159,
+          "deletions": 17,
+          "areas": [
+            "docs"
+          ],
+          "review": null
+        },
+        {
+          "sha": "f9140112ea095ff2fe0b679c60b249734dfe47b2",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1420,
+          "headline": "test(guka): name the signed page footer in the mobile layout for guests",
+          "at": "2026-12-05T11:41:36Z",
+          "author": "person-1",
+          "kind": "other",
+          "summary": null,
+          "title": "test(guka): name the signed page footer in the mobile layout for guests",
+          "utc_offset_minutes": null,
+          "files_changed": 2,
+          "additions": 18,
+          "deletions": 16,
+          "areas": [
+            "tests",
+            "guka"
+          ],
+          "review": null
+        },
+        {
+          "sha": "77ec283e2fe9901335c264b61f71bad3d9526fbb",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1339,
+          "headline": "fix(agozu,guka,ifo,me,api): sort the default font loader",
+          "at": "2026-12-05T09:35:12Z",
+          "author": "person-7",
+          "kind": "fix",
+          "summary": null,
+          "title": "fix(agozu,guka,ifo,me,api): sort the default font loader",
+          "utc_offset_minutes": null,
+          "files_changed": 34,
+          "additions": 946,
+          "deletions": 3,
+          "areas": [
+            "config",
+            "tests",
+            "loderiki-apesita",
+            "rebinin",
+            "docs",
+            "/",
+            "agozu",
+            "api",
+            "guka",
+            "ifo",
+            "me",
+            "lusuvu-resol"
+          ],
+          "review": null
+        },
+        {
+          "sha": "52dcbfebdb5545abbeb4a31dc95a7cc53f128a7d",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1314,
+          "headline": "fix(api): group the group picker on slow networks after sign-in",
+          "at": "2026-12-05T07:30:27Z",
+          "author": "person-9",
+          "kind": "fix",
+          "summary": null,
+          "title": "fix(api): group the group picker on slow networks after sign-in",
+          "utc_offset_minutes": null,
+          "files_changed": 2,
+          "additions": 425,
+          "deletions": 7,
+          "areas": [
+            "tests",
+            "api"
+          ],
+          "review": null
+        },
+        {
+          "sha": "31ec5cbf9a01d9ade36e50a305b9cce915c8cdfd",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1338,
+          "headline": "perf(db): count the region list",
+          "at": "2026-12-05T06:38:53Z",
+          "author": "person-7",
+          "kind": "other",
+          "summary": null,
+          "title": "perf(db): count the region list",
+          "utc_offset_minutes": null,
+          "files_changed": 4,
+          "additions": 5767,
+          "deletions": 0,
+          "areas": [
+            "db"
+          ],
+          "review": null
+        },
+        {
+          "sha": "3ca238f79e7588a5882c87d7a5608be6c40acebc",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1336,
+          "headline": "fix(api): extend the preview image for archived items for archived items",
+          "at": "2026-12-05T06:33:10Z",
+          "author": "person-7",
+          "kind": "fix",
+          "summary": null,
+          "title": "fix(api): extend the preview image for archived items for archived items",
+          "utc_offset_minutes": null,
+          "files_changed": 17,
+          "additions": 103,
+          "deletions": 83,
+          "areas": [
+            "api",
+            "tests"
+          ],
+          "review": null
+        },
+        {
+          "sha": "a2f51c1a96cc5dc7fc82b7cd1ff193b1930ea5f8",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1335,
+          "headline": "fix(api): tidy the unread password rules on slow networks in dark mode",
+          "at": "2026-12-05T06:26:32Z",
+          "author": "person-7",
+          "kind": "fix",
+          "summary": null,
+          "title": "fix(api): tidy the unread password rules on slow networks in dark mode",
+          "utc_offset_minutes": null,
+          "files_changed": 11,
+          "additions": 204,
+          "deletions": 34,
+          "areas": [
+            "docs",
+            "tests",
+            "config",
+            "api"
+          ],
+          "review": null
+        },
+        {
+          "sha": "9fc29792184155facde5da495e0023f278aba3d2",
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "pr": 1334,
+          "headline": "fix(ifo): extend the long photo grid on slow networks on the first visit",
+          "at": "2026-12-05T05:31:39Z",
+          "author": "person-7",
+          "kind": "fix",
+          "summary": null,
+          "title": "fix(ifo): extend the long photo grid on slow networks on the first visit",
+          "utc_offset_minutes": null,
+          "files_changed": 4,
+          "additions": 120,
+          "deletions": 41,
+          "areas": [
+            "ifo",
+            "tests"
+          ],
+          "review": null
+        }
+      ],
+      "page": 1,
+      "page_size": 25,
+      "total": 67,
+      "pages": 3
+    }
+  }
+}

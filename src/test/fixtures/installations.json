@@ -1,0 +1,50 @@
+{
+  "body": {
+    "as_of": "2026-12-06T12:00:00Z",
+    "install_url": "https://github.com/apps/diffox-ai/installations/new",
+    "items": [
+      {
+        "installation_id": 21,
+        "key_present": false,
+        "login": "acme",
+        "oversees": true,
+        "recent_reviews": {
+          "count": 3,
+          "days": 30
+        },
+        "repositories_reviewed": 3,
+        "role": "owner",
+        "scope": {
+          "kind": "account",
+          "state": "ok"
+        },
+        "state": "allowed",
+        "type": "Organization"
+      },
+      {
+        "installation_id": 22,
+        "key_present": false,
+        "login": "beta",
+        "oversees": false,
+        "recent_reviews": {
+          "count": 2,
+          "days": 30
+        },
+        "repositories_reviewed": 1,
+        "role": "member",
+        "scope": {
+          "kind": "visible",
+          "state": "ok"
+        },
+        "state": "allowed",
+        "type": "Organization"
+      }
+    ]
+  },
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "status": 200
+}

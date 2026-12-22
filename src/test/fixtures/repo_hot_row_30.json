@@ -1,0 +1,167 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/hot",
+      "acme/web"
+    ],
+    "repository": {
+      "repository_id": 7886064,
+      "full_name": "acme/hot"
+    },
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7886064,
+          "full_name": "acme/hot"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 25,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "days": [
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "repositories": [
+      {
+        "repository": {
+          "repository_id": 7886064,
+          "full_name": "acme/hot"
+        },
+        "records": {
+          "current": 13,
+          "previous": 12
+        },
+        "automatic": 0,
+        "changes": 13,
+        "accounts": 1,
+        "fix_share": {
+          "part": 6,
+          "whole": 13
+        },
+        "test_share": {
+          "part": 1,
+          "whole": 13
+        },
+        "kinds": {
+          "feat": 7,
+          "fix": 6,
+          "docs": 0,
+          "other": 0,
+          "auto": 0,
+          "unclassified": 0
+        },
+        "by_day": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          0
+        ],
+        "releases": {
+          "count": 0,
+          "newest": null
+        },
+        "history": {
+          "read": true,
+          "since": "2026-09-07T12:00:00Z"
+        }
+      }
+    ],
+    "quiet": 0,
+    "total": {
+      "records": {
+        "current": 13,
+        "previous": 12
+      },
+      "automatic": 0,
+      "changes": 13,
+      "accounts": 1
+    }
+  }
+}

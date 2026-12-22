@@ -1,0 +1,47 @@
+/* The findings screen: a row a category on the stage, what the team answered, and the list whose rows open in place. */
+.bars { list-style: none; margin: 4px 0 0; padding: 0; display: grid; row-gap: 8px; }
+.bars > li { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: start; column-gap: 12px; }
+.bar-name { font-size: 13px; line-height: 20px; color: var(--stage-ink); }
+.bar-squares { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.mark.bar { width: 20px; height: 20px; border-radius: 6px; }
+.bar-count { margin-left: 6px; font-size: 13px; line-height: 20px; color: var(--stage-muted); }
+
+.said > li { display: flex; align-items: center; gap: 20px; padding: 14px 0; }
+.share { height: 6px; max-width: 520px; margin: 8px 0 7px; border-radius: 3px; background: var(--tile); overflow: hidden; }
+.share > i { display: block; height: 100%; min-width: 3px; border-radius: 3px; background: var(--ink); }
+.said-n { flex: none; min-width: 36px; text-align: right; font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -.02em; }
+.flagged { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); }
+
+.list-pickers { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.finding-row, .finding-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.finding-row { width: calc(100% + 24px); border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.finding-row:hover, .finding-row[aria-expanded="true"] { background: var(--hover); }
+.finding-row > .grow, .finding-head > .grow { flex: 1 1 280px; }
+/* how grave a finding is leads its row as a word, in a column the head names; a finding that is opened stands under
+   its own title, past that column and the row's gap */
+.finding-row, .finding-head, .finding-open { --sev: 68px; }
+.finding-row > .sev, .finding-head > .sev { flex: 0 0 var(--sev); }
+.finding-head > .sev { font-weight: 400; color: inherit; }
+.finding-head { padding: 0 0 8px; }
+.finding-meta { display: grid; grid-template-columns: 96px 96px 210px 52px 14px; align-items: center; column-gap: 14px; }
+.finding-meta > .icon { color: var(--ink-3); transition: transform .15s; }
+.finding-row[aria-expanded="true"] .finding-meta > .icon { transform: rotate(180deg); }
+.finding-about { font-size: 13px; line-height: 18px; color: var(--ink-2); }
+.finding-pull { color: var(--ink-2); }
+.finding-open { padding: 6px 0 24px calc(var(--sev) + 14px); }
+.finding-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
+.finding-foot .button { gap: 6px; font-size: 13px; }
+.finding-ways { display: inline-flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+
+@media (max-width: 720px) {
+  .bars > li { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+  .finding-head { display: none; }
+  .finding-meta { grid-template-columns: minmax(0, 1fr) auto auto; row-gap: 2px; width: 100%; }
+  .finding-meta .pull-end { grid-column: 1 / -1; grid-row: 2; }
+  .finding-meta .finding-pull { display: none; }
+  .finding-open { padding-left: 0; }
+  .list-pickers, .list-pickers .search { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .finding-meta > .icon { transition: none; }
+}

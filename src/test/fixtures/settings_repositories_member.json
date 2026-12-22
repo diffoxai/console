@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "list_state": "complete",
+    "add_repository_url": "https://github.com/organizations/beta/settings/installations/22",
+    "items": [
+      {
+        "repository": {
+          "id": 601,
+          "full_name": "beta/site"
+        },
+        "accessible": true,
+        "last_review_at": "2026-12-05T23:16:29Z",
+        "stored": {
+          "mode": null,
+          "product": null,
+          "code_scan": false,
+          "skip_branches": []
+        },
+        "effective": {
+          "reviews_automatically": true,
+          "product": "diffox",
+          "product_source": "account",
+          "code_scan": false
+        },
+        "code_scan_offered": true
+      }
+    ]
+  }
+}

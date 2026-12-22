@@ -1,0 +1,121 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "repository": {
+      "repository_id": 7482342,
+      "full_name": "acme/web"
+    },
+    "rule_check": {
+      "state": "done",
+      "newer_running": false,
+      "last": {
+        "branch": "main",
+        "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "checked_at": "2026-12-09T22:15:36Z"
+      },
+      "read": {
+        "files": 2,
+        "config_files": 1,
+        "lockfiles": [
+          "uv.lock"
+        ],
+        "packages": 3
+      },
+      "sections": {
+        "secret": [],
+        "dependency": [
+          {
+            "problem_id": "780f0a52f1c92696",
+            "kind": "dependency",
+            "severity": "high",
+            "title": {
+              "code": "dependency",
+              "params": {
+                "package": "pyasn1",
+                "version": "0.6.4",
+                "vulnerabilities": 4,
+                "fixed": "0.6.5"
+              }
+            },
+            "place": {
+              "path": "uv.lock",
+              "line": null,
+              "end_line": null
+            },
+            "masked_line": null,
+            "development": false,
+            "remedy": {
+              "code": "dependency",
+              "params": {
+                "package": "pyasn1",
+                "version": "0.6.4",
+                "vulnerabilities": 4,
+                "fixed": "0.6.5"
+              }
+            }
+          }
+        ],
+        "agent": [
+          {
+            "problem_id": "69eb447959e1fd1b",
+            "kind": "agent",
+            "severity": "high",
+            "title": {
+              "code": "agent",
+              "params": {
+                "check": "W1_ai_on_pull_request_target"
+              }
+            },
+            "place": {
+              "path": ".github/workflows/claude.yml",
+              "line": 3,
+              "end_line": null
+            },
+            "masked_line": "pull_request_target:",
+            "development": null,
+            "remedy": {
+              "code": "agent",
+              "params": {
+                "check": "W1_ai_on_pull_request_target"
+              }
+            }
+          },
+          {
+            "problem_id": "81fbc48f14e291e1",
+            "kind": "agent",
+            "severity": "high",
+            "title": {
+              "code": "agent",
+              "params": {
+                "check": "W3_ai_unsafe_agent_flag"
+              }
+            },
+            "place": {
+              "path": ".github/workflows/claude.yml",
+              "line": 11,
+              "end_line": null
+            },
+            "masked_line": "allowed_non_write_users: '*'",
+            "development": null,
+            "remedy": {
+              "code": "agent",
+              "params": {
+                "check": "W3_ai_unsafe_agent_flag"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "code_scan": null
+  }
+}

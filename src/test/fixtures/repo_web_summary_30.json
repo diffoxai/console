@@ -1,0 +1,403 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "repository": {
+      "repository_id": 7482342,
+      "full_name": "acme/web"
+    },
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 150,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "status": {
+      "changes": 134,
+      "releases": 10,
+      "needs_attention": 3
+    },
+    "attention": [
+      {
+        "rule": "agent",
+        "severity": "attention",
+        "at": "2026-12-05T12:49:42Z",
+        "day": "2026-12-05",
+        "files": [
+          "AGENTS.md",
+          "copilot-instructions.md"
+        ],
+        "changes": {
+          "count": 8,
+          "newest": [
+            {
+              "sha": "ae41b3430988512cdb1e12bf2896c02e855e8ef3",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1409,
+              "headline": "docs(repo): sort the time zone field",
+              "at": "2026-12-05T12:49:42Z",
+              "author": "person-1",
+              "kind": "docs"
+            },
+            {
+              "sha": "a2f51c1a96cc5dc7fc82b7cd1ff193b1930ea5f8",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1335,
+              "headline": "fix(api): tidy the unread password rules on slow networks in dark mode",
+              "at": "2026-12-05T06:26:32Z",
+              "author": "person-7",
+              "kind": "fix"
+            },
+            {
+              "sha": "08c1e1465a20db109a0d0090291a669c193dfd81",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1366,
+              "headline": "docs(repo): read the invite link after sign-in after sign-in across tabs",
+              "at": "2026-12-05T05:11:32Z",
+              "author": "person-6",
+              "kind": "docs"
+            }
+          ]
+        },
+        "figures": {
+          "changes": 8
+        },
+        "see": {
+          "timeline": {
+            "rule": "agent",
+            "path": null,
+            "days": 7
+          }
+        }
+      },
+      {
+        "rule": "schema",
+        "severity": "attention",
+        "at": "2026-12-05T06:38:53Z",
+        "day": "2026-12-05",
+        "files": [
+          "0033_fk_fuzelanu_buneban.sql",
+          "0033_legomodi.json",
+          "_journal.json",
+          "schema.ts"
+        ],
+        "changes": {
+          "count": 1,
+          "newest": [
+            {
+              "sha": "31ec5cbf9a01d9ade36e50a305b9cce915c8cdfd",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1338,
+              "headline": "perf(db): count the region list",
+              "at": "2026-12-05T06:38:53Z",
+              "author": "person-7",
+              "kind": "other"
+            }
+          ]
+        },
+        "figures": {
+          "changes": 1
+        },
+        "see": {
+          "timeline": {
+            "rule": "schema",
+            "path": null,
+            "days": 7
+          }
+        }
+      },
+      {
+        "rule": "deploy",
+        "severity": "attention",
+        "at": "2026-12-04T20:17:18Z",
+        "day": "2026-12-04",
+        "files": [
+          "Dockerfile"
+        ],
+        "changes": {
+          "count": 2,
+          "newest": [
+            {
+              "sha": "dbe95f42ba2c36124359c970a08b3382061a23ed",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1355,
+              "headline": "feat(lusuvu-resol): expose the default date picker",
+              "at": "2026-12-04T20:17:18Z",
+              "author": "person-6",
+              "kind": "feat"
+            },
+            {
+              "sha": "b6e705ff5b0b93167ac54914f45235cd9d048cb8",
+              "repository": {
+                "repository_id": 7482342,
+                "full_name": "acme/web"
+              },
+              "pr": 1313,
+              "headline": "feat(agozu,guka,me,zakesopi,itamomeverege): move the weekly tag cloud",
+              "at": "2026-11-30T19:11:26Z",
+              "author": "person-7",
+              "kind": "feat"
+            }
+          ]
+        },
+        "figures": {
+          "changes": 2
+        },
+        "see": {
+          "timeline": {
+            "rule": "deploy",
+            "path": null,
+            "days": 7
+          }
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "sha": "d0a491be72d5c963afe1e0d341d5ac14c161b82e",
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "pr": 1246,
+        "headline": "feat(repo,db): mark the long team page after a restart",
+        "at": "2026-11-20T08:10:19Z",
+        "author": "person-1",
+        "kind": "feat"
+      },
+      {
+        "sha": "d1cb16c3a46f38c843e9b016abbd21f653c5a5db",
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "pr": 1325,
+        "headline": "fix(deps): reword the comment thread after sign-in",
+        "at": "2026-11-27T06:46:00Z",
+        "author": "person-9",
+        "kind": "fix"
+      },
+      {
+        "sha": "0e401106a16d912e44cc0f66dd0d1b890b52c96e",
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "pr": 1344,
+        "headline": "chore(repo): clamp the slug field per workspace",
+        "at": "2026-11-28T06:26:17Z",
+        "author": "person-1",
+        "kind": "other"
+      },
+      {
+        "sha": "e8bc8ecfc783c6253d4f62877aa5282d4051cab3",
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "pr": 1180,
+        "headline": "feat(db,upoton,agozu): hide the billing page",
+        "at": "2026-11-19T19:34:49Z",
+        "author": "person-14",
+        "kind": "feat"
+      }
+    ],
+    "health": {
+      "over": "scope",
+      "fix_share": {
+        "current": {
+          "part": 72,
+          "whole": 134
+        },
+        "previous": {
+          "part": 0,
+          "whole": 0
+        },
+        "weeks": [
+          {
+            "week_start": "2026-09-07",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-09-14",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-09-21",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-09-28",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-10-05",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-10-12",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-10-19",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-10-26",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-02",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-09",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-16",
+            "share": {
+              "part": 28,
+              "whole": 45
+            },
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-23",
+            "share": {
+              "part": 25,
+              "whole": 44
+            },
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-30",
+            "share": {
+              "part": 19,
+              "whole": 45
+            },
+            "thin": 0
+          }
+        ]
+      },
+      "test_share": {
+        "current": {
+          "part": 100,
+          "whole": 111
+        },
+        "previous": {
+          "part": 0,
+          "whole": 0
+        }
+      },
+      "warnings_fixed": null
+    },
+    "risky_files": [
+      {
+        "path": "apps/agozu/sifuzo.config.ts",
+        "changes": 14,
+        "fixes": 8
+      },
+      {
+        "path": "apps/ifo/sifuzo.config.ts",
+        "changes": 13,
+        "fixes": 8
+      },
+      {
+        "path": "apps/guka/sifuzo.config.ts",
+        "changes": 13,
+        "fixes": 7
+      },
+      {
+        "path": "packages/api/src/lubeli/ifo/ravufoso.ts",
+        "changes": 9,
+        "fixes": 6
+      },
+      {
+        "path": "packages/api/src/lubeli/todet.ts",
+        "changes": 8,
+        "fixes": 5
+      },
+      {
+        "path": "pofetaf/rebinin/src/nafinaror-db.verify.ts",
+        "changes": 7,
+        "fixes": 4
+      }
+    ],
+    "deeper": {
+      "records": 150,
+      "accounts": 14,
+      "busiest_login": "person-12",
+      "top_areas": [
+        "tests",
+        "config"
+      ],
+      "busiest_day": {
+        "day": "2026-12-05",
+        "changes": 16
+      }
+    }
+  }
+}

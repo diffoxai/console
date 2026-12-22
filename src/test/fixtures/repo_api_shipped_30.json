@@ -1,0 +1,371 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "repository": {
+      "repository_id": 7277112,
+      "full_name": "acme/api"
+    },
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 101,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "releases": {
+      "items": [
+        {
+          "tag": "v0.10",
+          "sha": "a723f59a5acd5d8c559ed549900cdc508ad6d93a",
+          "pr": null,
+          "at": "2026-12-06T11:01:00Z",
+          "day": "2026-12-06",
+          "whole": true,
+          "records": 10,
+          "changes": 3,
+          "fixes": 0,
+          "newest": [
+            {
+              "sha": "a723f59a5acd5d8c559ed549900cdc508ad6d93a",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1390,
+              "headline": "Hide the remote query builder",
+              "at": "2026-12-06T11:00:00Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "b917f9d22cb64a9c75164f38b7f84253031b9b61",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1391,
+              "headline": "Clamp the archived release notes",
+              "at": "2026-12-05T15:40:09Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "2d35f813d5ebfbf63264bda134cf4e747f5382bd",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1378,
+              "headline": "Group the reply box",
+              "at": "2026-12-05T13:04:05Z",
+              "author": "person-10",
+              "kind": "other"
+            }
+          ]
+        },
+        {
+          "tag": "v0.9",
+          "sha": "61e7103ab50009b9d79e788c3f2c4dff6d7008d4",
+          "pr": null,
+          "at": "2026-12-02T18:47:48Z",
+          "day": "2026-12-02",
+          "whole": true,
+          "records": 9,
+          "changes": 8,
+          "fixes": 0,
+          "newest": [
+            {
+              "sha": "61e7103ab50009b9d79e788c3f2c4dff6d7008d4",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1383,
+              "headline": "Cache the nightly comment thread",
+              "at": "2026-12-02T18:46:48Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "49d70d7aa7060ab98bcd6934608982799d95c15a",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1376,
+              "headline": "Open the private group picker",
+              "at": "2026-12-02T14:05:55Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "4672ce6c27aca27f46fd5ce532ecda239baa3b30",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1375,
+              "headline": "Rename the archived help panel per workspace",
+              "at": "2026-12-02T06:19:44Z",
+              "author": "person-10",
+              "kind": "other"
+            }
+          ]
+        },
+        {
+          "tag": "v0.8",
+          "sha": "deb56698fd7da257f1313919ab12d18dae4e6097",
+          "pr": null,
+          "at": "2026-11-27T17:10:55Z",
+          "day": "2026-11-27",
+          "whole": true,
+          "records": 10,
+          "changes": 5,
+          "fixes": 0,
+          "newest": [
+            {
+              "sha": "9ba3c7f6785ed8d1e9de7b62973a4f638497be70",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1361,
+              "headline": "Write the empty profile card on the first visit",
+              "at": "2026-11-26T09:44:42Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "210b4b8c5cd6495ff0ce2a493bd5107d292ccacd",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1354,
+              "headline": "Send the long reply box",
+              "at": "2026-11-24T09:37:35Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "249435f017649fafc8ebf8852ebcccc614b8e5d8",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1351,
+              "headline": "Wrap the reply box",
+              "at": "2026-11-23T15:53:20Z",
+              "author": "person-10",
+              "kind": "other"
+            }
+          ]
+        },
+        {
+          "tag": "v0.7",
+          "sha": "2ae17145267401a9df574be78958bea36d26d13e",
+          "pr": null,
+          "at": "2026-11-22T20:35:26Z",
+          "day": "2026-11-22",
+          "whole": true,
+          "records": 11,
+          "changes": 6,
+          "fixes": 0,
+          "newest": [
+            {
+              "sha": "84b5f6744ed2d2339204a407da07b2303c524b3b",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1345,
+              "headline": "Clamp the default member list for archived items",
+              "at": "2026-11-19T20:54:24Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "eeba2418cf9f46981d7a9c05806acc6baddd19a5",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1344,
+              "headline": "Link the region list across tabs for new members",
+              "at": "2026-11-19T20:52:09Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "864f1de7ca2314a7243a2f30ea8145d74a8b24b3",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1342,
+              "headline": "Expose the slug field",
+              "at": "2026-11-19T20:38:22Z",
+              "author": "person-10",
+              "kind": "other"
+            }
+          ]
+        },
+        {
+          "tag": "v0.6",
+          "sha": "68f2290391cb0aaf53c3256e0fa8c53760b2c307",
+          "pr": null,
+          "at": "2026-11-18T12:21:29Z",
+          "day": "2026-11-18",
+          "whole": true,
+          "records": 10,
+          "changes": 10,
+          "fixes": 0,
+          "newest": [
+            {
+              "sha": "68f2290391cb0aaf53c3256e0fa8c53760b2c307",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1334,
+              "headline": "Send the share dialog",
+              "at": "2026-11-18T12:20:29Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "a0b7c520ddcdbf6330ea5538085ee5fdaab4a41d",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1327,
+              "headline": "Rename the slug field for archived items",
+              "at": "2026-11-17T06:40:08Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "feb5d0c673d54e5b62fee0820a667630dda2b240",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1324,
+              "headline": "Pin the login screen for every region",
+              "at": "2026-11-16T07:12:32Z",
+              "author": "person-10",
+              "kind": "other"
+            }
+          ]
+        },
+        {
+          "tag": "v0.5",
+          "sha": "8556066fa35862ace27b812d2d545e20520a5eb8",
+          "pr": null,
+          "at": "2026-11-14T10:41:56Z",
+          "day": "2026-11-14",
+          "whole": false,
+          "records": 6,
+          "changes": 6,
+          "fixes": 0,
+          "newest": [
+            {
+              "sha": "8556066fa35862ace27b812d2d545e20520a5eb8",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1315,
+              "headline": "Rename the remote help panel in the mobile layout",
+              "at": "2026-11-14T10:40:56Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "9db849a21189652850a5bc5ab527c230f4ebcd3d",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1317,
+              "headline": "Sort the archived draft list",
+              "at": "2026-11-14T10:20:05Z",
+              "author": "person-10",
+              "kind": "other"
+            },
+            {
+              "sha": "d420922e6cd8f4cda19818d812edf9f595b3a4d8",
+              "repository": {
+                "repository_id": 7277112,
+                "full_name": "acme/api"
+              },
+              "pr": 1297,
+              "headline": "Tidy the legacy post editor",
+              "at": "2026-11-10T10:28:16Z",
+              "author": "person-10",
+              "kind": "other"
+            }
+          ]
+        }
+      ],
+      "total": 6
+    },
+    "waiting": {
+      "records": 1,
+      "changes": 1,
+      "fixes": 0,
+      "newest": [
+        {
+          "sha": "00000000000000000000000000000000000000c1",
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "pr": 193,
+          "headline": "a reviewed change",
+          "at": "2026-12-06T11:30:00Z",
+          "author": "someone",
+          "kind": "feat"
+        }
+      ]
+    }
+  }
+}

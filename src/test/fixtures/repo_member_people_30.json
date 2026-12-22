@@ -1,0 +1,84 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "beta/site"
+    ],
+    "repository": {
+      "repository_id": 7315577,
+      "full_name": "beta/site"
+    },
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": null,
+      "read_since": null,
+      "read": [],
+      "never_read": [
+        {
+          "repository_id": 7315577,
+          "full_name": "beta/site"
+        }
+      ],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 1,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": {
+        "repository_id": 7315577,
+        "full_name": "beta/site"
+      }
+    },
+    "view": "people",
+    "people": {
+      "over": 1,
+      "accounts": [
+        {
+          "login": "someone",
+          "changes": 1,
+          "additions": 3,
+          "deletions": 1,
+          "areas": [
+            "src"
+          ]
+        }
+      ],
+      "daily": {
+        "days": [
+          "2026-12-06"
+        ],
+        "accounts": [
+          {
+            "login": "someone",
+            "rest": false,
+            "by_day": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

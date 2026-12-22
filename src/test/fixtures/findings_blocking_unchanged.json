@@ -1,0 +1,193 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 30,
+    "items": [
+      {
+        "finding_ref": "a-x1:3",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/web/pull/101#discussion_r7101",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 1,
+          "down": null
+        },
+        "review_id": "a-x1",
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 101,
+        "created_at": "2026-12-09T16:01:36Z"
+      },
+      {
+        "finding_ref": "a-x8:11",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/108#discussion_r7109",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": null,
+          "down": null
+        },
+        "review_id": "a-x8",
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 108,
+        "created_at": "2026-12-02T16:01:36Z"
+      },
+      {
+        "finding_ref": "a-x13:15",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/web/pull/113#discussion_r7113",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 1,
+          "down": null
+        },
+        "review_id": "a-x13",
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 113,
+        "created_at": "2026-11-27T16:01:36Z"
+      },
+      {
+        "finding_ref": "a-x17:19",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/web/pull/117#discussion_r7117",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": null,
+          "down": 1
+        },
+        "review_id": "a-x17",
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 117,
+        "created_at": "2026-11-23T16:01:36Z"
+      },
+      {
+        "finding_ref": "a-x20:23",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/120#discussion_r7121",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": null,
+          "down": null
+        },
+        "review_id": "a-x20",
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 120,
+        "created_at": "2026-11-20T16:01:36Z"
+      },
+      {
+        "finding_ref": "a-x25:27",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/web/pull/125#discussion_r7125",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": 1,
+          "down": null
+        },
+        "review_id": "a-x25",
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 125,
+        "created_at": "2026-11-15T16:01:36Z"
+      },
+      {
+        "finding_ref": "a-x29:31",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/payments/refund.py",
+        "line": 8,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/web/pull/129#discussion_r7129",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": null,
+          "down": null
+        },
+        "review_id": "a-x29",
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 129,
+        "created_at": "2026-11-11T16:01:36Z"
+      }
+    ],
+    "page": 1,
+    "page_size": 25,
+    "total": 7,
+    "pages": 1,
+    "counts": {
+      "classes": {
+        "all": 12,
+        "blocking": 7,
+        "minor": 0,
+        "suggestion": 5
+      },
+      "outcomes": {
+        "all": 15,
+        "unchanged": 7,
+        "changed": 6,
+        "open": 2
+      },
+      "categories": [
+        {
+          "category": "security",
+          "count": 7
+        }
+      ]
+    },
+    "repositories": [
+      "acme/api",
+      "acme/vault",
+      "acme/web"
+    ]
+  }
+}

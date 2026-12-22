@@ -1,0 +1,37 @@
+/* The console's palette and measures, as the design draws them.
+
+   LIGHT is the default. DARK is one rule: the stage stays as it is, and the rest of the page is painted by the
+   stage's own code. Paper becomes graphite without a tint; what is green on paper (a control that is on, the one
+   primary action, a finding that was fixed) becomes the stage's cream; sage and orange keep their meaning; the
+   surface diffox speaks on becomes a warm dark one; the menu's shadow goes, and a surface is told apart by its step
+   and a hairline, as a card is in both themes.
+
+   THREE CORNERS, AND NO MORE: a row (8), a card (16) and the stage (20). A card is drawn by a hairline alone. `data-theme="dark"` is stamped on <html> before first paint (public/theme.js) from the person's choice. */
+:root {
+  --page: #FAFAF9; --surface: #FFFFFF; --rail: #F3F3F1; --inset: #FFFFFF; --raised: #FFFFFF; --seg-on: #FFFFFF;
+  --hover: rgba(23, 23, 23, .05); --selected: rgba(23, 23, 23, .07); --tile: rgba(23, 23, 23, .07);
+  --border: rgba(23, 23, 23, .08); --border-strong: rgba(23, 23, 23, .14); --rule: #E8E8E6;
+  --ink: #171717; --ink-2: #525252; --ink-3: #646464;
+  --stage: #035135; --stage-ink: #F4EBD9; --stage-muted: rgba(244, 235, 217, .78);
+  --accent: #035135; --accent-hover: #02412A; --accent-ink: #F4EBD9; --accent-text: #035135;
+  --fixed: #035135; --same: #7C9E87; --look: #EC6C2A; --warn: #8F8F8C; --info: #326DB0;
+  --look-wash: rgba(236, 108, 42, .13);
+  --says: #FBF3E4; --notice: #FBEDE3;
+  --r-row: 8px; --r-card: 16px; --r-stage: 20px;
+  --shadow-menu: 0 8px 24px rgba(23, 23, 23, .08), 0 24px 48px -16px rgba(23, 23, 23, .18);
+  --sans: "Geist Variable", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --side-w: 248px;
+}
+:root[data-theme="dark"] {
+  --page: #111111; --surface: #1A1A1A; --rail: #0C0C0C; --inset: #141414; --raised: #242424; --seg-on: #3A3A3A;
+  --hover: rgba(255, 255, 255, .065); --selected: rgba(255, 255, 255, .09); --tile: rgba(255, 255, 255, .09);
+  --border: rgba(255, 255, 255, .1); --border-strong: rgba(255, 255, 255, .18); --rule: #2A2A2A;
+  /* --ink-3 reads at 4.5:1 or more on the lightest surface it is set on, a chosen tab (#2F2F2F); #8E8E8A read 4.1 there */
+  --ink: #EDEDEA; --ink-2: #B4B4B0; --ink-3: #989894;
+  --accent: #F4EBD9; --accent-hover: #E6DCC8; --accent-ink: #035135; --accent-text: #F4EBD9;
+  --fixed: #F4EBD9; --info: #6FA3DB; --look-wash: rgba(236, 108, 42, .22);
+  --says: #24211B; --notice: #2B1C12;
+  /* a shadow that casts nothing, and still sits in a list of shadows */
+  --shadow-menu: 0 0 0 0 transparent;
+}

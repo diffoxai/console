@@ -1,0 +1,40 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "unreadable"
+    },
+    "state": "unreadable",
+    "window": {
+      "days": 30
+    },
+    "ever_reviewed": false,
+    "first_day": {
+      "repositories": null,
+      "installed_at": "2026-12-08T00:27:55Z",
+      "first_review": "waiting",
+      "waits_for": "pull_request",
+      "security": null,
+      "automatic": null,
+      "steps": [
+        {
+          "code": "add_key",
+          "state": "next"
+        },
+        {
+          "code": "open_pull_request",
+          "state": "waiting"
+        }
+      ]
+    },
+    "notes": null,
+    "ask": null,
+    "backfill": null
+  }
+}

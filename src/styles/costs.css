@@ -1,0 +1,56 @@
+/* The cost screen: a stage of dollars a day on a real scale, the tables of where the money went, and the person's card. */
+/* a sum of dollars is wider than a count, so it is set smaller than the other stages' figures and never broken */
+.cost-figure { font-size: 72px; line-height: 76px; }
+.cost-sum { white-space: nowrap; }
+.cost-figure small { font-size: .5em; }
+.cost-figure .cost-least { display: block; font-size: 15px; line-height: 22px; font-weight: 400; letter-spacing: 0; color: var(--stage-muted); }
+
+/* the chart: lines at each step of the scale, with their dollars at the left, and a bar a column */
+.cost-chart { --bar: max(3px, min(14px, calc(100cqw / var(--n) - 4px))); }
+.cost-up { position: relative; margin-left: 44px; }
+.cost-chart .chart-axis, .cost-chart .chart-down, .cost-chart .chart-dates { margin-left: 44px; }
+.cost-line { position: absolute; left: 0; right: 0; height: 0; border-top: 1px dashed rgba(244, 235, 217, .16); }
+.cost-line span { position: absolute; right: calc(100% + 8px); top: -9px; font-size: 12px; line-height: 18px; color: var(--stage-muted); white-space: nowrap; }
+.cost-col { position: absolute; top: 0; bottom: 0; width: var(--bar); transform: translateX(-50%); }
+.cost-bar { position: absolute; left: 0; right: 0; border-radius: 3px; }
+/* four kinds told apart by more than their colour: a full bar, a lighter one, an outline, and a faint one; the key names each */
+.cost-bar.reviews, .cost-mark.reviews { background: var(--stage-ink); }
+.cost-bar.questions, .cost-mark.questions { background: rgba(244, 235, 217, .5); }
+.cost-bar.scans, .cost-mark.scans { box-sizing: border-box; border: 1.5px solid rgba(244, 235, 217, .7); background: none; }
+.cost-bar.summaries, .cost-mark.summaries { background: rgba(244, 235, 217, .24); }
+
+/* the tables */
+.cost-table { min-width: 760px; }
+.cost-table th:first-child { width: 28%; }
+.cost-table.people th:first-child { width: 30%; }
+.cost-table .cost-other { display: block; line-height: 22px; font-weight: 500; }
+.cost-work { font-size: 13px; line-height: 18px; color: var(--ink-2); }
+.cost-share { display: flex; align-items: center; gap: 10px; }
+.cost-track { flex: 1 1 auto; min-width: 48px; height: 6px; border-radius: 3px; background: var(--tile); overflow: hidden; }
+.cost-track i { display: block; height: 100%; border-radius: 3px; background: var(--ink); }
+.cost-share > .quiet-3 { flex: none; width: 40px; text-align: right; font-size: 13px; }
+.cost-amount { font-size: 15px; line-height: 22px; font-weight: 500; white-space: nowrap; }
+.cost-meta { display: flex; align-items: center; gap: 16px; }
+.cost-product { display: flex; flex-direction: column; gap: 8px; padding: 14px 0; }
+.cost-product-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.cost-note { margin: 24px 4px 8px; text-wrap: pretty; }
+
+/* one person's cost, on their page */
+.cost-person-sum { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 12px; }
+.cost-person-figure { font-size: 28px; line-height: 34px; font-weight: 600; letter-spacing: -.02em; }
+.cost-person-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: 16px; min-height: 44px; }
+
+@media (max-width: 720px) {
+  .cost-up, .cost-chart .chart-axis, .cost-chart .chart-down, .cost-chart .chart-dates { margin-left: 36px; }
+  .cost-chart .chart-dates span:not(.first):not(.last) { display: none; }
+  .cost-person-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .cost-person-row > .quiet-3 { grid-column: 1; grid-row: 2; }
+}
+
+/* A narrow screen: the label, the sum and its lines one under the other; a sum of dollars and its sentences are too wide
+   to stand beside each other as a count and its line do on the other stages. */
+@media (max-width: 720px) {
+  .stage-lead.cost-lead { display: block; }
+  .cost-lead .cost-figure { font-size: 56px; line-height: 60px; }
+  .cost-lead .stage-lines { margin-top: 10px; }
+}

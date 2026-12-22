@@ -1,0 +1,68 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "items": [
+      {
+        "conversation_id": 8,
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "first_question": "Why did deploy 5 fail?",
+        "last_asked_at": "2026-12-10T00:47:14Z",
+        "questions": 1,
+        "state": "failed"
+      },
+      {
+        "conversation_id": 7,
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "first_question": "Why did deploy 4 fail?",
+        "last_asked_at": "2026-12-10T00:46:14Z",
+        "questions": 1,
+        "state": "failed"
+      },
+      {
+        "conversation_id": 6,
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "first_question": "Why did deploy 3 fail?",
+        "last_asked_at": "2026-12-10T00:45:14Z",
+        "questions": 1,
+        "state": "failed"
+      }
+    ],
+    "limited": true,
+    "ask": {
+      "repositories": [
+        {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        }
+      ],
+      "scan_hint": false,
+      "suggestions": [
+        "what_it_does",
+        "newcomer"
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+/* The repositories screen: a row of days a repository on the stage, the table of them, and what kind of work each held. */
+.heat-rows { margin: 0; --label: 148px; }
+.heat-row { display: grid; grid-template-columns: var(--label) repeat(var(--n), minmax(0, 1fr)); column-gap: 3px; align-items: center; height: 24px; }
+.heat-name { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; min-width: 0; padding-right: 16px; font-size: 13px; line-height: 18px; white-space: nowrap; }
+.heat-name .mono { overflow: hidden; text-overflow: ellipsis; }
+.heat-name > span:last-child { color: var(--stage-muted); }
+.heat { display: block; height: 17px; border-radius: 4px; }
+.heat.h0 { background: rgba(244, 235, 217, .08); }
+.heat.h1 { background: rgba(244, 235, 217, .26); }
+.heat.h2 { background: rgba(244, 235, 217, .48); }
+.heat.h3 { background: rgba(244, 235, 217, .74); }
+.heat.h4 { background: var(--stage-ink); }
+.heat.off { background: none; }
+.heat-row.dates { height: auto; }
+.heat-dates { grid-column: 2 / -1; }
+.heat-key { display: inline-flex; align-items: center; gap: 4px; }
+.heat-key .heat { width: 11px; height: 11px; border-radius: 3px; }
+.stage-empty, .stage-more { margin: 0; font-size: 13px; line-height: 18px; color: var(--stage-muted); }
+.stage-empty { font-size: 15px; line-height: 22px; color: var(--stage-ink); }
+
+.repo-table { width: 100%; min-width: 860px; border-collapse: collapse; }
+.repo-table th, .repo-table td { padding: 10px 16px 10px 0; text-align: left; vertical-align: middle; font-weight: 400; }
+.repo-table thead th { padding: 0 16px 8px 0; font-size: 13px; line-height: 18px; color: var(--ink-3); }
+.repo-table tbody tr { border-top: 1px solid var(--rule); }
+.repo-table tbody th, .repo-table tbody td { height: 60px; }
+.repo-table th:first-child { width: 34%; }
+.repo-name { display: block; line-height: 22px; font-weight: 500; }
+.repo-name .mono { font-size: 14px; }
+.repo-name:hover { text-decoration: underline; }
+.repo-big { display: block; font-size: 15px; line-height: 22px; font-weight: 500; }
+.repo-small { display: block; }
+.repo-table tfoot tr { border-top: 1px solid var(--rule); }
+.repo-table tfoot th, .repo-table tfoot td { height: 52px; font-size: 13px; line-height: 18px; color: var(--ink-2); }
+.repo-quiet { margin: 12px 0 0; text-wrap: pretty; }
+.repo-quiet:last-child { margin-bottom: 12px; }
+
+.kinds > li { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 16px; min-height: 40px; }
+.kinds > li, .kinds > li + li, .kinds > li:first-child { border-top: 0; }
+.kinds-name { flex: 0 0 132px; min-width: 0; }
+.kinds-track { flex: 1 1 150px; min-width: 0; }
+.kinds-bar { display: flex; gap: 2px; height: 10px; min-width: 10px; }
+.kinds-bar i { min-width: 3px; border-radius: 3px; }
+.kinds-count { flex: 0 0 auto; min-width: 212px; text-align: right; white-space: nowrap; }
+.kinds-key { display: inline-flex; flex-wrap: wrap; gap: 4px 14px; }
+.kinds-key span { display: inline-flex; align-items: center; gap: 6px; }
+.kinds-sum { margin: 12px 0 12px; text-wrap: pretty; }
+/* three steps of ink, the darkest always the fixes; in the dark theme the ink is light, and the steps follow it */
+.kind-fix { background: color-mix(in srgb, var(--ink) 82%, transparent); }
+.kind-feat { background: color-mix(in srgb, var(--ink) 45%, transparent); }
+.kind-rest { background: color-mix(in srgb, var(--ink) 18%, transparent); }
+
+.kinds-name .mono { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* A narrow screen: a name loses its owner, which every repository of the account shares; the squares draw closer; and
+   only the first day and today are written under them. */
+@media (max-width: 720px) {
+  .heat-rows { --label: 104px; }
+  .heat-row { column-gap: 2px; }
+  .repo-owner { display: none; }
+  .heat-dates .chart-dates span:not(.first):not(.last) { display: none; }
+  .kinds-count { min-width: 0; text-align: left; }
+}

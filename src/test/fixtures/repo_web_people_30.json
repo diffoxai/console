@@ -1,0 +1,497 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "repository": {
+      "repository_id": 7482342,
+      "full_name": "acme/web"
+    },
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 150,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "view": "people",
+    "people": {
+      "over": 134,
+      "accounts": [
+        {
+          "login": "person-12",
+          "changes": 33,
+          "additions": 13694,
+          "deletions": 968,
+          "areas": [
+            "tests",
+            "api",
+            "agozu"
+          ]
+        },
+        {
+          "login": "person-1",
+          "changes": 32,
+          "additions": 13381,
+          "deletions": 2741,
+          "areas": [
+            "config",
+            "tests",
+            "docs"
+          ]
+        },
+        {
+          "login": "person-11",
+          "changes": 19,
+          "additions": 12243,
+          "deletions": 1077,
+          "areas": [
+            "tests",
+            "guka",
+            "config"
+          ]
+        },
+        {
+          "login": "person-7",
+          "changes": 15,
+          "additions": 12743,
+          "deletions": 766,
+          "areas": [
+            "tests",
+            "docs",
+            "api"
+          ]
+        },
+        {
+          "login": "person-9",
+          "changes": 10,
+          "additions": 8277,
+          "deletions": 839,
+          "areas": [
+            "tests",
+            "api",
+            "config"
+          ]
+        },
+        {
+          "login": "person-2",
+          "changes": 7,
+          "additions": 2944,
+          "deletions": 175,
+          "areas": [
+            "tests",
+            "mifagavi",
+            "agozu"
+          ]
+        },
+        {
+          "login": "person-14",
+          "changes": 6,
+          "additions": 12547,
+          "deletions": 204,
+          "areas": [
+            "docs",
+            "tests",
+            "db"
+          ]
+        },
+        {
+          "login": "person-3",
+          "changes": 3,
+          "additions": 531,
+          "deletions": 303,
+          "areas": [
+            "tests",
+            "config",
+            "docs"
+          ]
+        },
+        {
+          "login": "person-6",
+          "changes": 3,
+          "additions": 9566,
+          "deletions": 129,
+          "areas": [
+            "docs",
+            "/",
+            "config"
+          ]
+        },
+        {
+          "login": "person-4",
+          "changes": 2,
+          "additions": 460,
+          "deletions": 16,
+          "areas": [
+            "agozu",
+            "tests"
+          ]
+        },
+        {
+          "login": "person-5",
+          "changes": 1,
+          "additions": 322,
+          "deletions": 68,
+          "areas": [
+            "ifo",
+            "tests"
+          ]
+        },
+        {
+          "login": "person-8",
+          "changes": 1,
+          "additions": 1140,
+          "deletions": 100,
+          "areas": [
+            "api",
+            "ifo",
+            "tests"
+          ]
+        },
+        {
+          "login": "person-13",
+          "changes": 1,
+          "additions": 24,
+          "deletions": 3,
+          "areas": [
+            "agozu",
+            "tests"
+          ]
+        },
+        {
+          "login": "person-15",
+          "changes": 1,
+          "additions": 1636,
+          "deletions": 107,
+          "areas": [
+            "mifagavi",
+            "tests"
+          ]
+        }
+      ],
+      "daily": {
+        "days": [
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-14",
+          "2026-11-15",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-21",
+          "2026-11-22",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-28",
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06"
+        ],
+        "accounts": [
+          {
+            "login": "person-12",
+            "rest": false,
+            "by_day": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              5,
+              5,
+              3,
+              2,
+              1,
+              1,
+              2,
+              3,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "login": "person-1",
+            "rest": false,
+            "by_day": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              2,
+              2,
+              2,
+              1,
+              0,
+              4,
+              3,
+              0,
+              2,
+              3,
+              2,
+              3,
+              1,
+              1,
+              1,
+              0,
+              4,
+              0
+            ]
+          },
+          {
+            "login": "person-11",
+            "rest": false,
+            "by_day": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              1,
+              1,
+              0,
+              0,
+              1,
+              3,
+              3,
+              0,
+              1,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "login": "person-7",
+            "rest": false,
+            "by_day": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              8,
+              0
+            ]
+          },
+          {
+            "login": "person-9",
+            "rest": false,
+            "by_day": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "login": "person-2",
+            "rest": false,
+            "by_day": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "login": null,
+            "rest": true,
+            "by_day": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              0,
+              1,
+              1,
+              0,
+              3,
+              2,
+              2,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

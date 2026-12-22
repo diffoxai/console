@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "items": [
+      {
+        "conversation_id": 9,
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "first_question": "What does INVITE_ONLY do?",
+        "last_asked_at": "2026-12-10T01:03:14Z",
+        "questions": 2,
+        "state": "pending"
+      }
+    ],
+    "limited": false,
+    "ask": null
+  }
+}

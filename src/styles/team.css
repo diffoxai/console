@@ -1,0 +1,23 @@
+/* The team screen and a person's own page: everybody by name, what kind of work, where; and the hours of the week. */
+.heat-name .person-name { overflow: hidden; text-overflow: ellipsis; }
+.team-person { display: inline-flex; align-items: center; gap: 12px; min-width: 0; font-size: 15px; line-height: 22px; font-weight: 500; color: inherit; }
+a.team-person:hover .person-name { text-decoration: underline; }
+.team-table th:first-child { width: 28%; }
+.team-table .share-line { margin-top: 8px; max-width: 120px; }
+.team-table .kinds-bar { height: 8px; }
+.team-table .repo-small { margin-top: 6px; }
+a.team-person > .icon { color: var(--ink-3); }
+.team-areas { color: var(--ink-2); line-height: 18px; }
+.hours-said { margin: -6px 0 16px; text-wrap: pretty; }
+.hours-grid { border-collapse: separate; border-spacing: 3px; margin: 0 0 16px -3px; }
+.hours-grid th { padding: 0; font-size: 12px; line-height: 16px; font-weight: 400; color: var(--ink-3); text-align: left; }
+.hours-grid tbody th { padding-right: 10px; white-space: nowrap; }
+.hours-grid td { padding: 0; }
+.hour { display: block; width: 22px; height: 22px; border-radius: 5px; }
+.hour.h0 { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+.hour.h1 { background: color-mix(in srgb, var(--ink) 16%, transparent); }
+.hour.h2 { background: color-mix(in srgb, var(--ink) 34%, transparent); }
+.hour.h3 { background: color-mix(in srgb, var(--ink) 58%, transparent); }
+.hour.h4 { background: var(--ink); }
+.person-said > li.shipped-line { padding: 12px 0; }
+.person-rule { margin: 20px 0 0; text-wrap: pretty; }

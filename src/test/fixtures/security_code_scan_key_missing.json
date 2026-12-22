@@ -1,0 +1,15 @@
+{
+  "status": 409,
+  "headers": {
+    "content-type": "application/problem+json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "type": "about:blank",
+    "title": "Conflict",
+    "status": 409,
+    "code": "key_missing",
+    "request_id": "0000000000000000",
+    "detail": "the account stores no Anthropic key of its own; a code scan runs on it"
+  }
+}

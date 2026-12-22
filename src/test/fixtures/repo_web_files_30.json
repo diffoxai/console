@@ -1,0 +1,159 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "repository": {
+      "repository_id": 7482342,
+      "full_name": "acme/web"
+    },
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 150,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "view": "files",
+    "files": {
+      "over": 134,
+      "items": [
+        {
+          "path": "apps/agozu/sifuzo.config.ts",
+          "changes": 14,
+          "fixes": 8
+        },
+        {
+          "path": "apps/ifo/sifuzo.config.ts",
+          "changes": 13,
+          "fixes": 8
+        },
+        {
+          "path": "apps/guka/sifuzo.config.ts",
+          "changes": 13,
+          "fixes": 7
+        },
+        {
+          "path": "packages/api/src/lubeli/ifo/ravufoso.ts",
+          "changes": 9,
+          "fixes": 6
+        },
+        {
+          "path": "packages/api/src/lubeli/todet.ts",
+          "changes": 8,
+          "fixes": 5
+        },
+        {
+          "path": "pofetaf/rebinin/src/nafinaror-db.verify.ts",
+          "changes": 7,
+          "fixes": 4
+        },
+        {
+          "path": "apps/agozu/__tests__/app/_pifukekuma/tazed/agozu-org-rive-tazed.test.tsx",
+          "changes": 6,
+          "fixes": 4
+        },
+        {
+          "path": "apps/guka/__tests__/lib/oveba-ego.test.ts",
+          "changes": 6,
+          "fixes": 4
+        },
+        {
+          "path": "apps/guka/src/lib/uzuniz-guka.ts",
+          "changes": 5,
+          "fixes": 4
+        },
+        {
+          "path": "apps/agozu/src/app/_pifukekuma/tazed/agozu-org-rive-tazed.tsx",
+          "changes": 6,
+          "fixes": 3
+        },
+        {
+          "path": "packages/api/src/lubeli/todet.test.ts",
+          "changes": 6,
+          "fixes": 3
+        },
+        {
+          "path": "apps/ifo/src/app/api/kbus/[[...erip]]/uvubu.ts",
+          "changes": 5,
+          "fixes": 3
+        },
+        {
+          "path": "packages/api/src/upoton.ts",
+          "changes": 5,
+          "fixes": 3
+        },
+        {
+          "path": "rebinin/sali.sh",
+          "changes": 7,
+          "fixes": 2
+        },
+        {
+          "path": "apps/guka/__tests__/lib/uzuniz-guka.test.ts",
+          "changes": 4,
+          "fixes": 3
+        },
+        {
+          "path": "apps/guka/src/lib/oveba-ego.ts",
+          "changes": 4,
+          "fixes": 3
+        },
+        {
+          "path": "apps/ifo/__tests__/app/api/kbus-ituzi.test.ts",
+          "changes": 4,
+          "fixes": 3
+        },
+        {
+          "path": "apps/ifo/src/app/_pifukekuma/esafuza/esafuza-arekoku-romivev.tsx",
+          "changes": 4,
+          "fixes": 3
+        },
+        {
+          "path": "apps/me/sifuzo.config.ts",
+          "changes": 6,
+          "fixes": 2
+        },
+        {
+          "path": "packages/api/src/lubeli/api-oto.ts",
+          "changes": 4,
+          "fixes": 3
+        }
+      ]
+    }
+  }
+}

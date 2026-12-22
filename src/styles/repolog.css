@@ -1,0 +1,27 @@
+/* The repository log: a square a change on the stage, and the changes day by day under it. */
+.mark.plain { background: var(--ink-3); opacity: .5; }
+.list-chips { margin: -4px 0 12px; }
+.chip-off { display: inline-flex; align-items: center; gap: 8px; height: 28px; padding: 0 10px; border-radius: 8px; background: var(--selected); font-size: 13px; color: var(--ink); }
+.chip-off:hover { background: var(--hover); }
+.log-day + .log-day { margin-top: 8px; }
+.log-day:first-of-type { margin-top: 0; }
+.log-day-head { display: flex; align-items: baseline; gap: 12px; padding: 16px 0 8px; }
+.log-day-head h3 { margin: 0; font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: -.01em; }
+/* A change is one line: what it is, and beside it five columns that line up down the page under one head. A change
+   that tripped no rule keeps the mark's room and draws none. */
+.change-row { display: grid; grid-template-columns: 11px minmax(0, 1fr) auto 14px; align-items: center; column-gap: 14px; min-height: 44px; padding: 6px 12px; }
+.change-row > .mark.plain { visibility: hidden; }
+.change-row > .icon { color: var(--ink-3); }
+.change-cols { display: grid; grid-template-columns: 84px 132px 96px 64px 72px; column-gap: 16px; align-items: center; font-size: 13px; line-height: 18px; color: var(--ink-2); }
+.change-who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.change-size, .change-files { text-align: right; white-space: nowrap; }
+.change-kind { white-space: nowrap; }
+.change-head { min-height: 0; padding: 0 12px 8px; margin: 0 -12px; }
+.change-head .change-cols { color: inherit; }
+.change-rules { color: var(--ink); }
+.change-row .row-sub { white-space: normal; text-wrap: pretty; }
+
+@media (max-width: 720px) {
+  .change-row { grid-template-columns: 11px minmax(0, 1fr) 14px; row-gap: 2px; }
+  .change-cols { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 0 12px; }
+}

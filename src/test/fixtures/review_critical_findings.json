@@ -1,0 +1,26 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "items": [
+      {
+        "finding_ref": "a-api:5",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/pay.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/11#discussion_r7001",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": null,
+          "down": null
+        }
+      }
+    ]
+  }
+}

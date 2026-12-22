@@ -1,0 +1,67 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 30,
+    "items": [
+      {
+        "finding_ref": "a-api-first:3",
+        "severity": "blocking",
+        "category": "security",
+        "file": "src/pay.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/api/pull/11#discussion_r7001",
+        "outcome": "unchanged",
+        "reactions": {
+          "up": null,
+          "down": null
+        },
+        "review_id": "a-api-first",
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 11,
+        "created_at": "2026-12-07T20:01:52Z"
+      }
+    ],
+    "page": 1,
+    "page_size": 10,
+    "total": 1,
+    "pages": 1,
+    "counts": {
+      "classes": {
+        "all": 1,
+        "blocking": 1,
+        "minor": 0,
+        "suggestion": 0
+      },
+      "outcomes": {
+        "all": 1,
+        "unchanged": 1,
+        "changed": 0,
+        "open": 0
+      },
+      "categories": [
+        {
+          "category": "security",
+          "count": 1
+        }
+      ]
+    },
+    "repositories": [
+      "acme/api",
+      "acme/vault",
+      "acme/web"
+    ]
+  }
+}

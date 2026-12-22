@@ -1,0 +1,20 @@
+{
+  "status": 400,
+  "headers": {
+    "content-type": "application/problem+json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "type": "about:blank",
+    "title": "Bad Request",
+    "status": 400,
+    "code": "validation_failed",
+    "request_id": "0000000000000000",
+    "fields": [
+      {
+        "name": "skip_branches",
+        "code": "not_branches"
+      }
+    ]
+  }
+}

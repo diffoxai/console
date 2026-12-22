@@ -1,0 +1,860 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 90,
+    "pull_requests_reviewed": {
+      "current": 33,
+      "previous": null
+    },
+    "findings_on_prs": {
+      "current": 30,
+      "previous": null
+    },
+    "by_class": {
+      "blocking": 15,
+      "minor": 8,
+      "suggestion": 7
+    },
+    "critical_merged_unchanged": 7,
+    "fixed_before_merge": {
+      "numerator": 13,
+      "denominator": 25
+    },
+    "fixed_before_merge_previous": null,
+    "time_to_fix": {
+      "measured": 13,
+      "median_s": 14400.0,
+      "p90_s": 28800.0
+    },
+    "by_repository": [
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "caught": 20,
+        "fixed_before_merge": {
+          "numerator": 8,
+          "denominator": 16
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "caught": 10,
+        "fixed_before_merge": {
+          "numerator": 5,
+          "denominator": 9
+        }
+      }
+    ],
+    "by_day": [
+      {
+        "day": "2026-09-10",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-11",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-12",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-13",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-14",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-15",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-16",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-17",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-18",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-19",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-20",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-21",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-22",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-23",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-24",
+        "caught": null,
+        "changed": null,
+        "unchanged": null,
+        "unchanged_blocking": null,
+        "open": null
+      },
+      {
+        "day": "2026-09-25",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-09-26",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-09-27",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-09-28",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-09-29",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-09-30",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-01",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-02",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-03",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-04",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-05",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-06",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-07",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-08",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-09",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-10",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-11",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-12",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-13",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-14",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-15",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-16",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-17",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-18",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-19",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-20",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-21",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-22",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-23",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-24",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-25",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-26",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-27",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-28",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-29",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-30",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-10-31",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-01",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-02",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-03",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-04",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-05",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-06",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-07",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-08",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-09",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-10",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-11",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      },
+      {
+        "day": "2026-11-12",
+        "caught": 1,
+        "changed": 1,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-13",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-14",
+        "caught": 1,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 1
+      },
+      {
+        "day": "2026-11-15",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      },
+      {
+        "day": "2026-11-16",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-17",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-18",
+        "caught": 1,
+        "changed": 1,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-19",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-20",
+        "caught": 1,
+        "changed": 0,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      },
+      {
+        "day": "2026-11-21",
+        "caught": 2,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 2
+      },
+      {
+        "day": "2026-11-22",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-23",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      },
+      {
+        "day": "2026-11-24",
+        "caught": 1,
+        "changed": 1,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-25",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-26",
+        "caught": 1,
+        "changed": 0,
+        "unchanged": 1,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-27",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      },
+      {
+        "day": "2026-11-28",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-29",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-11-30",
+        "caught": 1,
+        "changed": 1,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-01",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-02",
+        "caught": 1,
+        "changed": 0,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      },
+      {
+        "day": "2026-12-03",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-04",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-05",
+        "caught": 2,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 2
+      },
+      {
+        "day": "2026-12-06",
+        "caught": 1,
+        "changed": 1,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-07",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-08",
+        "caught": 1,
+        "changed": 0,
+        "unchanged": 1,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-09",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      }
+    ],
+    "trend": [
+      {
+        "week_start": "2026-09-14",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-09-21",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-09-28",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-10-05",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-10-12",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-10-19",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-10-26",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-02",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-09",
+        "caught": 6,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-16",
+        "caught": 6,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-23",
+        "caught": 8,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-30",
+        "caught": 7,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-12-07",
+        "caught": 3,
+        "fixed_before_merge": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+/* The reviews screen: a square a pull request on the stage, and the list under its tabs and its search. */
+.page-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.select {
+  height: 36px; max-width: 220px; padding: 0 30px 0 12px; border: 0; border-radius: 10px; appearance: none;
+  background: var(--surface) no-repeat right 10px center / 12px
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238F8F8C' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E");
+  box-shadow: 0 0 0 1px var(--border-strong); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer;
+}
+
+/* How a pull request is drawn: on the stage in cream, on paper in ink. Hollow is nothing found, dashed is not over yet. */
+.mark.unchanged, .chart .unchanged { background: var(--same); }
+.mark.clean, .chart .clean { box-sizing: border-box; border: 1.5px solid var(--ink-2); background: none; }
+.mark.other, .chart .other { background: var(--ink-3); opacity: .45; }
+.stage .mark.clean, .stage .chart .clean { border-color: rgba(244, 235, 217, .7); }
+.stage .mark.open, .stage .chart .open { box-sizing: border-box; border: 1.5px dashed rgba(244, 235, 217, .7); background: none; }
+.stage .mark.other, .stage .chart .other { background: var(--stage-ink); opacity: .28; }
+.chart-down.ticks { height: 10px; }
+
+.list-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 16px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+.tab { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 9px; font-size: 14px; color: var(--ink-2); }
+.tab:hover { background: var(--hover); }
+.tab[aria-current] { background: var(--selected); color: var(--ink); font-weight: 500; }
+.tab > span { font-size: 13px; font-weight: 400; color: var(--ink-3); }
+@media (pointer: coarse), (max-width: 720px) {
+  .tab, .search input { min-height: 44px; }
+}
+.search label { position: relative; display: block; }
+.search .icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--ink-3); pointer-events: none; }
+.field {
+  width: 240px; max-width: 100%; height: 36px; padding: 0 12px 0 36px; border: 0; border-radius: 10px;
+  background: var(--surface); box-shadow: 0 0 0 1px var(--border-strong); color: var(--ink); font: inherit; font-size: 13px;
+}
+
+/* A pull request's row: the title takes the room there is, and what was found, how it ended and when sit beside it in
+   columns that line up down the list. Where the card is too narrow for both, they drop under the title. */
+.pull-row, .pull-head { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.pull-row > .grow, .pull-head > .grow { flex: 1 1 280px; }
+.pull-head { padding: 0 0 8px; }
+.pull-meta { display: grid; grid-template-columns: 180px 210px 64px 14px; align-items: center; column-gap: 16px; }
+.pull-meta > .icon { color: var(--ink-3); }
+.pull-end { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; line-height: 18px; color: var(--ink-2); }
+.pull-note { font-size: 13px; }
+.mono + .pull-note { margin-left: 10px; }
+.row-sub .mono { color: var(--ink-3); }
+.pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 0 12px; border-top: 1px solid var(--rule); }
+.pager-links { display: flex; gap: 8px; }
+.button.off { color: var(--ink-3); cursor: default; }
+.button.off:hover { background: none; }
+
+@media (max-width: 720px) {
+  .pull-head { display: none; }
+  .pull-meta { grid-template-columns: minmax(0, 1fr) auto; row-gap: 2px; width: 100%; }
+  .pull-meta .pull-end { grid-column: 1 / -1; grid-row: 2; }
+  .pull-meta > .icon { display: none; }
+  .field { width: 100%; }
+  .search { flex: 1 1 100%; }
+}
+
+/* what a reader takes away from a screen: the button in the screen's tools, and beside it what came of the press */
+.button.export { height: 36px; font-weight: 400; }
+.export-said { order: -1; margin-right: auto; }

@@ -1,0 +1,45 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "problem_id": "aff014b5bdc1ddea",
+    "kind": "agent",
+    "severity": "high",
+    "title": {
+      "code": "agent",
+      "params": {
+        "check": "W1_ai_on_pull_request_target"
+      }
+    },
+    "place": {
+      "path": ".github/workflows/claude.yml",
+      "line": 3,
+      "end_line": null
+    },
+    "repository": {
+      "repository_id": 7277112,
+      "full_name": "acme/api"
+    },
+    "seen_at": "2026-12-09T22:15:36Z",
+    "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "blob_url": "https://github.com/acme/api/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/.github/workflows/claude.yml#L3",
+    "rule": {
+      "masked_line": "pull_request_target:",
+      "development": null,
+      "remedy": {
+        "code": "agent",
+        "params": {
+          "check": "W1_ai_on_pull_request_target"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "figures": {
+      "secret": {
+        "state": "done",
+        "open": 1,
+        "repositories_with_open": [
+          "acme/api"
+        ],
+        "checked": 2
+      },
+      "dependency": {
+        "state": "done",
+        "open": 2,
+        "repositories_with_open": [
+          "acme/api",
+          "acme/web"
+        ],
+        "checked": 2
+      },
+      "agent": {
+        "state": "done",
+        "open": 4,
+        "repositories_with_open": [
+          "acme/api",
+          "acme/web"
+        ],
+        "checked": 2
+      },
+      "code": {
+        "state": "done",
+        "open": 2,
+        "repositories_with_open": [
+          "acme/api"
+        ],
+        "checked": 1,
+        "last": {
+          "full_name": "acme/api",
+          "at": "2026-12-09T22:15:36Z"
+        }
+      }
+    },
+    "tabs": {
+      "all": 9,
+      "code": 2,
+      "secret": 1,
+      "dependency": 2,
+      "agent": 4
+    },
+    "problems": {
+      "items": [
+        {
+          "problem_id": "aff014b5bdc1ddea",
+          "kind": "agent",
+          "severity": "high",
+          "title": {
+            "code": "agent",
+            "params": {
+              "check": "W1_ai_on_pull_request_target"
+            }
+          },
+          "place": {
+            "path": ".github/workflows/claude.yml",
+            "line": 3,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        },
+        {
+          "problem_id": "765fcc814b8d9a79",
+          "kind": "agent",
+          "severity": "high",
+          "title": {
+            "code": "agent",
+            "params": {
+              "check": "W3_ai_unsafe_agent_flag"
+            }
+          },
+          "place": {
+            "path": ".github/workflows/claude.yml",
+            "line": 11,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        },
+        {
+          "problem_id": "69eb447959e1fd1b",
+          "kind": "agent",
+          "severity": "high",
+          "title": {
+            "code": "agent",
+            "params": {
+              "check": "W1_ai_on_pull_request_target"
+            }
+          },
+          "place": {
+            "path": ".github/workflows/claude.yml",
+            "line": 3,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        },
+        {
+          "problem_id": "81fbc48f14e291e1",
+          "kind": "agent",
+          "severity": "high",
+          "title": {
+            "code": "agent",
+            "params": {
+              "check": "W3_ai_unsafe_agent_flag"
+            }
+          },
+          "place": {
+            "path": ".github/workflows/claude.yml",
+            "line": 11,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        }
+      ],
+      "page": 1,
+      "page_size": 25,
+      "total": 4,
+      "pages": 1
+    },
+    "repositories": [
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "last_checked_at": "2026-12-09T22:15:36Z",
+        "code": {
+          "state": "open",
+          "open": 2,
+          "worst": "high"
+        },
+        "rules": {
+          "secret": {
+            "state": "open",
+            "open": 1,
+            "worst": "critical"
+          },
+          "dependency": {
+            "state": "open",
+            "open": 1,
+            "worst": "high"
+          },
+          "agent": {
+            "state": "open",
+            "open": 2,
+            "worst": "high"
+          }
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "last_checked_at": "2026-12-09T22:15:36Z",
+        "code": null,
+        "rules": {
+          "secret": {
+            "state": "clean"
+          },
+          "dependency": {
+            "state": "open",
+            "open": 1,
+            "worst": "high"
+          },
+          "agent": {
+            "state": "open",
+            "open": 2,
+            "worst": "high"
+          }
+        }
+      }
+    ]
+  }
+}

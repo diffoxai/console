@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "unreadable"
+    },
+    "state": "unreadable",
+    "repositories_offered": [],
+    "repository": null,
+    "window": null,
+    "history": null,
+    "rows": null,
+    "backfill": null,
+    "days": null,
+    "repositories": null,
+    "quiet": null,
+    "total": null
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "conversation_id": 1,
+    "repository": {
+      "repository_id": 7277112,
+      "full_name": "acme/api"
+    },
+    "can_follow_up": true,
+    "questions": [
+      {
+        "question_id": 1,
+        "text": "Is the app invite only?",
+        "lang": "en",
+        "asked_at": "2026-12-09T23:33:14Z",
+        "state": "answered",
+        "failure": null,
+        "commit": {
+          "branch": "main",
+          "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "answer": {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "lines": [
+                [
+                  {
+                    "t": "bold",
+                    "spans": [
+                      {
+                        "t": "text",
+                        "text": "No."
+                      }
+                    ]
+                  },
+                  {
+                    "t": "text",
+                    "text": " It is off "
+                  },
+                  {
+                    "t": "cite",
+                    "n": 1,
+                    "path": "src/env.ts",
+                    "start": 2,
+                    "end": 2,
+                    "url": "https://github.com/acme/api/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/src/env.ts#L2"
+                  },
+                  {
+                    "t": "text",
+                    "text": "; see "
+                  },
+                  {
+                    "t": "cite",
+                    "n": 2,
+                    "path": "src/app.ts",
+                    "start": 10,
+                    "end": 12,
+                    "url": "https://github.com/acme/api/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/src/app.ts#L10-L12"
+                  },
+                  {
+                    "t": "text",
+                    "text": " and "
+                  },
+                  {
+                    "t": "commit",
+                    "text": "1412945",
+                    "sha": "1412945aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "url": "https://github.com/acme/api/commit/1412945aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                  },
+                  {
+                    "t": "text",
+                    "text": "."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "t": "text",
+                    "text": "one"
+                  }
+                ],
+                [
+                  {
+                    "t": "code",
+                    "text": "two"
+                  }
+                ]
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "n": 1,
+              "path": "src/env.ts",
+              "start": 2,
+              "end": 2,
+              "url": "https://github.com/acme/api/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/src/env.ts#L2"
+            },
+            {
+              "n": 2,
+              "path": "src/app.ts",
+              "start": 10,
+              "end": 12,
+              "url": "https://github.com/acme/api/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/src/app.ts#L10-L12"
+            }
+          ],
+          "excerpt": {
+            "path": "src/env.ts",
+            "start": 1,
+            "end": 3,
+            "lines": [
+              {
+                "n": 1,
+                "text": "a",
+                "cited": false
+              },
+              {
+                "n": 2,
+                "text": "export const INVITE_ONLY = false;",
+                "cited": true
+              },
+              {
+                "n": 3,
+                "text": "b",
+                "cited": false
+              }
+            ]
+          }
+        },
+        "read": {
+          "searches": 2,
+          "files": 3,
+          "changes": 0
+        },
+        "feedback": null
+      },
+      {
+        "question_id": 2,
+        "text": "Where is that flag read?",
+        "lang": "en",
+        "asked_at": "2026-12-09T23:43:14Z",
+        "state": "answered",
+        "failure": null,
+        "commit": {
+          "branch": "main",
+          "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "answer": {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "lines": [
+                [
+                  {
+                    "t": "text",
+                    "text": "When the app starts, in "
+                  },
+                  {
+                    "t": "cite",
+                    "n": 1,
+                    "path": "src/app.ts",
+                    "start": 10,
+                    "end": 12,
+                    "url": "https://github.com/acme/api/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/src/app.ts#L10-L12"
+                  },
+                  {
+                    "t": "text",
+                    "text": ". Nothing else reads it."
+                  }
+                ]
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "n": 1,
+              "path": "src/app.ts",
+              "start": 10,
+              "end": 12,
+              "url": "https://github.com/acme/api/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/src/app.ts#L10-L12"
+            }
+          ],
+          "excerpt": null
+        },
+        "read": {
+          "searches": 2,
+          "files": 3,
+          "changes": 0
+        },
+        "feedback": null
+      }
+    ]
+  }
+}

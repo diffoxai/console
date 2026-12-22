@@ -1,0 +1,141 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "repository": {
+      "repository_id": 7277112,
+      "full_name": "acme/api"
+    },
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 101,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "view": "areas",
+    "areas": {
+      "over": 39,
+      "areas": [
+        {
+          "area": "tests",
+          "changes": 35
+        },
+        {
+          "area": "mipefivakim",
+          "changes": 22
+        },
+        {
+          "area": "config",
+          "changes": 19
+        },
+        {
+          "area": "zunat",
+          "changes": 19
+        },
+        {
+          "area": "mimafo",
+          "changes": 17
+        },
+        {
+          "area": "fekazi",
+          "changes": 14
+        },
+        {
+          "area": "docs",
+          "changes": 14
+        },
+        {
+          "area": "ilepopo",
+          "changes": 8
+        },
+        {
+          "area": "db",
+          "changes": 7
+        },
+        {
+          "area": "usovuruzab",
+          "changes": 6
+        }
+      ],
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "changes": 9
+        },
+        {
+          "path": "db/schema.rb",
+          "changes": 7
+        },
+        {
+          "path": "app/fekazi/ufagulikapo/okavad.css",
+          "changes": 6
+        },
+        {
+          "path": "config/routes.rb",
+          "changes": 6
+        },
+        {
+          "path": "app/mimafo/iker.rb",
+          "changes": 4
+        },
+        {
+          "path": "app/zunat/app/pavisovu/gigitopila/_orul.html.erb",
+          "changes": 4
+        },
+        {
+          "path": "docs/repe-kulis/tofezi-rot.md",
+          "changes": 4
+        },
+        {
+          "path": "test/mipefivakim/app/pedekopufuv_domositara_test.rb",
+          "changes": 4
+        },
+        {
+          "path": "test/mipefivakim/ipera/rabor_domositara_test.rb",
+          "changes": 4
+        },
+        {
+          "path": ".github/workflows/ci.yml",
+          "changes": 3
+        }
+      ]
+    }
+  }
+}

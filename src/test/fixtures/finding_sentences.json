@@ -1,0 +1,33 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "state": "ok",
+    "items": [
+      {
+        "finding_ref": "a-x1:3",
+        "sentence": "The refund amount reaches Stripe without being turned into minor units"
+      },
+      {
+        "finding_ref": "a-x8:11",
+        "sentence": "The retry has no upper bound"
+      },
+      {
+        "finding_ref": "a-x13:15",
+        "sentence": "The page size is taken from the client as it is"
+      },
+      {
+        "finding_ref": "a-x17:19",
+        "sentence": "The idempotency key is read from the request body"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "fingerprint": "0963527c7f4f1942a5ddf7a437998647",
+    "closed_at": "2026-12-10T00:41:55Z",
+    "changed": true
+  }
+}

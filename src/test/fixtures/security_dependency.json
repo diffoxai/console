@@ -1,0 +1,176 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "figures": {
+      "secret": {
+        "state": "done",
+        "open": 1,
+        "repositories_with_open": [
+          "acme/api"
+        ],
+        "checked": 2
+      },
+      "dependency": {
+        "state": "done",
+        "open": 2,
+        "repositories_with_open": [
+          "acme/api",
+          "acme/web"
+        ],
+        "checked": 2
+      },
+      "agent": {
+        "state": "done",
+        "open": 4,
+        "repositories_with_open": [
+          "acme/api",
+          "acme/web"
+        ],
+        "checked": 2
+      },
+      "code": {
+        "state": "done",
+        "open": 2,
+        "repositories_with_open": [
+          "acme/api"
+        ],
+        "checked": 1,
+        "last": {
+          "full_name": "acme/api",
+          "at": "2026-12-09T22:15:36Z"
+        }
+      }
+    },
+    "tabs": {
+      "all": 9,
+      "code": 2,
+      "secret": 1,
+      "dependency": 2,
+      "agent": 4
+    },
+    "problems": {
+      "items": [
+        {
+          "problem_id": "bdf889e56538252b",
+          "kind": "dependency",
+          "severity": "high",
+          "title": {
+            "code": "dependency",
+            "params": {
+              "package": "pyasn1",
+              "version": "0.6.4",
+              "vulnerabilities": 4,
+              "fixed": "0.6.5"
+            }
+          },
+          "place": {
+            "path": "uv.lock",
+            "line": null,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7277112,
+            "full_name": "acme/api"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        },
+        {
+          "problem_id": "780f0a52f1c92696",
+          "kind": "dependency",
+          "severity": "high",
+          "title": {
+            "code": "dependency",
+            "params": {
+              "package": "pyasn1",
+              "version": "0.6.4",
+              "vulnerabilities": 4,
+              "fixed": "0.6.5"
+            }
+          },
+          "place": {
+            "path": "uv.lock",
+            "line": null,
+            "end_line": null
+          },
+          "repository": {
+            "repository_id": 7482342,
+            "full_name": "acme/web"
+          },
+          "seen_at": "2026-12-09T22:15:36Z"
+        }
+      ],
+      "page": 1,
+      "page_size": 25,
+      "total": 2,
+      "pages": 1
+    },
+    "repositories": [
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "last_checked_at": "2026-12-09T22:15:36Z",
+        "code": {
+          "state": "open",
+          "open": 2,
+          "worst": "high"
+        },
+        "rules": {
+          "secret": {
+            "state": "open",
+            "open": 1,
+            "worst": "critical"
+          },
+          "dependency": {
+            "state": "open",
+            "open": 1,
+            "worst": "high"
+          },
+          "agent": {
+            "state": "open",
+            "open": 2,
+            "worst": "high"
+          }
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "last_checked_at": "2026-12-09T22:15:36Z",
+        "code": null,
+        "rules": {
+          "secret": {
+            "state": "clean"
+          },
+          "dependency": {
+            "state": "open",
+            "open": 1,
+            "worst": "high"
+          },
+          "agent": {
+            "state": "open",
+            "open": 2,
+            "worst": "high"
+          }
+        }
+      }
+    ]
+  }
+}

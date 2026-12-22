@@ -1,0 +1,1081 @@
+{
+  "body": {
+    "account": {
+      "questions": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "reviews": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "scans": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.2
+      },
+      "summaries": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.002
+      },
+      "total": {
+        "at_least": false,
+        "n": 2,
+        "usd": 0.202
+      }
+    },
+    "automatic": {
+      "questions": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "reviews": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.1
+      },
+      "scans": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "summaries": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "total": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.1
+      }
+    },
+    "before": null,
+    "by_day": [
+      {
+        "at_least": [],
+        "day": "2026-09-12",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-13",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-14",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-15",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-16",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-17",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-18",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-19",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-20",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-21",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-22",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-23",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-24",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-25",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-26",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-27",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-28",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-29",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-09-30",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-01",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-02",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-03",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-04",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-05",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-06",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-07",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-08",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-09",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-10",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-11",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-12",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-13",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-14",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-15",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-16",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-17",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-18",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-19",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-20",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-21",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-22",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-23",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-24",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-25",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-26",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-27",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-28",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-29",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-30",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-10-31",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-01",
+        "questions": 0.0,
+        "reviews": 0.5,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-02",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-03",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-04",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-05",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-06",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-07",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-08",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-09",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-10",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-11",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-12",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-13",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-14",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-15",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-16",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-17",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-18",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-19",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-20",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-21",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-22",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-23",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-24",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-25",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-26",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-27",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-28",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-29",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-11-30",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-01",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-02",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-03",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-04",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-05",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-06",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-07",
+        "questions": 0.0,
+        "reviews": 0.0,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-08",
+        "questions": 0.0,
+        "reviews": 0.1,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-09",
+        "questions": 0.0,
+        "reviews": 0.42,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [
+          "reviews"
+        ],
+        "day": "2026-12-10",
+        "questions": 0.0,
+        "reviews": 1.2,
+        "scans": 0.0,
+        "summaries": 0.0
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-11",
+        "questions": 0.05,
+        "reviews": 0.0,
+        "scans": 0.5,
+        "summaries": 0.002
+      }
+    ],
+    "days": 90,
+    "dearest": [
+      {
+        "at_least": true,
+        "created_at": "2026-12-10T09:16:22Z",
+        "files": null,
+        "lines": null,
+        "pr": 3,
+        "product": "ultra",
+        "repository": {
+          "full_name": "acme/web",
+          "repository_id": 502
+        },
+        "review_id": "c-open",
+        "usd": 1.2
+      },
+      {
+        "at_least": false,
+        "created_at": "2026-11-01T09:16:22Z",
+        "files": null,
+        "lines": null,
+        "pr": 6,
+        "product": "diffox",
+        "repository": {
+          "full_name": "acme/api",
+          "repository_id": 501
+        },
+        "review_id": "c-old",
+        "usd": 0.5
+      },
+      {
+        "at_least": false,
+        "created_at": "2026-12-09T09:16:22Z",
+        "files": 4,
+        "lines": 40,
+        "pr": 1,
+        "product": "diffox",
+        "repository": {
+          "full_name": "acme/api",
+          "repository_id": 501
+        },
+        "review_id": "c-arda",
+        "usd": 0.42
+      },
+      {
+        "at_least": false,
+        "created_at": "2026-12-08T09:16:22Z",
+        "files": 4,
+        "lines": 40,
+        "pr": 2,
+        "product": "diffox",
+        "repository": {
+          "full_name": "acme/api",
+          "repository_id": 501
+        },
+        "review_id": "c-bot",
+        "usd": 0.1
+      }
+    ],
+    "kinds": {
+      "questions": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.05
+      },
+      "reviews": {
+        "at_least": true,
+        "n": 5,
+        "usd": 2.22
+      },
+      "scans": {
+        "at_least": false,
+        "n": 2,
+        "usd": 0.5
+      },
+      "summaries": {
+        "at_least": false,
+        "n": 1,
+        "usd": 0.002
+      }
+    },
+    "login": null,
+    "on_key_since": "2026-11-01T09:16:22Z",
+    "people": [
+      {
+        "login": "person-14",
+        "questions": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "reviews": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.42
+        },
+        "scans": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "summaries": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "total": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.42
+        }
+      },
+      {
+        "login": "deniz",
+        "questions": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "reviews": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "scans": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.3
+        },
+        "summaries": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "total": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.3
+        }
+      },
+      {
+        "login": "Zeynep",
+        "questions": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.05
+        },
+        "reviews": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "scans": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "summaries": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "total": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.05
+        }
+      }
+    ],
+    "products": {
+      "diffox": {
+        "at_least": true,
+        "n": 4,
+        "usd": 1.02
+      },
+      "ultra": {
+        "at_least": true,
+        "n": 1,
+        "usd": 1.2
+      }
+    },
+    "repositories": [
+      {
+        "questions": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "repository": {
+          "full_name": "acme/web",
+          "repository_id": 502
+        },
+        "reviews": {
+          "at_least": true,
+          "n": 2,
+          "usd": 1.2
+        },
+        "scans": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.2
+        },
+        "summaries": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "total": {
+          "at_least": true,
+          "n": 3,
+          "usd": 1.4
+        }
+      },
+      {
+        "questions": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.05
+        },
+        "repository": {
+          "full_name": "acme/api",
+          "repository_id": 501
+        },
+        "reviews": {
+          "at_least": false,
+          "n": 3,
+          "usd": 1.02
+        },
+        "scans": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.3
+        },
+        "summaries": {
+          "at_least": false,
+          "n": 1,
+          "usd": 0.002
+        },
+        "total": {
+          "at_least": false,
+          "n": 6,
+          "usd": 1.372
+        }
+      }
+    ],
+    "repository": null,
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "since": "2026-09-12",
+    "total": {
+      "at_least": true,
+      "n": 9,
+      "usd": 2.772
+    },
+    "unnamed": {
+      "questions": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "reviews": {
+        "at_least": true,
+        "n": 3,
+        "usd": 1.7
+      },
+      "scans": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "summaries": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "total": {
+        "at_least": true,
+        "n": 3,
+        "usd": 1.7
+      }
+    },
+    "until": "2026-12-11"
+  },
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "status": 200
+}

@@ -1,0 +1,51 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "problem_id": "bdf889e56538252b",
+    "kind": "dependency",
+    "severity": "high",
+    "title": {
+      "code": "dependency",
+      "params": {
+        "package": "pyasn1",
+        "version": "0.6.4",
+        "vulnerabilities": 4,
+        "fixed": "0.6.5"
+      }
+    },
+    "place": {
+      "path": "uv.lock",
+      "line": null,
+      "end_line": null
+    },
+    "repository": {
+      "repository_id": 7277112,
+      "full_name": "acme/api"
+    },
+    "seen_at": "2026-12-09T22:15:36Z",
+    "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "blob_url": "https://github.com/acme/api/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/uv.lock",
+    "rule": {
+      "masked_line": null,
+      "development": false,
+      "remedy": {
+        "code": "dependency",
+        "params": {
+          "package": "pyasn1",
+          "version": "0.6.4",
+          "vulnerabilities": 4,
+          "fixed": "0.6.5"
+        }
+      }
+    }
+  }
+}

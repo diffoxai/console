@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "etag": "\"a734a3a4963aa2f6e0f5242f\"",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "repository": {
+      "id": 502,
+      "full_name": "acme/web"
+    },
+    "accessible": true,
+    "last_review_at": "2026-12-07T23:16:30Z",
+    "stored": {
+      "mode": "automatic",
+      "product": null,
+      "code_scan": false,
+      "skip_branches": [
+        "staging",
+        "release/*"
+      ]
+    },
+    "effective": {
+      "reviews_automatically": true,
+      "product": "diffox",
+      "product_source": "account",
+      "code_scan": false
+    },
+    "code_scan_offered": true,
+    "changed": [
+      "mode"
+    ]
+  }
+}

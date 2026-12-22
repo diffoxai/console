@@ -1,0 +1,13 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "list_state": "unreadable",
+    "add_repository_url": "https://github.com/organizations/beta/settings/installations/22",
+    "items": []
+  }
+}

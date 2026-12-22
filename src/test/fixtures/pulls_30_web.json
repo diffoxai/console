@@ -1,0 +1,283 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 30,
+    "items": [
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 12,
+        "review_id": "a-web",
+        "reviews": 1,
+        "first_review_at": "2026-12-09T19:12:39Z",
+        "last_review_at": "2026-12-09T19:12:39Z",
+        "merged_at": null,
+        "closed_at": null,
+        "ending": "open",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 1
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 15,
+        "review_id": "a-19-stopped",
+        "reviews": 3,
+        "first_review_at": "2026-12-08T19:12:39Z",
+        "last_review_at": "2026-12-09T17:12:39Z",
+        "merged_at": null,
+        "closed_at": null,
+        "ending": "open",
+        "partial": true,
+        "findings": {
+          "blocking": 0,
+          "minor": 0,
+          "suggestion": 0,
+          "total": 0
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 128,
+        "review_id": "a-m28",
+        "reviews": 1,
+        "first_review_at": "2026-12-08T18:12:39Z",
+        "last_review_at": "2026-12-08T18:12:39Z",
+        "merged_at": "2026-12-08T22:12:39Z",
+        "closed_at": "2026-12-08T22:12:39Z",
+        "ending": "clean",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 0,
+          "suggestion": 0,
+          "total": 0
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 113,
+        "review_id": "a-m13",
+        "reviews": 1,
+        "first_review_at": "2026-12-05T18:12:39Z",
+        "last_review_at": "2026-12-05T18:12:39Z",
+        "merged_at": "2026-12-06T01:12:39Z",
+        "closed_at": "2026-12-06T01:12:39Z",
+        "ending": "clean",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 0,
+          "suggestion": 0,
+          "total": 0
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 116,
+        "review_id": "a-m16",
+        "reviews": 1,
+        "first_review_at": "2026-11-30T20:12:39Z",
+        "last_review_at": "2026-11-30T20:12:39Z",
+        "merged_at": "2026-12-01T06:12:39Z",
+        "closed_at": "2026-12-01T06:12:39Z",
+        "ending": "unchanged",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 1,
+          "suggestion": 1,
+          "total": 2
+        },
+        "at_merge": {
+          "judged": 2,
+          "changed": 1,
+          "unchanged": 1,
+          "unchanged_blocking": 0
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 101,
+        "review_id": "a-m1",
+        "reviews": 1,
+        "first_review_at": "2026-11-27T20:12:39Z",
+        "last_review_at": "2026-11-27T20:12:39Z",
+        "merged_at": "2026-11-28T00:12:39Z",
+        "closed_at": "2026-11-28T00:12:39Z",
+        "ending": "fixed",
+        "partial": false,
+        "findings": {
+          "blocking": 1,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 2
+        },
+        "at_merge": {
+          "judged": 2,
+          "changed": 2,
+          "unchanged": 0,
+          "unchanged_blocking": 0
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 119,
+        "review_id": "a-m19",
+        "reviews": 1,
+        "first_review_at": "2026-11-25T17:12:39Z",
+        "last_review_at": "2026-11-25T17:12:39Z",
+        "merged_at": "2026-11-25T21:12:39Z",
+        "closed_at": "2026-11-25T21:12:39Z",
+        "ending": "fixed",
+        "partial": false,
+        "findings": {
+          "blocking": 1,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 2
+        },
+        "at_merge": {
+          "judged": 2,
+          "changed": 2,
+          "unchanged": 0,
+          "unchanged_blocking": 0
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 104,
+        "review_id": "a-m4",
+        "reviews": 1,
+        "first_review_at": "2026-11-22T17:12:39Z",
+        "last_review_at": "2026-11-22T17:12:39Z",
+        "merged_at": "2026-11-23T00:12:39Z",
+        "closed_at": "2026-11-23T00:12:39Z",
+        "ending": "fixed",
+        "partial": false,
+        "findings": {
+          "blocking": 1,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 2
+        },
+        "at_merge": {
+          "judged": 2,
+          "changed": 2,
+          "unchanged": 0,
+          "unchanged_blocking": 0
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 122,
+        "review_id": "a-m22",
+        "reviews": 1,
+        "first_review_at": "2026-11-20T19:12:39Z",
+        "last_review_at": "2026-11-20T19:12:39Z",
+        "merged_at": "2026-11-21T02:12:39Z",
+        "closed_at": "2026-11-21T02:12:39Z",
+        "ending": "unchanged",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 1,
+          "suggestion": 1,
+          "total": 2
+        },
+        "at_merge": {
+          "judged": 2,
+          "changed": 1,
+          "unchanged": 1,
+          "unchanged_blocking": 0
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 107,
+        "review_id": "a-m7",
+        "reviews": 1,
+        "first_review_at": "2026-11-17T19:12:39Z",
+        "last_review_at": "2026-11-17T19:12:39Z",
+        "merged_at": "2026-11-18T05:12:39Z",
+        "closed_at": "2026-11-18T05:12:39Z",
+        "ending": "critical",
+        "partial": false,
+        "findings": {
+          "blocking": 1,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 2
+        },
+        "at_merge": {
+          "judged": 2,
+          "changed": 1,
+          "unchanged": 1,
+          "unchanged_blocking": 1
+        }
+      }
+    ],
+    "page": 1,
+    "page_size": 10,
+    "total": 12,
+    "pages": 2,
+    "tabs": {
+      "all": 12,
+      "open": 2,
+      "critical": 4,
+      "unchanged": 3,
+      "partial": 1
+    },
+    "repositories": [
+      "acme/api",
+      "acme/vault",
+      "acme/web"
+    ]
+  }
+}

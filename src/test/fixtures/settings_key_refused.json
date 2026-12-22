@@ -1,0 +1,15 @@
+{
+  "status": 422,
+  "headers": {
+    "content-type": "application/problem+json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "type": "about:blank",
+    "title": "Unprocessable Entity",
+    "status": 422,
+    "code": "key_refused",
+    "request_id": "0000000000000000",
+    "detail": "Anthropic did not accept this key"
+  }
+}

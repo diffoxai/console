@@ -1,0 +1,14 @@
+{
+  "status": 412,
+  "headers": {
+    "content-type": "application/problem+json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "type": "about:blank",
+    "title": "Precondition Failed",
+    "status": 412,
+    "code": "precondition_failed",
+    "request_id": "0000000000000000"
+  }
+}

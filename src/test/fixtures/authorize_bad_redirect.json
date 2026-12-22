@@ -1,0 +1,14 @@
+{
+  "body": {
+    "code": "redirect_uri_not_allowed",
+    "detail": "redirect_uri is not an address on one of the server's console origins",
+    "request_id": "0000000000000000",
+    "status": 400,
+    "title": "Bad Request",
+    "type": "about:blank"
+  },
+  "headers": {
+    "content-type": "application/problem+json"
+  },
+  "status": 400
+}

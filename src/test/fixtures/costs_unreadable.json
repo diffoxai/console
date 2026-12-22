@@ -1,0 +1,31 @@
+{
+  "body": {
+    "account": null,
+    "automatic": null,
+    "before": null,
+    "by_day": null,
+    "days": 30,
+    "dearest": null,
+    "kinds": null,
+    "login": null,
+    "on_key_since": null,
+    "people": null,
+    "products": null,
+    "repositories": null,
+    "repository": null,
+    "scope": {
+      "kind": "visible",
+      "state": "unreadable"
+    },
+    "since": null,
+    "total": null,
+    "unnamed": null,
+    "until": null
+  },
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "status": 200
+}

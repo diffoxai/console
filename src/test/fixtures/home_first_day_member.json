@@ -1,0 +1,68 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "window": {
+      "days": 30
+    },
+    "ever_reviewed": false,
+    "first_day": {
+      "repositories": 1,
+      "installed_at": "2026-12-08T00:27:55Z",
+      "first_review": "waiting",
+      "waits_for": "pull_request",
+      "security": {
+        "done": 0,
+        "of": 1,
+        "running": false
+      },
+      "automatic": {
+        "own": 1,
+        "of": 1
+      },
+      "steps": [
+        {
+          "code": "open_pull_request",
+          "state": "waiting"
+        },
+        {
+          "code": "first_security_check",
+          "state": "waiting"
+        },
+        {
+          "code": "which_repositories",
+          "state": "optional"
+        }
+      ]
+    },
+    "notes": null,
+    "ask": {
+      "repositories": [
+        {
+          "repository_id": 7315577,
+          "full_name": "beta/site"
+        }
+      ],
+      "scan_hint": false,
+      "suggestions": [
+        "what_it_does",
+        "newcomer"
+      ]
+    },
+    "backfill": {
+      "suggested": {
+        "repository_id": 7315577,
+        "full_name": "beta/site"
+      }
+    }
+  }
+}

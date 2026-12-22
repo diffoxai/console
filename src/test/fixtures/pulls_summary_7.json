@@ -1,0 +1,138 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 7,
+    "pull_requests_reviewed": {
+      "current": 15,
+      "previous": 8
+    },
+    "by_day": [
+      {
+        "day": "2026-12-02",
+        "by_ending": {
+          "open": 0,
+          "closed": 0,
+          "critical": 0,
+          "unchanged": 0,
+          "fixed": 0,
+          "clean": 0,
+          "not_run": 0,
+          "unread": 0
+        }
+      },
+      {
+        "day": "2026-12-03",
+        "by_ending": {
+          "open": 0,
+          "closed": 0,
+          "critical": 0,
+          "unchanged": 0,
+          "fixed": 0,
+          "clean": 1,
+          "not_run": 0,
+          "unread": 0
+        }
+      },
+      {
+        "day": "2026-12-04",
+        "by_ending": {
+          "open": 0,
+          "closed": 0,
+          "critical": 0,
+          "unchanged": 0,
+          "fixed": 0,
+          "clean": 1,
+          "not_run": 0,
+          "unread": 0
+        }
+      },
+      {
+        "day": "2026-12-05",
+        "by_ending": {
+          "open": 0,
+          "closed": 0,
+          "critical": 0,
+          "unchanged": 0,
+          "fixed": 0,
+          "clean": 1,
+          "not_run": 0,
+          "unread": 0
+        }
+      },
+      {
+        "day": "2026-12-06",
+        "by_ending": {
+          "open": 0,
+          "closed": 0,
+          "critical": 0,
+          "unchanged": 0,
+          "fixed": 0,
+          "clean": 1,
+          "not_run": 0,
+          "unread": 0
+        }
+      },
+      {
+        "day": "2026-12-07",
+        "by_ending": {
+          "open": 1,
+          "closed": 0,
+          "critical": 0,
+          "unchanged": 0,
+          "fixed": 0,
+          "clean": 0,
+          "not_run": 0,
+          "unread": 0
+        }
+      },
+      {
+        "day": "2026-12-08",
+        "by_ending": {
+          "open": 0,
+          "closed": 0,
+          "critical": 0,
+          "unchanged": 0,
+          "fixed": 0,
+          "clean": 1,
+          "not_run": 0,
+          "unread": 0
+        }
+      },
+      {
+        "day": "2026-12-09",
+        "by_ending": {
+          "open": 2,
+          "closed": 1,
+          "critical": 1,
+          "unchanged": 1,
+          "fixed": 1,
+          "clean": 1,
+          "not_run": 1,
+          "unread": 1
+        }
+      }
+    ],
+    "first_review_to_merge": {
+      "measured": 11,
+      "median_s": 21600.0
+    },
+    "open": {
+      "count": 3,
+      "oldest_first_review_at": "2026-12-07T18:12:39Z"
+    },
+    "time_to_fix": {
+      "measured": 0,
+      "median_s": null,
+      "p90_s": null
+    }
+  }
+}

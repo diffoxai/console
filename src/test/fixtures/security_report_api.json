@@ -1,0 +1,245 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "repository": {
+      "repository_id": 7277112,
+      "full_name": "acme/api"
+    },
+    "rule_check": {
+      "state": "done",
+      "newer_running": false,
+      "last": {
+        "branch": "main",
+        "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "checked_at": "2026-12-09T22:15:36Z"
+      },
+      "read": {
+        "files": 3,
+        "config_files": 1,
+        "lockfiles": [
+          "uv.lock"
+        ],
+        "packages": 3
+      },
+      "sections": {
+        "secret": [
+          {
+            "problem_id": "83d8984951056807",
+            "kind": "secret",
+            "severity": "critical",
+            "title": {
+              "code": "secret",
+              "params": {
+                "rule": "stripe-live-key",
+                "issuer": "Stripe"
+              }
+            },
+            "place": {
+              "path": "src/pay.py",
+              "line": 2,
+              "end_line": null
+            },
+            "masked_line": "STRIPE = \"sk_live_\u2026#a576c0cb\"",
+            "development": null,
+            "remedy": {
+              "code": "secret",
+              "params": {
+                "rule": "stripe-live-key",
+                "issuer": "Stripe"
+              }
+            }
+          }
+        ],
+        "dependency": [
+          {
+            "problem_id": "bdf889e56538252b",
+            "kind": "dependency",
+            "severity": "high",
+            "title": {
+              "code": "dependency",
+              "params": {
+                "package": "pyasn1",
+                "version": "0.6.4",
+                "vulnerabilities": 4,
+                "fixed": "0.6.5"
+              }
+            },
+            "place": {
+              "path": "uv.lock",
+              "line": null,
+              "end_line": null
+            },
+            "masked_line": null,
+            "development": false,
+            "remedy": {
+              "code": "dependency",
+              "params": {
+                "package": "pyasn1",
+                "version": "0.6.4",
+                "vulnerabilities": 4,
+                "fixed": "0.6.5"
+              }
+            }
+          }
+        ],
+        "agent": [
+          {
+            "problem_id": "aff014b5bdc1ddea",
+            "kind": "agent",
+            "severity": "high",
+            "title": {
+              "code": "agent",
+              "params": {
+                "check": "W1_ai_on_pull_request_target"
+              }
+            },
+            "place": {
+              "path": ".github/workflows/claude.yml",
+              "line": 3,
+              "end_line": null
+            },
+            "masked_line": "pull_request_target:",
+            "development": null,
+            "remedy": {
+              "code": "agent",
+              "params": {
+                "check": "W1_ai_on_pull_request_target"
+              }
+            }
+          },
+          {
+            "problem_id": "765fcc814b8d9a79",
+            "kind": "agent",
+            "severity": "high",
+            "title": {
+              "code": "agent",
+              "params": {
+                "check": "W3_ai_unsafe_agent_flag"
+              }
+            },
+            "place": {
+              "path": ".github/workflows/claude.yml",
+              "line": 11,
+              "end_line": null
+            },
+            "masked_line": "allowed_non_write_users: '*'",
+            "development": null,
+            "remedy": {
+              "code": "agent",
+              "params": {
+                "check": "W3_ai_unsafe_agent_flag"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "code_scan": {
+      "state": "done",
+      "newer_running": false,
+      "failure": null,
+      "last_try_failed": null,
+      "branch_moved": null,
+      "last": {
+        "branch": "main",
+        "commit": "cccccccccccccccccccccccccccccccccccccccc",
+        "scanned_at": "2026-12-09T22:15:36Z"
+      },
+      "open": [
+        {
+          "problem_id": "5ae7b6f9de5ac17e",
+          "severity": "high",
+          "title": {
+            "text": "SQL built from input",
+            "lang": "en"
+          },
+          "place": {
+            "path": "src/app.py",
+            "line": 10,
+            "end_line": 11
+          },
+          "cwe": "CWE-89",
+          "excerpt": [
+            {
+              "line": 9,
+              "text": "before",
+              "hit": false
+            },
+            {
+              "line": 10,
+              "text": "first line",
+              "hit": true
+            },
+            {
+              "line": 11,
+              "text": "second line",
+              "hit": true
+            }
+          ],
+          "model": {
+            "attack_path": "the way in, in words",
+            "impact": "what it costs, in words",
+            "fix": "what to change, in words",
+            "lang": "en"
+          },
+          "first_seen_at": "2026-12-09T22:15:36Z",
+          "state": "found",
+          "fingerprint": "0963527c7f4f1942a5ddf7a437998647",
+          "closed_at": null
+        },
+        {
+          "problem_id": "e069eeaec6c988c0",
+          "severity": "medium",
+          "title": {
+            "text": "A path is opened unchecked",
+            "lang": "en"
+          },
+          "place": {
+            "path": "src/files.py",
+            "line": 10,
+            "end_line": 11
+          },
+          "cwe": "CWE-89",
+          "excerpt": [
+            {
+              "line": 9,
+              "text": "before",
+              "hit": false
+            },
+            {
+              "line": 10,
+              "text": "first line",
+              "hit": true
+            },
+            {
+              "line": 11,
+              "text": "second line",
+              "hit": true
+            }
+          ],
+          "model": {
+            "attack_path": "the way in, in words",
+            "impact": "what it costs, in words",
+            "fix": "what to change, in words",
+            "lang": "en"
+          },
+          "first_seen_at": "2026-12-09T22:15:36Z",
+          "state": "found",
+          "fingerprint": "a49e79650e8aa4977e1c070f597d3af5",
+          "closed_at": null
+        }
+      ],
+      "closed": [],
+      "look_fixed": []
+    }
+  }
+}

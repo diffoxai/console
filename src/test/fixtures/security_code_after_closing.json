@@ -1,0 +1,123 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "figures": {
+      "secret": {
+        "state": "done",
+        "open": 1,
+        "repositories_with_open": [
+          "acme/api"
+        ],
+        "checked": 2
+      },
+      "dependency": {
+        "state": "done",
+        "open": 2,
+        "repositories_with_open": [
+          "acme/api",
+          "acme/web"
+        ],
+        "checked": 2
+      },
+      "agent": {
+        "state": "done",
+        "open": 4,
+        "repositories_with_open": [
+          "acme/api",
+          "acme/web"
+        ],
+        "checked": 2
+      },
+      "code": {
+        "state": "done",
+        "open": 0,
+        "repositories_with_open": [],
+        "checked": 1,
+        "last": {
+          "full_name": "acme/api",
+          "at": "2026-12-10T00:41:55Z"
+        }
+      }
+    },
+    "tabs": {
+      "all": 7,
+      "code": 0,
+      "secret": 1,
+      "dependency": 2,
+      "agent": 4
+    },
+    "problems": {
+      "items": [],
+      "page": 1,
+      "page_size": 25,
+      "total": 0,
+      "pages": 1
+    },
+    "repositories": [
+      {
+        "repository": {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        },
+        "last_checked_at": "2026-12-10T00:41:55Z",
+        "code": {
+          "state": "clean"
+        },
+        "rules": {
+          "secret": {
+            "state": "open",
+            "open": 1,
+            "worst": "critical"
+          },
+          "dependency": {
+            "state": "open",
+            "open": 1,
+            "worst": "high"
+          },
+          "agent": {
+            "state": "open",
+            "open": 2,
+            "worst": "high"
+          }
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 7482342,
+          "full_name": "acme/web"
+        },
+        "last_checked_at": "2026-12-10T00:41:55Z",
+        "code": null,
+        "rules": {
+          "secret": {
+            "state": "clean"
+          },
+          "dependency": {
+            "state": "open",
+            "open": 1,
+            "worst": "high"
+          },
+          "agent": {
+            "state": "open",
+            "open": 2,
+            "worst": "high"
+          }
+        }
+      }
+    ]
+  }
+}

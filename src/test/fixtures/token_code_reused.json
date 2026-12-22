@@ -1,0 +1,13 @@
+{
+  "body": {
+    "code": "invalid_grant",
+    "request_id": "0000000000000000",
+    "status": 400,
+    "title": "Bad Request",
+    "type": "about:blank"
+  },
+  "headers": {
+    "content-type": "application/problem+json"
+  },
+  "status": 400
+}

@@ -1,0 +1,159 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "acme/api",
+      "acme/web"
+    ],
+    "repository": {
+      "repository_id": 7277112,
+      "full_name": "acme/api"
+    },
+    "window": {
+      "days": 90,
+      "from": "2026-09-08",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": "2026-09-07T12:00:00Z",
+      "read_since": "2026-09-07T12:00:00Z",
+      "read": [
+        {
+          "repository_id": 7277112,
+          "full_name": "acme/api"
+        }
+      ],
+      "never_read": [],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 101,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": null
+    },
+    "view": "files",
+    "files": {
+      "over": 76,
+      "items": [
+        {
+          "path": "config/routes.rb",
+          "changes": 17,
+          "fixes": 0
+        },
+        {
+          "path": "db/schema.rb",
+          "changes": 14,
+          "fixes": 0
+        },
+        {
+          "path": "app/mimafo/iker.rb",
+          "changes": 12,
+          "fixes": 0
+        },
+        {
+          "path": "app/ilepopo/rabor_elepur.rb",
+          "changes": 10,
+          "fixes": 0
+        },
+        {
+          "path": "test/mipefivakim/app/rabor_domositara_test.rb",
+          "changes": 9,
+          "fixes": 0
+        },
+        {
+          "path": "app/zunat/app/pavisovu/ipera/_orul.html.erb",
+          "changes": 8,
+          "fixes": 0
+        },
+        {
+          "path": "test/mipefivakim/app/pavisovu/ipera_domositara_test.rb",
+          "changes": 8,
+          "fixes": 0
+        },
+        {
+          "path": "test/mipefivakim/ipera/rabor_domositara_test.rb",
+          "changes": 8,
+          "fixes": 0
+        },
+        {
+          "path": "app/mipefivakim/app/rabor_domositara.rb",
+          "changes": 7,
+          "fixes": 0
+        },
+        {
+          "path": "app/mipefivakim/app/pavisovu/ipera_domositara.rb",
+          "changes": 7,
+          "fixes": 0
+        },
+        {
+          "path": "config/vulasogi.rb",
+          "changes": 7,
+          "fixes": 0
+        },
+        {
+          "path": "app/fekazi/ufagulikapo/okavad.css",
+          "changes": 6,
+          "fixes": 0
+        },
+        {
+          "path": "app/fekazi/zavuguzo/pifukekuma.css",
+          "changes": 6,
+          "fixes": 0
+        },
+        {
+          "path": "app/ilepopo/app/rabor_elepur.rb",
+          "changes": 6,
+          "fixes": 0
+        },
+        {
+          "path": "app/mimafo/abit.rb",
+          "changes": 6,
+          "fixes": 0
+        },
+        {
+          "path": "app/mimafo/olat.rb",
+          "changes": 6,
+          "fixes": 0
+        },
+        {
+          "path": "app/zunat/app/pavisovu/gigitopila/_orul.html.erb",
+          "changes": 6,
+          "fixes": 0
+        },
+        {
+          "path": "test/mipefivakim/app/resol_domositara_test.rb",
+          "changes": 6,
+          "fixes": 0
+        },
+        {
+          "path": "test/mipefivakim/enukova/ginuno_gazeni_domositara_test.rb",
+          "changes": 6,
+          "fixes": 0
+        },
+        {
+          "path": "test/uliromubaro/tofezi_nuru_nudugepom_test.rb",
+          "changes": 6,
+          "fixes": 0
+        }
+      ]
+    }
+  }
+}

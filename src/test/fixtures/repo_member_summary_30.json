@@ -1,0 +1,179 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "repositories_offered": [
+      "beta/site"
+    ],
+    "repository": {
+      "repository_id": 7315577,
+      "full_name": "beta/site"
+    },
+    "window": {
+      "days": 30,
+      "from": "2026-11-07",
+      "to": "2026-12-06",
+      "utc_offset_minutes": 0
+    },
+    "history": {
+      "since": null,
+      "read_since": null,
+      "read": [],
+      "never_read": [
+        {
+          "repository_id": 7315577,
+          "full_name": "beta/site"
+        }
+      ],
+      "reading": false,
+      "recorded": null,
+      "failed": [],
+      "cut": [],
+      "waits_for_account": false
+    },
+    "rows": {
+      "read": 1,
+      "most": 5000,
+      "cut": false
+    },
+    "backfill": {
+      "suggested": {
+        "repository_id": 7315577,
+        "full_name": "beta/site"
+      }
+    },
+    "status": {
+      "changes": 1,
+      "releases": 0,
+      "needs_attention": 0
+    },
+    "attention": [],
+    "highlights": [
+      {
+        "sha": "00000000000000000000000000000000000000b1",
+        "repository": {
+          "repository_id": 7315577,
+          "full_name": "beta/site"
+        },
+        "pr": 177,
+        "headline": "a live change",
+        "at": "2026-12-06T09:00:00Z",
+        "author": "someone",
+        "kind": "feat"
+      }
+    ],
+    "health": {
+      "over": "scope",
+      "fix_share": {
+        "current": {
+          "part": 0,
+          "whole": 1
+        },
+        "previous": null,
+        "weeks": [
+          {
+            "week_start": "2026-09-07",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-09-14",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-09-21",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-09-28",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-10-05",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-10-12",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-10-19",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-10-26",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-02",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-09",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-16",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-23",
+            "share": null,
+            "thin": 0
+          },
+          {
+            "week_start": "2026-11-30",
+            "share": null,
+            "thin": 0
+          }
+        ]
+      },
+      "test_share": {
+        "current": {
+          "part": 0,
+          "whole": 1
+        },
+        "previous": null
+      },
+      "warnings_fixed": null
+    },
+    "risky_files": [
+      {
+        "path": "src/app.py",
+        "changes": 1,
+        "fixes": 0
+      }
+    ],
+    "deeper": {
+      "records": 1,
+      "accounts": 1,
+      "busiest_login": "someone",
+      "top_areas": [
+        "src"
+      ],
+      "busiest_day": {
+        "day": "2026-12-06",
+        "changes": 1
+      }
+    }
+  }
+}

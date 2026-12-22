@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "diffox-scope-state": "ok",
+    "content-disposition": "attachment; filename=\"diffox-reviews-21-30d.csv\"",
+    "content-type": "text/csv; charset=utf-8",
+    "x-request-id": "0000000000000000"
+  },
+  "text": "review_id,repo,pr,created_at,seconds,completed,partial,lens_failures,reaction_up,reaction_down,settled,published,merged_at\r\na-api,acme/api,11,2026-12-10T00:46:19.071926+00:00,,True,False,,,,,0,\r\na-web,acme/web,12,2026-12-09T23:46:19.071926+00:00,,True,False,,,,,0,\r\na-vault,acme/vault,13,2026-12-09T22:46:19.071926+00:00,,True,False,,,,,0,\r\n"
+}

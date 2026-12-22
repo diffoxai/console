@@ -1,0 +1,263 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 30,
+    "items": [
+      {
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 11,
+        "review_id": "a-api",
+        "reviews": 3,
+        "first_review_at": "2026-12-07T19:12:39Z",
+        "last_review_at": "2026-12-09T20:12:39Z",
+        "merged_at": "2026-12-09T21:12:39Z",
+        "closed_at": "2026-12-09T21:12:39Z",
+        "ending": "critical",
+        "partial": false,
+        "findings": {
+          "blocking": 1,
+          "minor": 0,
+          "suggestion": 0,
+          "total": 1
+        },
+        "at_merge": {
+          "judged": 1,
+          "changed": 0,
+          "unchanged": 1,
+          "unchanged_blocking": 1
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 12,
+        "review_id": "a-web",
+        "reviews": 1,
+        "first_review_at": "2026-12-09T19:12:39Z",
+        "last_review_at": "2026-12-09T19:12:39Z",
+        "merged_at": null,
+        "closed_at": null,
+        "ending": "open",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 1
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 503,
+          "full_name": "acme/vault"
+        },
+        "pr": 13,
+        "review_id": "a-vault",
+        "reviews": 1,
+        "first_review_at": "2026-12-09T18:12:39Z",
+        "last_review_at": "2026-12-09T18:12:39Z",
+        "merged_at": "2026-12-09T21:12:39Z",
+        "closed_at": "2026-12-09T21:12:39Z",
+        "ending": "clean",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 0,
+          "suggestion": 0,
+          "total": 0
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 15,
+        "review_id": "a-19-stopped",
+        "reviews": 3,
+        "first_review_at": "2026-12-08T19:12:39Z",
+        "last_review_at": "2026-12-09T17:12:39Z",
+        "merged_at": null,
+        "closed_at": null,
+        "ending": "open",
+        "partial": true,
+        "findings": {
+          "blocking": 0,
+          "minor": 0,
+          "suggestion": 0,
+          "total": 0
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 14,
+        "review_id": "a-14",
+        "reviews": 1,
+        "first_review_at": "2026-12-09T16:12:39Z",
+        "last_review_at": "2026-12-09T16:12:39Z",
+        "merged_at": "2026-12-09T21:12:39Z",
+        "closed_at": "2026-12-09T21:12:39Z",
+        "ending": "fixed",
+        "partial": false,
+        "findings": {
+          "blocking": 1,
+          "minor": 0,
+          "suggestion": 2,
+          "total": 3
+        },
+        "at_merge": {
+          "judged": 2,
+          "changed": 2,
+          "unchanged": 0,
+          "unchanged_blocking": 0
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 15,
+        "review_id": "a-15",
+        "reviews": 1,
+        "first_review_at": "2026-12-09T15:12:39Z",
+        "last_review_at": "2026-12-09T15:12:39Z",
+        "merged_at": "2026-12-09T21:12:39Z",
+        "closed_at": "2026-12-09T21:12:39Z",
+        "ending": "unchanged",
+        "partial": false,
+        "findings": {
+          "blocking": 1,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 2
+        },
+        "at_merge": {
+          "judged": 2,
+          "changed": 1,
+          "unchanged": 1,
+          "unchanged_blocking": 0
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 16,
+        "review_id": "a-16",
+        "reviews": 1,
+        "first_review_at": "2026-12-09T14:12:39Z",
+        "last_review_at": "2026-12-09T14:12:39Z",
+        "merged_at": null,
+        "closed_at": "2026-12-09T21:12:39Z",
+        "ending": "closed",
+        "partial": false,
+        "findings": {
+          "blocking": 1,
+          "minor": 0,
+          "suggestion": 0,
+          "total": 1
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 17,
+        "review_id": "a-17",
+        "reviews": 1,
+        "first_review_at": "2026-12-09T13:12:39Z",
+        "last_review_at": "2026-12-09T13:12:39Z",
+        "merged_at": "2026-12-09T21:12:39Z",
+        "closed_at": "2026-12-09T21:12:39Z",
+        "ending": "not_run",
+        "partial": false,
+        "findings": null,
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "pr": 18,
+        "review_id": "a-18",
+        "reviews": 1,
+        "first_review_at": "2026-12-09T12:12:39Z",
+        "last_review_at": "2026-12-09T12:12:39Z",
+        "merged_at": "2026-12-09T21:12:39Z",
+        "closed_at": "2026-12-09T21:12:39Z",
+        "ending": "unread",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 1,
+          "suggestion": 0,
+          "total": 1
+        },
+        "at_merge": null
+      },
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "pr": 128,
+        "review_id": "a-m28",
+        "reviews": 1,
+        "first_review_at": "2026-12-08T18:12:39Z",
+        "last_review_at": "2026-12-08T18:12:39Z",
+        "merged_at": "2026-12-08T22:12:39Z",
+        "closed_at": "2026-12-08T22:12:39Z",
+        "ending": "clean",
+        "partial": false,
+        "findings": {
+          "blocking": 0,
+          "minor": 0,
+          "suggestion": 0,
+          "total": 0
+        },
+        "at_merge": null
+      }
+    ],
+    "page": 1,
+    "page_size": 10,
+    "total": 39,
+    "pages": 4,
+    "tabs": {
+      "all": 39,
+      "open": 3,
+      "critical": 16,
+      "unchanged": 11,
+      "partial": 1
+    },
+    "repositories": [
+      "acme/api",
+      "acme/vault",
+      "acme/web"
+    ]
+  }
+}

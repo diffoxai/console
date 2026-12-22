@@ -1,0 +1,26 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "items": [
+      {
+        "finding_ref": "a-web:6",
+        "severity": "minor",
+        "category": "security",
+        "file": "app/cart.py",
+        "line": 10,
+        "end_line": null,
+        "comment_url": "https://github.com/acme/web/pull/12#discussion_r7002",
+        "outcome": "open",
+        "reactions": {
+          "up": null,
+          "down": null
+        }
+      }
+    ]
+  }
+}

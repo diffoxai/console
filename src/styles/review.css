@@ -1,0 +1,16 @@
+/* One review: the way back, what it is of, how it ended in a line, and its findings one after another. */
+.back { display: inline-block; margin-bottom: 4px; font-size: 15px; line-height: 22px; color: var(--ink-3); }
+.back:hover { color: var(--ink); }
+.review-meta { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 16px 0 0; }
+.review-meta dt { font-size: 13px; line-height: 18px; color: var(--ink-3); }
+.review-meta dd { margin: 2px 0 0; font-size: 15px; line-height: 22px; }
+.review-meta dd.mono { font-size: 13px; }
+.review-stage { align-items: center; gap: 16px 28px; padding: 28px clamp(20px, 3.6%, 40px); }
+.review-squares { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.review-squares .mark.bar { width: 28px; height: 28px; border-radius: 8px; }
+.review-head { font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -.02em; }
+.review-parts { margin-top: 2px; font-size: 13px; line-height: 18px; color: var(--stage-muted); }
+.review-finding { padding: 24px 0 24px; }
+.review-finding + .review-finding { border-top: 1px solid var(--rule); }
+.review-details { margin: 16px 0 0; }
+a.t { color: inherit; }

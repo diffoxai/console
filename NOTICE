@@ -1,0 +1,12 @@
+diffox console
+Copyright 2026 The diffox Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The GitHub mark in src/app/icons.tsx is from Octicons (https://github.com/primer/octicons).
+Copyright (c) GitHub Inc., licensed under the MIT License. It is GitHub's trademark and is used to name GitHub.
+
+A build carries the packages it was made from. Their licences, the Geist and Geist Mono typefaces' (SIL Open Font
+License 1.1) among them, are written into every build as licenses.txt.
+
+The name "diffox" and the fox logo (src/assets/diffox-mark.png) are not licensed under the Apache License.

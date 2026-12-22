@@ -1,0 +1,19 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "etag": "\"06652715fb05171cc68cee64\"",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "provider": "anthropic",
+    "present": true,
+    "tail": "b462",
+    "set_at": "2026-12-09T23:16:30Z",
+    "set_by": {
+      "login": "octocat"
+    },
+    "released_held_work": 0
+  }
+}

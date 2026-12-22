@@ -1,0 +1,14 @@
+{
+  "body": {
+    "code": "not_found",
+    "request_id": "0000000000000000",
+    "status": 404,
+    "title": "Not Found",
+    "type": "about:blank"
+  },
+  "headers": {
+    "content-type": "application/problem+json",
+    "x-request-id": "0000000000000000"
+  },
+  "status": 404
+}

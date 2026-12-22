@@ -1,0 +1,18 @@
+{
+  "status": 429,
+  "headers": {
+    "retry-after": "3600",
+    "content-type": "application/problem+json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "type": "about:blank",
+    "title": "Too Many Requests",
+    "status": 429,
+    "code": "ask_rate_limited",
+    "request_id": "0000000000000000",
+    "detail": "many questions were asked in the last hour",
+    "retry_after_s": 3600,
+    "most": 1
+  }
+}

@@ -1,0 +1,90 @@
+# Every pull request runs every check, and so does every commit that reaches main: the types, the lint, every test,
+# and the build a release would ship. Nothing waits for a later run.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# A newer push to a pull request replaces its run. A commit on main is never cancelled by the next one: each is checked.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    name: types, lint, tests, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Pinned to a commit: a tag can be moved, a commit cannot. checkout v7.0.1, setup-node v7.2.0.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - run: npm run check:dist
+
+  # THE BUILD A RELEASE SHIPS IS THE ONE CI MADE. Once a commit is on main and has passed every check, its `dist/` is
+  # committed to the `builds` branch, one commit for each commit of main, with the source's id in its message and in
+  # `build.json`. The server's repository names one of those commits by its id and fetches exactly that.
+  publish:
+    name: publish the build
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # THE ONE JOB THAT MAY WRITE, and it never runs for a pull request.
+    permissions:
+      contents: write
+    # One at a time: each build is committed on top of the one before it.
+    concurrency:
+      group: publish-builds
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      # THE BUILD KNOWS WHICH SOURCE IT IS: a screen that breaks names it in its report (`Crash`'s `VITE_SOURCE`), as
+      # `build.json` below names it to the server. Through `env:`, as every `${{ }}` value reaches a shell here.
+      - name: build, naming its source
+        env:
+          VITE_SOURCE: ${{ github.sha }}
+        run: npm run build
+      - run: npm run check:dist
+      - name: commit the build to the builds branch
+        env:
+          SOURCE: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          printf '{"source": "%s"}\n' "$SOURCE" > dist/build.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # The tree is made of `dist/` alone, through an index of its own: the source never enters the branch.
+          export GIT_INDEX_FILE="$RUNNER_TEMP/build-index"
+          git --work-tree=dist add --all --force
+          tree=$(git write-tree)
+          unset GIT_INDEX_FILE
+          # The first build has no parent. A fetch that fails for any other reason leaves none either, and the push
+          # below is then refused as not following the branch: loudly, never by overwriting it.
+          parent=""
+          if git fetch --quiet --depth=1 origin builds; then parent=$(git rev-parse FETCH_HEAD); fi
+          commit=$(git commit-tree "$tree" ${parent:+-p "$parent"} -m "build of ${SOURCE}")
+          git push --quiet origin "${commit}:refs/heads/builds"
+          {
+            echo "build commit: \`${commit}\`"
+            echo "tree: \`${tree}\`"
+            echo "source: \`${SOURCE}\`"
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,49 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "ok"
+    },
+    "state": "ok",
+    "window": {
+      "days": 30
+    },
+    "ever_reviewed": false,
+    "first_day": {
+      "repositories": 2,
+      "installed_at": "2026-12-08T00:27:55Z",
+      "first_review": "waiting",
+      "waits_for": "account",
+      "security": null,
+      "automatic": {
+        "own": 2,
+        "of": 2
+      },
+      "steps": [
+        {
+          "code": "add_key",
+          "state": "next"
+        },
+        {
+          "code": "open_pull_request",
+          "state": "waiting"
+        },
+        {
+          "code": "which_repositories",
+          "state": "optional"
+        }
+      ]
+    },
+    "notes": null,
+    "ask": null,
+    "backfill": {
+      "suggested": null
+    }
+  }
+}

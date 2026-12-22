@@ -1,0 +1,20 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "visible",
+      "state": "unreadable"
+    },
+    "days": 30,
+    "pull_requests_reviewed": null,
+    "by_day": null,
+    "first_review_to_merge": null,
+    "open": null,
+    "time_to_fix": null
+  }
+}

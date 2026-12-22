@@ -1,0 +1,98 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 30,
+    "pull_requests_reviewed": {
+      "current": 12,
+      "previous": 0
+    },
+    "findings_on_prs": {
+      "current": 13,
+      "previous": 0
+    },
+    "by_class": {
+      "blocking": 4,
+      "minor": 7,
+      "suggestion": 2
+    },
+    "critical_merged_unchanged": 1,
+    "fixed_before_merge": {
+      "numerator": 9,
+      "denominator": 12
+    },
+    "fixed_before_merge_previous": null,
+    "positive_reaction": {
+      "numerator": 4,
+      "denominator": 6
+    },
+    "by_category": [
+      {
+        "category": "correctness",
+        "caught": 4,
+        "changed": 3,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      },
+      {
+        "category": "security",
+        "caught": 4,
+        "changed": 1,
+        "unchanged": 2,
+        "unchanged_blocking": 0,
+        "open": 1
+      },
+      {
+        "category": "api",
+        "caught": 2,
+        "changed": 2,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "category": "performance",
+        "caught": 2,
+        "changed": 2,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "category": "reliability",
+        "caught": 1,
+        "changed": 1,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      }
+    ],
+    "unchanged_by_reaction": {
+      "unread": {
+        "count": 1,
+        "blocking": 0
+      },
+      "down": {
+        "count": 0,
+        "blocking": 0
+      },
+      "up": {
+        "count": 2,
+        "blocking": 1
+      },
+      "none": {
+        "count": 0,
+        "blocking": 0
+      }
+    }
+  }
+}

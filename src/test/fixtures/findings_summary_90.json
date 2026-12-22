@@ -1,0 +1,106 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 90,
+    "pull_requests_reviewed": {
+      "current": 39,
+      "previous": null
+    },
+    "findings_on_prs": {
+      "current": 46,
+      "previous": null
+    },
+    "by_class": {
+      "blocking": 16,
+      "minor": 22,
+      "suggestion": 8
+    },
+    "critical_merged_unchanged": 4,
+    "fixed_before_merge": {
+      "numerator": 30,
+      "denominator": 41
+    },
+    "fixed_before_merge_previous": null,
+    "positive_reaction": {
+      "numerator": 9,
+      "denominator": 17
+    },
+    "by_category": [
+      {
+        "category": "security",
+        "caught": 19,
+        "changed": 10,
+        "unchanged": 5,
+        "unchanged_blocking": 1,
+        "open": 1
+      },
+      {
+        "category": "correctness",
+        "caught": 10,
+        "changed": 7,
+        "unchanged": 2,
+        "unchanged_blocking": 2,
+        "open": 1
+      },
+      {
+        "category": "api",
+        "caught": 5,
+        "changed": 4,
+        "unchanged": 1,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "category": "performance",
+        "caught": 5,
+        "changed": 4,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      },
+      {
+        "category": "uncategorised",
+        "caught": 4,
+        "changed": 4,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "category": "reliability",
+        "caught": 3,
+        "changed": 1,
+        "unchanged": 2,
+        "unchanged_blocking": 0,
+        "open": 0
+      }
+    ],
+    "unchanged_by_reaction": {
+      "unread": {
+        "count": 3,
+        "blocking": 1
+      },
+      "down": {
+        "count": 2,
+        "blocking": 0
+      },
+      "up": {
+        "count": 4,
+        "blocking": 2
+      },
+      "none": {
+        "count": 2,
+        "blocking": 1
+      }
+    }
+  }
+}

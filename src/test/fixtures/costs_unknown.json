@@ -1,0 +1,222 @@
+{
+  "body": {
+    "account": null,
+    "automatic": null,
+    "before": null,
+    "by_day": [
+      {
+        "at_least": [],
+        "day": "2026-12-04",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-05",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-06",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-07",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-08",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-09",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [],
+        "day": "2026-12-10",
+        "questions": null,
+        "reviews": null,
+        "scans": null,
+        "summaries": null
+      },
+      {
+        "at_least": [
+          "reviews",
+          "questions"
+        ],
+        "day": "2026-12-11",
+        "questions": null,
+        "reviews": null,
+        "scans": 0.0,
+        "summaries": 0.0
+      }
+    ],
+    "days": 7,
+    "dearest": [],
+    "kinds": {
+      "questions": {
+        "at_least": true,
+        "n": 1,
+        "usd": null
+      },
+      "reviews": {
+        "at_least": true,
+        "n": 1,
+        "usd": null
+      },
+      "scans": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "summaries": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      }
+    },
+    "login": null,
+    "on_key_since": "2026-12-11T08:48:50Z",
+    "people": [
+      {
+        "login": "mona",
+        "questions": {
+          "at_least": true,
+          "n": 1,
+          "usd": null
+        },
+        "reviews": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "scans": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "summaries": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "total": {
+          "at_least": true,
+          "n": 1,
+          "usd": null
+        }
+      }
+    ],
+    "products": {
+      "diffox": {
+        "at_least": true,
+        "n": 1,
+        "usd": null
+      },
+      "ultra": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      }
+    },
+    "repositories": [
+      {
+        "questions": {
+          "at_least": true,
+          "n": 1,
+          "usd": null
+        },
+        "repository": {
+          "full_name": "octocat/site",
+          "repository_id": 11001
+        },
+        "reviews": {
+          "at_least": true,
+          "n": 1,
+          "usd": null
+        },
+        "scans": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "summaries": {
+          "at_least": false,
+          "n": 0,
+          "usd": 0.0
+        },
+        "total": {
+          "at_least": true,
+          "n": 2,
+          "usd": null
+        }
+      }
+    ],
+    "repository": null,
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "since": "2026-12-04",
+    "total": {
+      "at_least": true,
+      "n": 2,
+      "usd": null
+    },
+    "unnamed": {
+      "questions": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "reviews": {
+        "at_least": true,
+        "n": 1,
+        "usd": null
+      },
+      "scans": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "summaries": {
+        "at_least": false,
+        "n": 0,
+        "usd": 0.0
+      },
+      "total": {
+        "at_least": true,
+        "n": 1,
+        "usd": null
+      }
+    },
+    "until": "2026-12-11"
+  },
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "status": 200
+}

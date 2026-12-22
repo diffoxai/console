@@ -1,0 +1,199 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-store",
+    "content-type": "application/json",
+    "x-request-id": "0000000000000000"
+  },
+  "body": {
+    "scope": {
+      "kind": "account",
+      "state": "ok"
+    },
+    "days": 7,
+    "pull_requests_reviewed": {
+      "current": 10,
+      "previous": 8
+    },
+    "findings_on_prs": {
+      "current": 8,
+      "previous": 7
+    },
+    "by_class": {
+      "blocking": 4,
+      "minor": 2,
+      "suggestion": 2
+    },
+    "critical_merged_unchanged": 1,
+    "fixed_before_merge": {
+      "numerator": 3,
+      "denominator": 6
+    },
+    "fixed_before_merge_previous": {
+      "numerator": 3,
+      "denominator": 7
+    },
+    "time_to_fix": {
+      "measured": 3,
+      "median_s": null,
+      "p90_s": null
+    },
+    "by_repository": [
+      {
+        "repository": {
+          "repository_id": 502,
+          "full_name": "acme/web"
+        },
+        "caught": 6,
+        "fixed_before_merge": {
+          "numerator": 2,
+          "denominator": 4
+        }
+      },
+      {
+        "repository": {
+          "repository_id": 501,
+          "full_name": "acme/api"
+        },
+        "caught": 2,
+        "fixed_before_merge": {
+          "numerator": 1,
+          "denominator": 2
+        }
+      }
+    ],
+    "by_day": [
+      {
+        "day": "2026-12-02",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-03",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-04",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-05",
+        "caught": 2,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 2
+      },
+      {
+        "day": "2026-12-06",
+        "caught": 1,
+        "changed": 1,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-07",
+        "caught": 0,
+        "changed": 0,
+        "unchanged": 0,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-08",
+        "caught": 1,
+        "changed": 0,
+        "unchanged": 1,
+        "unchanged_blocking": 0,
+        "open": 0
+      },
+      {
+        "day": "2026-12-09",
+        "caught": 2,
+        "changed": 1,
+        "unchanged": 1,
+        "unchanged_blocking": 1,
+        "open": 0
+      }
+    ],
+    "trend": [
+      {
+        "week_start": "2026-09-14",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-09-21",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-09-28",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-10-05",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-10-12",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-10-19",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-10-26",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-02",
+        "caught": 0,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-09",
+        "caught": 6,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-16",
+        "caught": 6,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-23",
+        "caught": 8,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-11-30",
+        "caught": 7,
+        "fixed_before_merge": null
+      },
+      {
+        "week_start": "2026-12-07",
+        "caught": 3,
+        "fixed_before_merge": null
+      }
+    ]
+  }
+}
