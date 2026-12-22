@@ -38,8 +38,9 @@ that build.
 ## Where it is served
 
 The build is made for `/console/` (`BASE` in `vite.config.ts`). The server must answer every path under it with
-`index.html`, since the console routes in the browser. [diffox.ai](https://diffox.ai) serves it there. The published
-server package does not carry a build yet, and a guide to running the console with your own server is not written yet.
+`index.html`, since the console routes in the browser. [diffox.ai](https://diffox.ai) serves it there, and so does the
+server package on PyPI (`diffox[service]`), which carries a build since 0.210.
+[Run diffox on your own server](https://github.com/diffoxai/diffox/blob/main/docs/self-hosting.md) goes through it.
 
 The page carries no script of its own (`scripts/check-dist.mjs` refuses a build that does), so the server can allow
 the console's own files and nothing else.
